@@ -23,6 +23,8 @@ const submitted = ref(false)
 const showMissing = ref(false)
 const resultHeading = ref<HTMLElement | null>(null)
 const formHeading = ref<HTMLElement | null>(null)
+const ready = ref(false)
+onMounted(() => { ready.value = true })
 const presentation = computed(() => getPresentation(bundle, answers.value))
 const missingIds = computed(() => new Set(presentation.value.missing.map(item => item.id)))
 const numbers = computed(() => new Map(presentation.value.questions.map((item, index) => [item.id, index + 1])))
@@ -141,6 +143,7 @@ async function revise(clear: boolean) {
           <fieldset
             v-else-if="item.type !== 'section'"
             :id="'item-' + item.id"
+            :disabled="!ready"
             :class="['question', { 'question--missing': showMissing && missingIds.has(item.id) }]"
           >
             <legend :lang="scale.assessmentLocale">
@@ -197,7 +200,7 @@ async function revise(clear: boolean) {
         </template>
 
         <div class="form-actions">
-          <button class="button button--dark" type="submit">查看完整结果</button>
+          <button class="button button--dark" type="submit" :disabled="!ready">查看完整结果</button>
           <p v-if="showMissing && missingIds.size" class="field-error" role="alert">还有 {{ missingIds.size }} 题需要作答。</p>
         </div>
       </form>
