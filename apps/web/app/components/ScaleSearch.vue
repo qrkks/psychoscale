@@ -5,6 +5,8 @@ const props = defineProps<{ query?: string; status?: string }>()
 const { t } = useI18n()
 const localePath = useLocalePath()
 const input = ref(props.query ?? '')
+const ready = ref(false)
+onMounted(() => { ready.value = true })
 watch(() => props.query, query => { input.value = query ?? '' })
 
 function submit() {
@@ -23,7 +25,8 @@ function submit() {
       maxlength="120"
       autocomplete="off"
       :placeholder="t('search.placeholder')"
+      :disabled="!ready"
     >
-    <button class="button button--dark search-submit" type="submit">{{ t('search.submit') }}</button>
+    <button class="button button--dark search-submit" type="submit" :disabled="!ready">{{ t('search.submit') }}</button>
   </form>
 </template>
