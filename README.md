@@ -15,11 +15,11 @@ pnpm dev
 
 ## GitHub Pages
 
-站点地址为 [qrkks.github.io](https://qrkks.github.io/)。源码存放在 `qrkks/qrkks.github.io` 仓库的 `psychoscale` 分支。把提交推送到该分支后，GitHub Actions 会按 pnpm 锁文件安装依赖、运行测试、生成静态站、检查 TypeScript，然后发布 `apps/web/.output/public/`。针对该分支的拉取请求也会运行构建和检查。旧的 Pelican 自动发布已停用。
+站点地址为 [qrkks.github.io](https://qrkks.github.io/)。源码和日常开发位于 [qrkks/psychoscale](https://github.com/qrkks/psychoscale) 的 `main` 分支。GitHub Actions 验证主仓库的提交后，将提交同步到 `qrkks/qrkks.github.io` 的 `psychoscale` 发布分支。发布分支生成静态站并部署到原网址。主仓库的拉取请求也会运行测试、构建和类型检查。
 
-如需回滚，撤销 `psychoscale` 上对应的源码提交并推送，等工作流成功后检查站点首页。若自动发布暂不可用，可在 GitHub Pages 设置中选择从 `gh-pages` 分支根目录发布，恢复切换前的 [PsychoScale 快照](https://github.com/qrkks/qrkks.github.io/commit/061456bb634522b4bf6f51076407c05394b90edc)。更早的 Pelican 首页快照位于 [`e3f4d7f`](https://github.com/qrkks/qrkks.github.io/commit/e3f4d7ff0b72c952abea4fb74ddc844d24682694)。
+如需回滚，在主仓库 `main` 撤销对应的源码提交并推送，等发布工作流成功后检查站点首页。若自动发布暂不可用，可在 `qrkks/qrkks.github.io` 的 GitHub Pages 设置中选择从 `gh-pages` 分支根目录发布，恢复切换前的 [PsychoScale 快照](https://github.com/qrkks/qrkks.github.io/commit/061456bb634522b4bf6f51076407c05394b90edc)。更早的 Pelican 首页快照位于 [`e3f4d7f`](https://github.com/qrkks/qrkks.github.io/commit/e3f4d7ff0b72c952abea4fb74ddc844d24682694)。
 
-内部站在私有仓库维护获准内部施测的 `.osd`，使用公开站的同一份前端。配置 `PRIVATE_WORKFLOW_TOKEN` 后，`psychoscale` 分支通过测试和构建的提交会触发私有仓库的 `internal.yml`，并传入同一提交 SHA。这个令牌的仓库范围为 `qrkks/psychoscale-private`，权限为 `Actions: Read and write`。题本和内部站发布密钥由私有仓库管理。
+内部站在私有仓库维护内部 `.osd`，使用主仓库的同一份前端。配置 `PRIVATE_WORKFLOW_TOKEN` 后，主仓库 `main` 通过测试和构建的提交会触发私有仓库的 `internal.yml`，并传入同一提交 SHA。这个令牌的仓库范围为 `qrkks/psychoscale-private`，权限为 `Actions: Read and write`。题本和内部站发布密钥由私有仓库管理。
 
 ## 首页与搜索
 

@@ -2,9 +2,9 @@ name: Build and deploy PsychoScale
 
 on:
   push:
-    branches: [psychoscale]
+    branches: [main, psychoscale]
   pull_request:
-    branches: [psychoscale]
+    branches: [main, psychoscale]
 
 permissions:
   contents: read
@@ -16,6 +16,7 @@ concurrency:
 jobs:
   build:
     name: Test and build
+    if: github.repository == 'qrkks/psychoscale' || (github.repository == 'qrkks/qrkks.github.io' && (github.ref == 'refs/heads/psychoscale' || github.base_ref == 'psychoscale'))
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -35,14 +36,14 @@ jobs:
       - name: Check types
         run: pnpm typecheck
       - name: Upload Pages artifact
-        if: github.event_name == 'push'
+        if: github.event_name == 'push' && github.repository == 'qrkks/qrkks.github.io' && github.ref == 'refs/heads/psychoscale'
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: apps/web/.output/public
 
   deploy:
     name: Publish to GitHub Pages
-    if: github.event_name == 'push' && github.ref == 'refs/heads/psychoscale'
+    if: github.event_name == 'push' && github.repository == 'qrkks/qrkks.github.io' && github.ref == 'refs/heads/psychoscale'
     needs: build
     runs-on: ubuntu-24.04
     permissions:
@@ -56,9 +57,38 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
 
+  mirror:
+    name: Forward tested commit to the Pages repository
+    if: github.event_name == 'push' && github.repository == 'qrkks/psychoscale' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Update the Pages branch by fast-forward
+        env:
+          PAGES_MIRROR_KEY: ${{ secrets.PAGES_MIRROR_KEY }}
+        run: |
+          set -euo pipefail
+          latest=$(git ls-remote origin refs/heads/main | cut -f1)
+          if [[ "$latest" != "$GITHUB_SHA" ]]; then
+            echo 'A newer source commit will run its own deployment.'
+            exit 0
+          fi
+          test -n "$PAGES_MIRROR_KEY"
+          ssh_dir=$(mktemp -d)
+          trap 'rm -f "$ssh_dir/key" "$ssh_dir/known_hosts"; rmdir "$ssh_dir"' EXIT
+          printf '%s\n' "$PAGES_MIRROR_KEY" > "$ssh_dir/key"
+          chmod 600 "$ssh_dir/key"
+          printf '%s\n' '[ssh.github.com]:443 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$ssh_dir/known_hosts"
+          export GIT_SSH_COMMAND="ssh -i $ssh_dir/key -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$ssh_dir/known_hosts"
+          git push 'ssh://git@ssh.github.com:443/qrkks/qrkks.github.io.git' "$GITHUB_SHA:refs/heads/psychoscale"
+
   internal:
     name: Trigger internal build
-    if: github.event_name == 'push' && github.ref == 'refs/heads/psychoscale'
+    if: github.event_name == 'push' && github.repository == 'qrkks/psychoscale' && github.ref == 'refs/heads/main'
     needs: build
     runs-on: ubuntu-24.04
     env:
