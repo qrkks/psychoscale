@@ -1,0 +1,173 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "Generalized Anxiety Disorder Scale (GAD-7)",
+      "code": "GAD7",
+      "description": "Original English version; seven scored items.",
+      "citation": "Spitzer RL, Kroenke K, Williams JBW, Löwe B. A brief measure for assessing generalized anxiety disorder: the GAD-7. Arch Intern Med. 2006;166(10):1092–1097. Developed with an educational grant from Pfizer Inc.",
+      "license": "No permission required to reproduce, translate, display, or distribute.",
+      "version": "1.0",
+      "url": "https://doi.org/10.1001/archinte.166.10.1092"
+    },
+    "likert_options": {
+      "points": 4,
+      "min": 0,
+      "max": 3,
+      "labels": [
+        "choice0",
+        "choice1",
+        "choice2",
+        "choice3"
+      ]
+    },
+    "dimensions": [
+      {
+        "id": "anxiety",
+        "name": "Anxiety symptoms"
+      }
+    ],
+    "items": [
+      {
+        "id": "instructions",
+        "type": "inst",
+        "text_key": "instructions"
+      },
+      {
+        "id": "gad1",
+        "type": "likert",
+        "text_key": "gad1"
+      },
+      {
+        "id": "gad2",
+        "type": "likert",
+        "text_key": "gad2"
+      },
+      {
+        "id": "gad3",
+        "type": "likert",
+        "text_key": "gad3"
+      },
+      {
+        "id": "gad4",
+        "type": "likert",
+        "text_key": "gad4"
+      },
+      {
+        "id": "gad5",
+        "type": "likert",
+        "text_key": "gad5"
+      },
+      {
+        "id": "gad6",
+        "type": "likert",
+        "text_key": "gad6"
+      },
+      {
+        "id": "gad7",
+        "type": "likert",
+        "text_key": "gad7"
+      }
+    ],
+    "scoring": {
+      "anxiety": {
+        "method": "sum_coded",
+        "items": [
+          "gad1",
+          "gad2",
+          "gad3",
+          "gad4",
+          "gad5",
+          "gad6",
+          "gad7"
+        ],
+        "norms": {
+          "thresholds": [
+            {
+              "min": 0,
+              "max": 4,
+              "label": "Few anxiety symptoms"
+            },
+            {
+              "min": 5,
+              "max": 9,
+              "label": "Mild anxiety symptoms"
+            },
+            {
+              "min": 10,
+              "max": 14,
+              "label": "Moderate anxiety symptoms"
+            },
+            {
+              "min": 15,
+              "max": 21,
+              "label": "Severe anxiety symptoms"
+            }
+          ]
+        }
+      }
+    },
+    "implementation": {
+      "author": "PsychoScale",
+      "notes": "Digitized from the published English form; item order, response values, and scoring are preserved."
+    }
+  },
+  "translations": {
+    "en": {
+      "gad1": "Feeling nervous, anxious or on edge",
+      "gad2": "Not being able to stop or control worrying",
+      "gad3": "Worrying too much about different things",
+      "gad4": "Trouble relaxing",
+      "gad5": "Being so restless that it is hard to sit still",
+      "gad6": "Becoming easily annoyed or irritable",
+      "gad7": "Feeling afraid as if something awful might happen",
+      "instructions": "Over the last 2 weeks, how often have you been bothered by the following problems?",
+      "choice0": "Not at all",
+      "choice1": "Several days",
+      "choice2": "More than half the days",
+      "choice3": "Nearly every day"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "gad-7",
+    "versionId": "gad-7-original-en",
+    "locale": "en",
+    "edition": "Original English version",
+    "rights": "No permission required to reproduce, translate, display, or distribute.",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "Original English questionnaire",
+        "url": "https://uhs.fsu.edu/sites/g/files/upcbnu1651/files/docs/PHQ-9%20and%20GAD-7%20Form_a.pdf"
+      },
+      {
+        "label": "PHQ and GAD-7 scoring guide",
+        "url": "https://www.hss.gov.nt.ca/professionals/sites/professionals/files/resources/instruction-manual-phq-scoring.pdf"
+      }
+    ],
+    "outcome": {
+      "dimension": "anxiety",
+      "maximum": 21,
+      "method": "Add the item scores.",
+      "direction": "分数越高，表示过去两周报告的焦虑症状越频繁。常用分界点为 5、10 和 15 分。",
+      "interpretations": {
+        "Few anxiety symptoms": {
+          "description": "根据这次作答，量表所涵盖的焦虑症状在过去两周出现较少。",
+          "nextStep": "如果仍有持续困扰或生活受到影响，可以把具体情境和感受记录下来，必要时与专业人员沟通。"
+        },
+        "Mild anxiety symptoms": {
+          "description": "根据使用手册的分级，这次得分落在轻度焦虑症状范围。",
+          "nextStep": "可以留意担心通常在什么情况下出现。如果持续困扰你，可以向医生或心理健康专业人员咨询。"
+        },
+        "Moderate anxiety symptoms": {
+          "description": "根据使用手册的分级，这次得分落在中度焦虑症状范围。",
+          "nextStep": "手册建议从 10 分起考虑进一步评估。可以和医生或心理健康专业人员讨论近期的困扰。"
+        },
+        "Severe anxiety symptoms": {
+          "description": "根据使用手册的分级，这次得分落在重度焦虑症状范围。",
+          "nextStep": "建议尽早和医生或心理健康专业人员联系，可以带上这次结果，说明它对日常生活的影响。"
+        }
+      }
+    }
+  }
+}

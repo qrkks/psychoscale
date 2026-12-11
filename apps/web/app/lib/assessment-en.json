@@ -1,0 +1,30 @@
+{
+  "who-5": {
+    "edition": "Simplified Chinese translation listed by WHO (2007)",
+    "direction": "Higher scores indicate better well-being over the past two weeks. WHO suggests considering further assessment for scores below 50.",
+    "bands": [
+      { "label": "Lower recent well-being", "description": "Positive feelings, energy, or a sense of being rested may have been less frequent over the past two weeks.", "nextStep": "If this persists or affects everyday life, consider discussing the result with a doctor or mental health professional." },
+      { "label": "Above the WHO reference threshold", "description": "Your score describes how you felt over the past two weeks.", "nextStep": "If some feelings still concern you, it may help to note when they occur and discuss them with someone you trust or a professional." }
+    ]
+  },
+  "gad-7": {
+    "edition": "PHQ Screeners Simplified Chinese version",
+    "direction": "Higher scores indicate more frequent anxiety symptoms over the past two weeks. Common reference thresholds are 5, 10, and 15.",
+    "bands": [
+      { "label": "Few anxiety symptoms", "description": "The symptoms covered by the questionnaire occurred less often over the past two weeks.", "nextStep": "If worries persist or interfere with everyday life, note when they occur and consider discussing them with a professional." },
+      { "label": "Mild anxiety symptoms", "description": "This score falls in the mild range in the scoring guide.", "nextStep": "Notice when worry usually occurs. If it continues to bother you, consider talking to a doctor or mental health professional." },
+      { "label": "Moderate anxiety symptoms", "description": "This score falls in the moderate range in the scoring guide.", "nextStep": "The manual suggests considering further assessment from a score of 10. You can discuss recent concerns with a doctor or mental health professional." },
+      { "label": "Severe anxiety symptoms", "description": "This score falls in the severe range in the scoring guide.", "nextStep": "Consider contacting a doctor or mental health professional soon. You can take this score and describe the effect on everyday life." }
+    ]
+  },
+  "phq-2": {
+    "edition": "First two items of the Simplified Chinese PHQ-9",
+    "direction": "Higher scores reflect more frequent low mood or loss of interest. A score of 3 is a common reference for considering further assessment. Thresholds can vary by population and setting.",
+    "bands": [
+      { "label": "Below the common screening threshold", "description": "This score is below the manual's reference threshold. The two items describe these feelings over the past two weeks.", "nextStep": "If low mood persists, recurs, or interferes with daily life, consider discussing what you are experiencing with a doctor or mental health professional." },
+      { "label": "At or above the follow-up threshold", "description": "Low mood or loss of interest occurred often enough over the past two weeks to consider further assessment.", "nextStep": "You can take this result to a doctor or mental health professional and describe how long the feelings have lasted and how they affect everyday life." }
+    ]
+  },
+  "k6": { "edition": "Six scored items from the author's Mandarin K6+ form", "direction": "Higher scores indicate more psychological distress over the past 30 days.", "defaultInterpretation": { "description": "The score combines how often several feelings of distress occurred. You can look back at which feelings were most frequent and what was happening around you.", "nextStep": "If these feelings persist, intensify, or affect sleep or daily life, consider sharing the score with a doctor or mental health professional." } },
+  "gse": { "edition": "OpenScales Traditional Chinese edition", "direction": "Higher scores indicate greater confidence in handling challenges and solving problems.", "defaultInterpretation": { "description": "The score reflects your confidence in handling difficulties. What you feel able to do can depend on the problem and the resources available to you.", "nextStep": "Think of a specific difficulty you are facing and consider which approaches have helped and where more support could be useful." } }
+}

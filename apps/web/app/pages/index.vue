@@ -1,5 +1,6 @@
 <script setup lang="ts">
-useHead({ title: '中文心理自评', titleTemplate: 'PsychoScale · %s' })
+const { t } = useI18n()
+useHead(() => ({ title: t('site.title'), titleTemplate: 'PsychoScale · %s' }))
 </script>
 
 <template>
@@ -8,5 +9,6 @@ useHead({ title: '中文心理自评', titleTemplate: 'PsychoScale · %s' })
       <h1 class="home-title">Psycho<span>Scale</span></h1>
       <ScaleSearch />
     </div>
+    <LocaleSwitch class="home-language" />
   </main>
 </template>

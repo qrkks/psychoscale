@@ -53,6 +53,7 @@ h1, h2, h3 { line-height: 1.3; }
 }
 
 .home-content { width: min(100%, 40rem); }
+.home-language { position: absolute; top: 1rem; right: clamp(1rem, 5vw, 3rem); }
 .home-title {
   margin: 0 0 clamp(1.85rem, 5vw, 3.1rem);
   font-family: var(--display-font);
@@ -150,6 +151,8 @@ h1, h2, h3 { line-height: 1.3; }
 .site-header { border-bottom: 1px solid var(--line); background: var(--surface); }
 .container { width: min(100% - 3rem, 68rem); margin-inline: auto; }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 4.3rem; }
+.header-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: .2rem .7rem; }
+.locale-switch { white-space: nowrap; }
 .brand {
   display: inline-flex;
   align-items: center;
@@ -273,6 +276,7 @@ h1, h2, h3 { line-height: 1.3; }
 .action-card h2 { font-size: 1.15rem; }
 .action-card p { margin-block: .55rem 1rem; color: var(--quiet-ink); }
 .action-card .button { width: 100%; }
+.version-actions { display: grid; gap: .65rem; }
 
 .assessment { width: min(100% - 3rem, 47rem); }
 .back-link { margin: -.5rem 0 .4rem; color: var(--accent); }

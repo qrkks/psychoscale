@@ -50,6 +50,29 @@ test('GAD-7 uses the manual ranges and requires every answer', () => {
   assert.equal(getResult(scale, answersFor('gad', [3, 3, 3, 3, 3, 3, 4])), null)
 })
 
+test('English editions preserve question order, response values, and scoring', () => {
+  const examples = [
+    { primary: 'WHO5', english: 'WHO5.en', values: [2, 2, 2, 3, 3], score: 48 },
+    { primary: 'GAD7', english: 'GAD7.en', values: [3, 3, 3, 1, 0, 0, 0], score: 10 },
+    { primary: 'openscales/phq9', english: 'openscales/phq9.en', values: [0, 0, 0, 0, 0, 0, 0, 0, 1], score: 1 }
+  ]
+
+  for (const { primary, english, values, score } of examples) {
+    const original = fixture(primary)
+    const alternate = fixture(english)
+    const questions = getPresentation(alternate, {}).questions
+    const originalQuestions = getPresentation(original, {}).questions
+    assert.deepEqual(questions.map(question => question.id), originalQuestions.map(question => question.id), english)
+    for (const [index, question] of questions.entries()) {
+      assert.deepEqual(getOptions(alternate, question).map(option => option.value),
+        getOptions(original, originalQuestions[index]!).map(option => option.value), question.id)
+    }
+    const answers = Object.fromEntries(questions.map((question, index) => [question.id, values[index]!]))
+    assert.equal(getResult(alternate, answers)?.value, score, english)
+    assert.equal(alternate['x-psychoscale'].supportItem, original['x-psychoscale'].supportItem, english)
+  }
+})
+
 test('PHQ-2 scores both questions and applies the reference threshold at 3', () => {
   const scale = fixture('PHQ2')
   assert.equal(getResult(scale, answersFor('phq', [2])), null)

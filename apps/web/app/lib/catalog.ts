@@ -1,6 +1,8 @@
 import records from '../../../../data/scales/catalog.json'
 import imported from '../../../../data/scales/openscales.json'
 import importedAssessments from '../../../../data/scales/openscales-assessments.json'
+import extraVersions from '../../../../data/scales/assessment-versions.json'
+import english from '../../../../data/scales/catalog.en.json'
 
 export interface Source {
   label: string
@@ -29,6 +31,50 @@ export interface ScaleRecord {
   evidence?: { title: string; citation: string; description: string; url: string }[]
 }
 
+export type AssessmentVersion = { assessmentLocale: string; versionId: string; assessmentFile: string }
+
+const additionalVersions = extraVersions as Record<string, AssessmentVersion[]>
+
+export function assessmentVersions(scale: ScaleRecord): AssessmentVersion[] {
+  if (scale.status !== 'available' || !scale.assessmentFile || !scale.assessmentLocale) return []
+  return [{ assessmentLocale: scale.assessmentLocale, versionId: scale.versionId, assessmentFile: scale.assessmentFile },
+    ...(additionalVersions[scale.id] ?? [])]
+}
+
+export function assessmentPath(scale: ScaleRecord, version?: AssessmentVersion) {
+  return '/assess/' + scale.id + '/' + (version && version.versionId !== scale.versionId ? version.assessmentLocale + '/' : '')
+}
+
+export function preferredAssessmentPath(scale: ScaleRecord, locale: string) {
+  const preference = assessmentVersions(scale).find(version => version.assessmentLocale.split('-')[0] === locale)
+  return assessmentPath(scale, preference)
+}
+
+type EnglishEntry = Partial<Pick<ScaleRecord, 'name' | 'topic' | 'instrumentTitle' | 'description' | 'edition' | 'access' | 'aliases'>> & {
+  evidence?: Omit<NonNullable<ScaleRecord['evidence']>[number], 'url'>[]
+}
+const englishEntries = english as Record<string, EnglishEntry>
+const englishLabels: Record<string, string> = {
+  心理健康: 'Mental health', 身体健康: 'Physical health', 幸福感: 'Well-being', 自我与应对: 'Self and coping', 临床心理: 'Clinical psychology',
+  社会心理: 'Social psychology', 物质使用: 'Substance use', 情绪: 'Emotion', 人际关系: 'Relationships',
+  成人: 'Adults', 青少年: 'Adolescents', 老年人: 'Older adults', 成年家庭照护者: 'Adult family caregivers',
+  成年癌症患者及康复者: 'Adults living with or recovering from cancer', '18 岁及以上的癌症患者': 'Adults with cancer (18+)',
+  过去两周: 'Past two weeks', '过去 30 天': 'Past 30 days', 过去一个月: 'Past month', 过去一周: 'Past week', '过去 7 天': 'Past 7 days',
+  按正式表单说明: 'See the original questionnaire', 一般情况: 'In general'
+}
+
+export function localizeScale(scale: ScaleRecord, locale: string): ScaleRecord {
+  if (locale !== 'en') return scale
+  const entry = englishEntries[scale.id]
+  return {
+    ...scale, ...entry,
+    topic: entry?.topic ?? englishLabels[scale.topic] ?? scale.topic,
+    population: scale.population && (englishLabels[scale.population] ?? scale.population),
+    recall: scale.recall && (englishLabels[scale.recall] ?? scale.recall),
+    evidence: scale.evidence?.map((study, index) => ({ ...study, ...entry?.evidence?.[index] }))
+  }
+}
+
 const curated = records as ScaleRecord[]
 const curatedIds = new Set(curated.map(scale => scale.id))
 const curatedCodes = new Set(curated.map(scale => normalize(scale.code)))
@@ -54,9 +100,10 @@ export function searchScales(query: string) {
   if (!terms.length) return scaleCatalog
 
   return scaleCatalog.map(scale => {
-    const titles = [scale.id, scale.code, scale.name].map(normalize)
-    const aliases = scale.aliases.map(normalize)
-    const detail = normalize([scale.topic, scale.description, scale.population].filter(Boolean).join(' '))
+    const localized = localizeScale(scale, 'en')
+    const titles = [scale.id, scale.code, scale.name, localized.name].map(normalize)
+    const aliases = [...scale.aliases, ...localized.aliases].map(normalize)
+    const detail = normalize([scale.topic, scale.description, scale.population, localized.topic, localized.description, localized.population].filter(Boolean).join(' '))
     const scores = terms.map(term => {
       if (titles.includes(term)) return 9
       if (titles.some(title => title.includes(term))) return 6
@@ -81,11 +128,15 @@ export function searchLocation(query: string, status = 'all', page = 1) {
   return { path: '/search/', hash: params.size ? '#' + params.toString() : '' }
 }
 
-const languageNames = new Intl.DisplayNames('zh-CN', { type: 'language', languageDisplay: 'standard', fallback: 'code' })
+const languageNames = {
+  zh: new Intl.DisplayNames('zh-CN', { type: 'language', languageDisplay: 'standard', fallback: 'code' }),
+  en: new Intl.DisplayNames('en', { type: 'language', languageDisplay: 'standard', fallback: 'code' })
+}
 
-export function languageLabel(tag: string) {
-  if (tag === 'zh-cn' || tag === 'zh-hans') return '简体中文'
-  if (tag === 'zh-tw' || tag === 'zh-hant') return '繁体中文'
-  if (tag === 'zh') return '中文（未区分简繁）'
-  return languageNames.of(tag) ?? tag
+export function languageLabel(tag: string, locale = 'zh') {
+  const english = locale === 'en'
+  if (tag === 'zh-cn' || tag === 'zh-hans') return english ? 'Simplified Chinese' : '简体中文'
+  if (tag === 'zh-tw' || tag === 'zh-hant') return english ? 'Traditional Chinese' : '繁体中文'
+  if (tag === 'zh') return english ? 'Chinese (script unspecified)' : '中文（未区分简繁）'
+  return languageNames[english ? 'en' : 'zh'].of(tag) ?? tag
 }

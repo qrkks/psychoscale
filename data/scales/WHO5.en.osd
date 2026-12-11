@@ -1,0 +1,159 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "The World Health Organization-Five Well-Being Index (WHO-5)",
+      "code": "WHO5",
+      "description": "English original as published by WHO in 2024.",
+      "citation": "World Health Organization. The World Health Organization-Five Well-Being Index (WHO-5). Geneva: World Health Organization; 2024. Licence: CC BY-NC-SA 3.0 IGO.",
+      "license": "CC BY-NC-SA 3.0 IGO",
+      "version": "1.0",
+      "url": "https://www.who.int/publications/m/item/WHO-UCN-MSD-MHE-2024.01"
+    },
+    "implementation": {
+      "author": "PsychoScale",
+      "license": "CC BY-NC-SA 3.0 IGO",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/igo/",
+      "notes": "Digitized from the published English form; item order, response values, and scoring are preserved."
+    },
+    "likert_options": {
+      "points": 6,
+      "min": 0,
+      "max": 5,
+      "labels": [
+        "choice0",
+        "choice1",
+        "choice2",
+        "choice3",
+        "choice4",
+        "choice5"
+      ]
+    },
+    "dimensions": [
+      {
+        "id": "wellbeing",
+        "name": "Mental well-being"
+      }
+    ],
+    "items": [
+      {
+        "id": "instructions",
+        "type": "inst",
+        "text_key": "instructions"
+      },
+      {
+        "id": "who1",
+        "type": "likert",
+        "text_key": "who1",
+        "likert_reverse": true
+      },
+      {
+        "id": "who2",
+        "type": "likert",
+        "text_key": "who2",
+        "likert_reverse": true
+      },
+      {
+        "id": "who3",
+        "type": "likert",
+        "text_key": "who3",
+        "likert_reverse": true
+      },
+      {
+        "id": "who4",
+        "type": "likert",
+        "text_key": "who4",
+        "likert_reverse": true
+      },
+      {
+        "id": "who5",
+        "type": "likert",
+        "text_key": "who5",
+        "likert_reverse": true
+      }
+    ],
+    "scoring": {
+      "wellbeing": {
+        "method": "sum_coded",
+        "items": [
+          "who1",
+          "who2",
+          "who3",
+          "who4",
+          "who5"
+        ],
+        "transform": [
+          {
+            "op": "multiply",
+            "value": 4
+          }
+        ],
+        "norms": {
+          "thresholds": [
+            {
+              "min": 0,
+              "max": 48,
+              "label": "Lower recent well-being"
+            },
+            {
+              "min": 52,
+              "max": 100,
+              "label": "Above the WHO reference threshold"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "translations": {
+    "en": {
+      "instructions": "Please indicate for each of the five statements which is closest to how you have been feeling over the last two weeks. Notice that higher numbers mean better well-being.",
+      "choice0": "At no time",
+      "choice1": "Some of the time",
+      "choice2": "Less than half of the time",
+      "choice3": "More than half of the time",
+      "choice4": "Most of the time",
+      "choice5": "All of the time",
+      "who1": "I have felt cheerful and in good spirits",
+      "who2": "I have felt calm and relaxed",
+      "who3": "I have felt active and vigorous",
+      "who4": "I woke up feeling fresh and rested",
+      "who5": "My daily life has been filled with things that interest me"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "who-5",
+    "versionId": "who-5-who-2024-en",
+    "locale": "en",
+    "edition": "WHO 2024 English edition",
+    "rights": "CC BY-NC-SA 3.0 IGO",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "WHO release and licence",
+        "url": "https://www.who.int/publications/m/item/WHO-UCN-MSD-MHE-2024.01"
+      },
+      {
+        "label": "Original English questionnaire",
+        "url": "https://cdn.who.int/media/docs/default-source/mental-health/who-5_english-original4da539d6ed4b49389e3afe47cda2326a.pdf?download=true"
+      }
+    ],
+    "outcome": {
+      "dimension": "wellbeing",
+      "maximum": 100,
+      "rawMaximum": 25,
+      "method": "Add the item scores. Multiply the sum by 4 for the converted score.",
+      "direction": "分数越高，表示过去两周感受到的心理幸福感越好。WHO 将低于 50 分作为可考虑进一步评估的参考。",
+      "interpretations": {
+        "Lower recent well-being": {
+          "description": "过去两周里，愉快、有活力或休息充分的感受可能出现得较少。",
+          "nextStep": "如果这种状态持续或已经影响日常生活，可以带着结果和医生或心理健康专业人员聊聊。"
+        },
+        "Above the WHO reference threshold": {
+          "description": "你的分数处在 WHO 建议分界值的上方，反映的是过去两周的感受。",
+          "nextStep": "如果仍有让你困扰的感受，可以记录它们何时出现，也可以和信任的人或专业人员聊聊。"
+        }
+      }
+    }
+  }
+}

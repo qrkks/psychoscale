@@ -1,0 +1,5 @@
+{
+  "who-5": [{ "assessmentLocale": "en", "versionId": "who-5-who-2024-en", "assessmentFile": "WHO5.en.osd" }],
+  "gad-7": [{ "assessmentLocale": "en", "versionId": "gad-7-original-en", "assessmentFile": "GAD7.en.osd" }],
+  "phq9": [{ "assessmentLocale": "en", "versionId": "phq-9-original-en", "assessmentFile": "openscales/phq9.en.osd" }]
+}
