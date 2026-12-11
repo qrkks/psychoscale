@@ -19,6 +19,8 @@ pnpm dev
 
 如需回滚，撤销 `psychoscale` 上对应的源码提交并推送，等工作流成功后检查站点首页。若自动发布暂不可用，可在 GitHub Pages 设置中选择从 `gh-pages` 分支根目录发布，恢复切换前的 [PsychoScale 快照](https://github.com/qrkks/qrkks.github.io/commit/061456bb634522b4bf6f51076407c05394b90edc)。更早的 Pelican 首页快照位于 [`e3f4d7f`](https://github.com/qrkks/qrkks.github.io/commit/e3f4d7ff0b72c952abea4fb74ddc844d24682694)。
 
+内部站在私有仓库维护获准内部施测的 `.osd`，使用公开站的同一份前端。配置 `PRIVATE_WORKFLOW_TOKEN` 后，`psychoscale` 分支通过测试和构建的提交会触发私有仓库的 `internal.yml`，并传入同一提交 SHA。这个令牌的仓库范围为 `qrkks/psychoscale-private`，权限为 `Actions: Read and write`。题本和内部站发布密钥由私有仓库管理。
+
 ## 首页与搜索
 
 - 首页保留站名和一个搜索入口。搜索支持量表名称、缩写和日常表达，例如「总是担心」「睡不好」「治疗费用压力」。

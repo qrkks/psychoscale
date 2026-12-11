@@ -55,3 +55,15 @@ jobs:
       - name: Deploy Pages artifact
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  internal:
+    name: Trigger internal build
+    if: github.event_name == 'push' && github.ref == 'refs/heads/psychoscale'
+    needs: build
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ secrets.PRIVATE_WORKFLOW_TOKEN }}
+    steps:
+      - name: Pass the tested source commit to the private workflow
+        if: env.GH_TOKEN != ''
+        run: gh workflow run internal.yml --repo qrkks/psychoscale-private --ref main --field "source_sha=$GITHUB_SHA"
