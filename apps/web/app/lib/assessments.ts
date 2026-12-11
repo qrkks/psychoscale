@@ -1,7 +1,7 @@
 import type { ScaleRecord } from './catalog'
 import { parseOsd } from './osd'
 
-const assets = import.meta.glob<string>('../../../../data/scales/*.osd', { query: '?raw', import: 'default' })
+const assets = import.meta.glob<string>(['../../../../data/scales/*.osd', '../../../../data/scales/openscales/*.osd'], { query: '?raw', import: 'default' })
 
 export async function loadAssessment(scale: ScaleRecord) {
   const read = assets['../../../../data/scales/' + scale.assessmentFile]

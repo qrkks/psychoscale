@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import { scaleCatalog } from '~/lib/catalog'
+import { languageLabel, scaleCatalog } from '~/lib/catalog'
 import { loadAssessment } from '~/lib/assessments'
-import { getOptions, getPresentation, getResult, translate, type Answer, type Answers } from '~/lib/osd'
+import { getAssessmentResults, getOptions, getPresentation, getQuestionHead, translate, type Answer, type Answers } from '~/lib/osd'
 
 const route = useRoute()
 definePageMeta({ key: route => route.path })
@@ -11,7 +11,12 @@ if (!scale) {
 }
 const bundle = await loadAssessment(scale)
 const metadata = bundle['x-psychoscale']
-useHead({ title: scale.instrumentTitle ?? scale.name })
+const title = scale.instrumentTitle ?? scale.name
+const formatScore = new Intl.NumberFormat('zh-CN', { maximumFractionDigits: 3 }).format
+const formDetails = [scale.itemCount + ' 题', scale.recall, scale.population,
+  scale.assessmentLocale && languageLabel(scale.assessmentLocale)].filter(Boolean).join(' · ')
+const sharedHead = translate(bundle, bundle.definition.likert_options?.question_head)
+useHead({ title })
 
 const answers = ref<Answers>({})
 const submitted = ref(false)
@@ -21,7 +26,8 @@ const formHeading = ref<HTMLElement | null>(null)
 const presentation = computed(() => getPresentation(bundle, answers.value))
 const missingIds = computed(() => new Set(presentation.value.missing.map(item => item.id)))
 const numbers = computed(() => new Map(presentation.value.questions.map((item, index) => [item.id, index + 1])))
-const result = computed(() => submitted.value ? getResult(bundle, answers.value) : null)
+const results = computed(() => submitted.value ? getAssessmentResults(bundle, answers.value) : null)
+const supportNeeded = computed(() => metadata.supportItem && Number(answers.value[metadata.supportItem]) > 0)
 const answeredCount = computed(() => presentation.value.questions.length - presentation.value.missing.length)
 
 function answer(id: string, value: Answer | undefined) {
@@ -48,7 +54,7 @@ async function submit() {
     document.getElementById('item-' + first.id)?.querySelector<HTMLElement>('input, textarea')?.focus()
     return
   }
-  if (!getResult(bundle, answers.value)) return
+  if (!getAssessmentResults(bundle, answers.value)) return
   submitted.value = true
   await nextTick()
   resultHeading.value?.focus()
@@ -68,35 +74,39 @@ async function revise(clear: boolean) {
   <main class="container page assessment">
     <NuxtLink class="quiet-link back-link" :to="'/scales/' + scale.id + '/'">{{ scale.code }} 量表资料</NuxtLink>
 
-    <template v-if="result">
+    <template v-if="results">
       <header class="assessment-title">
         <h1 ref="resultHeading" class="page-title" tabindex="-1">{{ scale.code }} 自评结果</h1>
-        <p class="muted">{{ metadata.edition }} · {{ scale.recall }}</p>
+        <p class="muted">{{ [metadata.edition, scale.recall].filter(Boolean).join(' · ') }}</p>
       </header>
 
-      <section class="score-card" aria-label="本次自评分数">
+      <AssessmentSupport v-if="supportNeeded" />
+      <section v-for="{ outcome, score } in results" :key="outcome.dimension" class="score-card" :aria-label="outcome.label ?? '本次自评分数'">
         <div class="score-top">
           <div>
-            <p class="score-caption">{{ metadata.outcome.rawMaximum ? '换算分' : '总分' }}</p>
-            <p class="score-number"><strong>{{ result.value }}</strong><span> / {{ metadata.outcome.maximum }}</span></p>
+            <p class="score-caption">{{ outcome.label ?? (outcome.rawMaximum ? '换算分' : '总分') }}</p>
+            <p class="score-number"><strong>{{ formatScore(score.value) }}</strong><span> / {{ formatScore(outcome.maximum) }}</span></p>
           </div>
-          <p v-if="result.band" class="score-band">{{ result.band }}</p>
+          <p v-if="score.band" class="score-band">{{ score.band }}</p>
         </div>
-        <meter class="score-meter" :value="result.value" :min="metadata.outcome.minimum ?? 0" :max="metadata.outcome.maximum" aria-label="分数在总量程中的位置" />
-        <p v-if="metadata.outcome.rawMaximum" class="muted">原始分 {{ result.raw }} / {{ metadata.outcome.rawMaximum }}</p>
-        <p>{{ metadata.outcome.direction }}</p>
+        <meter class="score-meter" :value="score.value" :min="outcome.minimum ?? 0" :max="outcome.maximum" aria-label="分数在总量程中的位置" />
+        <p v-if="scale.external" class="muted">量程 {{ formatScore(outcome.minimum ?? 0) }}–{{ formatScore(outcome.maximum) }}</p>
+        <p v-if="outcome.rawMaximum" class="muted">原始分 {{ score.raw }} / {{ outcome.rawMaximum }}</p>
+        <p v-if="outcome.direction">{{ outcome.direction }}</p>
       </section>
 
-      <section v-if="result.interpretation" class="info-section result-section">
+      <section v-if="results[0]?.score.interpretation" class="info-section result-section">
         <h2>这个结果怎么理解？</h2>
-        <p>{{ result.interpretation.description }} 自评结果可以作为沟通参考，诊断需要由专业人员评估。</p>
+        <p>{{ results[0].score.interpretation.description }} 自评结果可以作为沟通参考，诊断需要由专业人员评估。</p>
         <h2>接下来可以做什么？</h2>
-        <p>{{ result.interpretation.nextStep }}</p>
+        <p>{{ results[0].score.interpretation.nextStep }}</p>
       </section>
 
       <section class="info-section result-section">
         <h2>计分依据</h2>
-        <p>{{ metadata.outcome.method }}</p>
+        <p v-for="{ outcome } in results" :key="outcome.dimension"><template v-if="results.length > 1">{{ outcome.label }} · </template>{{ outcome.method }}</p>
+        <p v-if="scale.external" class="muted">自评分数可以作为沟通参考，诊断需要由专业人员评估。</p>
+        <p v-if="scale.external" class="citation">{{ bundle.definition.scale_info.citation }}</p>
         <ul class="source-list">
           <li v-for="source in metadata.sources" :key="source.url">
             <a :href="source.url" rel="noreferrer">{{ source.label }}</a>
@@ -112,10 +122,11 @@ async function revise(clear: boolean) {
 
     <template v-else>
       <header class="assessment-title">
-        <h1 ref="formHeading" class="page-title" tabindex="-1">{{ scale.instrumentTitle }}</h1>
-        <p class="muted">{{ scale.itemCount }} 题 · {{ scale.recall }} · {{ scale.population }}</p>
+        <h1 ref="formHeading" class="page-title" tabindex="-1">{{ title }}</h1>
+        <p class="muted">{{ formDetails }}</p>
       </header>
       <p class="privacy-note">答案只在当前页面内用于计分。关闭或刷新页面后，答案会清空。</p>
+      <p v-if="sharedHead" class="instructions" :lang="scale.assessmentLocale">{{ sharedHead }}</p>
 
       <form novalidate @submit.prevent="submit">
         <div class="assessment-progress">
@@ -125,18 +136,18 @@ async function revise(clear: boolean) {
         </div>
 
         <template v-for="item in presentation.visible" :key="item.id">
-          <h2 v-if="item.type === 'section' && item.title_key" class="question-section">{{ translate(bundle, item.title_key) }}</h2>
-          <p v-else-if="item.type === 'inst'" class="instructions">{{ translate(bundle, item.text_key) }}</p>
+          <h2 v-if="item.type === 'section' && (item.title_key || item.text_key)" class="question-section" :lang="scale.assessmentLocale">{{ translate(bundle, item.title_key ?? item.text_key) }}</h2>
+          <p v-else-if="item.type === 'inst'" class="instructions" :lang="scale.assessmentLocale">{{ translate(bundle, item.text_key) }}</p>
           <fieldset
             v-else-if="item.type !== 'section'"
             :id="'item-' + item.id"
             :class="['question', { 'question--missing': showMissing && missingIds.has(item.id) }]"
           >
-            <legend>
+            <legend :lang="scale.assessmentLocale">
               <span class="question-number">{{ numbers.get(item.id) }}</span>
               {{ translate(bundle, item.text_key) }}
             </legend>
-            <p v-if="item.question_head" class="muted">{{ translate(bundle, item.question_head) }}</p>
+            <p v-if="getQuestionHead(bundle, item) && getQuestionHead(bundle, item) !== sharedHead" class="muted" :lang="scale.assessmentLocale">{{ getQuestionHead(bundle, item) }}</p>
 
             <div v-if="item.type === 'likert' || item.type === 'multi'" class="options">
               <label v-for="option in getOptions(bundle, item)" :key="String(option.value)" class="option">
@@ -149,7 +160,7 @@ async function revise(clear: boolean) {
                   :aria-describedby="showMissing && missingIds.has(item.id) ? 'error-' + item.id : undefined"
                   @change="answer(item.id, option.value)"
                 >
-                <span>{{ option.label }}</span>
+                <span :lang="scale.assessmentLocale">{{ option.label }}</span>
               </label>
             </div>
             <input
@@ -178,6 +189,7 @@ async function revise(clear: boolean) {
               :value="String(answers[item.id] ?? '')"
               @input="textAnswer(item.id, $event)"
             >
+            <AssessmentSupport v-if="supportNeeded && metadata.supportItem === item.id" />
             <p v-if="showMissing && missingIds.has(item.id)" :id="'error-' + item.id" class="field-error">
               请完成这一题。
             </p>

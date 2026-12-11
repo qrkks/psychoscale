@@ -1,5 +1,6 @@
 import records from '../../../../data/scales/catalog.json'
 import imported from '../../../../data/scales/openscales.json'
+import importedAssessments from '../../../../data/scales/openscales-assessments.json'
 
 export interface Source {
   label: string
@@ -12,6 +13,7 @@ export interface ScaleRecord {
   versionId: string
   name: string
   assessmentFile?: string
+  assessmentLocale?: string
   instrumentTitle?: string
   description?: string
   topic: string
@@ -30,9 +32,18 @@ export interface ScaleRecord {
 const curated = records as ScaleRecord[]
 const curatedIds = new Set(curated.map(scale => scale.id))
 const curatedCodes = new Set(curated.map(scale => normalize(scale.code)))
-export const scaleCatalog = [...curated, ...(imported as ScaleRecord[]).filter(scale =>
+type ImportedAssessment = Pick<ScaleRecord, 'versionId' | 'assessmentFile' | 'assessmentLocale' | 'instrumentTitle' | 'population' | 'recall'> & { itemCount?: number }
+const assessments = importedAssessments as Record<string, ImportedAssessment>
+const upstream = (imported as ScaleRecord[]).filter(scale =>
   !curatedIds.has(scale.id) && !curatedCodes.has(normalize(scale.code))
-)]
+).map((scale): ScaleRecord => {
+  const assessment = assessments[scale.id]
+  return assessment ? { ...scale, ...assessment, status: 'available' } : scale
+})
+
+export const scaleCatalog = [...curated.filter(scale => scale.status === 'available'), ...upstream.filter(scale => /^zh(?:-|$)/.test(scale.assessmentLocale ?? '')),
+  ...upstream.filter(scale => scale.status === 'available' && !/^zh(?:-|$)/.test(scale.assessmentLocale ?? '')),
+  ...curated.filter(scale => scale.status === 'reference'), ...upstream.filter(scale => scale.status === 'reference')]
 
 function normalize(text: string) {
   return text.normalize('NFKC').toLowerCase().replace(/[\p{P}\p{S}\s]+/gu, '')

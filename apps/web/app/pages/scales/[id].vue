@@ -67,6 +67,7 @@ function download() {
         <section class="info-section" aria-labelledby="sources-title">
           <h2 id="sources-title">来源与使用条件</h2>
           <p v-if="metadata">{{ metadata.rights }}</p>
+          <p v-if="scale.external && bundle" class="citation">{{ bundle.definition.scale_info.citation }}</p>
           <p v-if="scale.external?.license">OpenScales 标注的许可为 {{ scale.external.license }}。具体条件见来源页。</p>
           <ul class="source-list">
             <li v-for="source in sources" :key="source.url">
@@ -81,6 +82,7 @@ function download() {
         <template v-if="scale.status === 'available'">
           <h2>在线自评</h2>
           <p>免登录。答题和计分在你的浏览器内完成。</p>
+          <p v-if="scale.assessmentLocale">作答语言为{{ languageLabel(scale.assessmentLocale) }}。</p>
           <NuxtLink class="button button--dark" :to="'/assess/' + scale.id + '/'">免费自评</NuxtLink>
         </template>
         <template v-else>

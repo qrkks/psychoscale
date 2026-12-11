@@ -82,7 +82,8 @@ function languageSummary(languages: string[]) {
                 <li v-if="scale.population">{{ scale.population }}</li>
                 <li>{{ scale.itemCount }} 题</li>
                 <li v-if="scale.recall">{{ scale.recall }}</li>
-                <li v-if="scale.external?.languages.length">{{ languageSummary(scale.external.languages) }}</li>
+                <li v-if="scale.assessmentLocale">{{ languageLabel(scale.assessmentLocale) }}作答</li>
+                <li v-else-if="scale.external?.languages.length">{{ languageSummary(scale.external.languages) }}</li>
               </ul>
             </div>
             <NuxtLink

@@ -7,6 +7,7 @@
     "dev": "pnpm --filter @psychoscale/web dev",
     "generate": "pnpm --filter @psychoscale/web generate",
     "scales:sync": "node scripts/sync-openscales.mjs",
+    "scales:enable": "node scripts/enable-openscales.mjs",
     "preview": "pnpm --filter @psychoscale/web preview",
     "test": "pnpm --filter @psychoscale/web test",
     "typecheck": "pnpm --filter @psychoscale/web typecheck"

@@ -1,0 +1,292 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "Integrative Vitality Scale",
+      "code": "IVS",
+      "abbreviation": "IVS",
+      "description": "22-item self-report measure of integrative vitality based on traditional Eastern medicine and modern psychology. Assesses two subscales: physical vitality (items 1-11) and psychological vitality (items 12-22). Item 11 is reverse-scored.",
+      "citation": "Yoon, S. I., Park, H. Y., Chung, S. Y., & Kim, J. W. (2024). Development and validation of the Integrative Vitality Scale. Frontiers in Public Health, 12, 1452068. https://doi.org/10.3389/fpubh.2024.1452068",
+      "license": "CC BY 4.0",
+      "license_explanation": "Published in Frontiers in Public Health under Creative Commons Attribution 4.0 International License.",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "version": "1.0",
+      "url": "https://doi.org/10.3389/fpubh.2024.1452068",
+      "domain": "Well-being"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text."
+    },
+    "likert_options": {
+      "points": 5,
+      "min": 0,
+      "max": 4,
+      "labels": [
+        "likert_0",
+        "likert_1",
+        "likert_2",
+        "likert_3",
+        "likert_4"
+      ],
+      "question_head": "question_head"
+    },
+    "dimensions": [
+      {
+        "id": "physical",
+        "name": "Physical Vitality",
+        "description": "Bodily energy, strength, comfort, and physical well-being (items 1-11)."
+      },
+      {
+        "id": "psychological",
+        "name": "Psychological Vitality",
+        "description": "Passion, enthusiasm, confidence, hopefulness, and positive psychological outlook (items 12-22)."
+      }
+    ],
+    "items": [
+      {
+        "id": "ivs1",
+        "text_key": "ivs1",
+        "type": "likert",
+        "dimension": "physical"
+      },
+      {
+        "id": "ivs2",
+        "text_key": "ivs2",
+        "type": "likert",
+        "dimension": "physical"
+      },
+      {
+        "id": "ivs3",
+        "text_key": "ivs3",
+        "type": "likert",
+        "dimension": "physical"
+      },
+      {
+        "id": "ivs4",
+        "text_key": "ivs4",
+        "type": "likert",
+        "dimension": "physical"
+      },
+      {
+        "id": "ivs5",
+        "text_key": "ivs5",
+        "type": "likert",
+        "dimension": "physical"
+      },
+      {
+        "id": "ivs6",
+        "text_key": "ivs6",
+        "type": "likert",
+        "dimension": "physical"
+      },
+      {
+        "id": "ivs7",
+        "text_key": "ivs7",
+        "type": "likert",
+        "dimension": "physical"
+      },
+      {
+        "id": "ivs8",
+        "text_key": "ivs8",
+        "type": "likert",
+        "dimension": "physical"
+      },
+      {
+        "id": "ivs9",
+        "text_key": "ivs9",
+        "type": "likert",
+        "dimension": "physical"
+      },
+      {
+        "id": "ivs10",
+        "text_key": "ivs10",
+        "type": "likert",
+        "dimension": "physical"
+      },
+      {
+        "id": "ivs11",
+        "text_key": "ivs11",
+        "type": "likert",
+        "dimension": "physical"
+      },
+      {
+        "id": "ivs12",
+        "text_key": "ivs12",
+        "type": "likert",
+        "dimension": "psychological"
+      },
+      {
+        "id": "ivs13",
+        "text_key": "ivs13",
+        "type": "likert",
+        "dimension": "psychological"
+      },
+      {
+        "id": "ivs14",
+        "text_key": "ivs14",
+        "type": "likert",
+        "dimension": "psychological"
+      },
+      {
+        "id": "ivs15",
+        "text_key": "ivs15",
+        "type": "likert",
+        "dimension": "psychological"
+      },
+      {
+        "id": "ivs16",
+        "text_key": "ivs16",
+        "type": "likert",
+        "dimension": "psychological"
+      },
+      {
+        "id": "ivs17",
+        "text_key": "ivs17",
+        "type": "likert",
+        "dimension": "psychological"
+      },
+      {
+        "id": "ivs18",
+        "text_key": "ivs18",
+        "type": "likert",
+        "dimension": "psychological"
+      },
+      {
+        "id": "ivs19",
+        "text_key": "ivs19",
+        "type": "likert",
+        "dimension": "psychological"
+      },
+      {
+        "id": "ivs20",
+        "text_key": "ivs20",
+        "type": "likert",
+        "dimension": "psychological"
+      },
+      {
+        "id": "ivs21",
+        "text_key": "ivs21",
+        "type": "likert",
+        "dimension": "psychological"
+      },
+      {
+        "id": "ivs22",
+        "text_key": "ivs22",
+        "type": "likert",
+        "dimension": "psychological"
+      }
+    ],
+    "scoring": {
+      "physical": {
+        "description": "Sum of physical vitality items (0-44). Higher scores indicate greater physical vitality. Item 11 is reverse-scored.",
+        "method": "sum_coded",
+        "items": {
+          "ivs1": 1,
+          "ivs2": 1,
+          "ivs3": 1,
+          "ivs4": 1,
+          "ivs5": 1,
+          "ivs6": 1,
+          "ivs7": 1,
+          "ivs8": 1,
+          "ivs9": 1,
+          "ivs10": 1,
+          "ivs11": -1
+        }
+      },
+      "psychological": {
+        "description": "Sum of psychological vitality items (0-44). Higher scores indicate greater psychological vitality.",
+        "method": "sum_coded",
+        "items": [
+          "ivs12",
+          "ivs13",
+          "ivs14",
+          "ivs15",
+          "ivs16",
+          "ivs17",
+          "ivs18",
+          "ivs19",
+          "ivs20",
+          "ivs21",
+          "ivs22"
+        ]
+      }
+    }
+  },
+  "translations": {
+    "en": {
+      "likert_0": "Not at all",
+      "likert_1": "A little",
+      "likert_2": "Moderately",
+      "likert_3": "Quite a bit",
+      "likert_4": "Very much",
+      "question_head": "The items below are things you could experience physically or psychologically in your daily life. Please read each item carefully and check how much it matches your usual experience over the past two weeks.",
+      "ivs1": "I feel refreshed.",
+      "ivs2": "My body is full of energy.",
+      "ivs3": "My limbs feel strong and light.",
+      "ivs4": "I feel rejuvenated when I wake up in the morning.",
+      "ivs5": "My chest feels clear and fresh.",
+      "ivs6": "My breathing feels comfortable.",
+      "ivs7": "I am full of energy even if I go out for two days in a row (excluding going out for work or study).",
+      "ivs8": "I don't get tired even if I walk or stand for more than 30 minutes.",
+      "ivs9": "My body doesn't feel stiff anywhere.",
+      "ivs10": "My lower abdomen is warm.",
+      "ivs11": "My head feels heavy and achy.",
+      "ivs12": "I have a passion for life.",
+      "ivs13": "I am active and enthusiastic in everything I do.",
+      "ivs14": "I am confident.",
+      "ivs15": "I look forward to every new day.",
+      "ivs16": "I feel hopeful about the future.",
+      "ivs17": "I am usually cheerful.",
+      "ivs18": "I am pleasantly immersed when I am doing something.",
+      "ivs19": "I am excited by the idea of what I want to do.",
+      "ivs20": "I find a positive side even in difficult situations.",
+      "ivs21": "I find it interesting and fun even if something is repeated.",
+      "ivs22": "I wonder about the meaning of the things I experience.",
+      "debrief": "Thank you for completing the Integrative Vitality Scale."
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "ivs",
+    "versionId": "openscales-ivs-1.0-en",
+    "locale": "en",
+    "edition": "OpenScales 版 1.0",
+    "rights": "题项许可为 CC BY 4.0。沿用 OpenScales 的题项及计分编码，保留作者与来源署名。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=IVS&repo=open"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "outcome": {
+      "dimension": "physical",
+      "label": "Physical Vitality",
+      "maximum": 44,
+      "method": "取 11 题，其中 1 题反向计分，随后相加。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 0
+    },
+    "additionalOutcomes": [
+      {
+        "dimension": "psychological",
+        "label": "Psychological Vitality",
+        "maximum": 44,
+        "method": "取 11 题相加。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "phq9": {
+    "versionId": "openscales-phq9-1.0-zh-cn",
+    "assessmentFile": "openscales/phq9.osd",
+    "assessmentLocale": "zh-cn",
+    "instrumentTitle": "PHQ-9 抑郁症状自评",
+    "population": "成人",
+    "recall": "过去两周"
+  },
+  "bps": {
+    "versionId": "openscales-bps-1.0-en",
+    "assessmentFile": "openscales/bps.osd",
+    "assessmentLocale": "en",
+    "itemCount": 15,
+    "population": "青少年"
+  },
+  "rand-iaql": {
+    "versionId": "openscales-rand-iaql-1.0-en",
+    "assessmentFile": "openscales/rand-iaql.osd",
+    "assessmentLocale": "en"
+  },
+  "rand-iaql-12": {
+    "versionId": "openscales-rand-iaql-12-1.0-en",
+    "assessmentFile": "openscales/rand-iaql-12.osd",
+    "assessmentLocale": "en"
+  },
+  "rand-iaql-4": {
+    "versionId": "openscales-rand-iaql-4-1.0-en",
+    "assessmentFile": "openscales/rand-iaql-4.osd",
+    "assessmentLocale": "en"
+  },
+  "save6": {
+    "versionId": "openscales-save6-1.0-en",
+    "assessmentFile": "openscales/save6.osd",
+    "assessmentLocale": "en"
+  },
+  "bfnes": {
+    "versionId": "openscales-bfnes-1.0-en",
+    "assessmentFile": "openscales/bfnes.osd",
+    "assessmentLocale": "en"
+  },
+  "catq": {
+    "versionId": "openscales-catq-1.0-en",
+    "assessmentFile": "openscales/catq.osd",
+    "assessmentLocale": "en"
+  },
+  "cesd": {
+    "versionId": "openscales-cesd-1.0-en",
+    "assessmentFile": "openscales/cesd.osd",
+    "assessmentLocale": "en"
+  },
+  "cmciss": {
+    "versionId": "openscales-cmciss-1.0-en",
+    "assessmentFile": "openscales/cmciss.osd",
+    "assessmentLocale": "en"
+  },
+  "gds15": {
+    "versionId": "openscales-gds15-1.0-en",
+    "assessmentFile": "openscales/gds15.osd",
+    "assessmentLocale": "en",
+    "population": "老年人",
+    "recall": "过去一周"
+  },
+  "pswq": {
+    "versionId": "openscales-pswq-1.0-en",
+    "assessmentFile": "openscales/pswq.osd",
+    "assessmentLocale": "en"
+  },
+  "raads14": {
+    "versionId": "openscales-raads14-1.0-en",
+    "assessmentFile": "openscales/raads14.osd",
+    "assessmentLocale": "en"
+  },
+  "ivs": {
+    "versionId": "openscales-ivs-1.0-en",
+    "assessmentFile": "openscales/ivs.osd",
+    "assessmentLocale": "en"
+  },
+  "brcs": {
+    "versionId": "openscales-brcs-1.0-en",
+    "assessmentFile": "openscales/brcs.osd",
+    "assessmentLocale": "en"
+  },
+  "cfsr": {
+    "versionId": "openscales-cfsr-1.0-en",
+    "assessmentFile": "openscales/cfsr.osd",
+    "assessmentLocale": "en"
+  },
+  "dai10": {
+    "versionId": "openscales-dai10-1.0-en",
+    "assessmentFile": "openscales/dai10.osd",
+    "assessmentLocale": "en"
+  },
+  "oas": {
+    "versionId": "openscales-oas-1.0-en",
+    "assessmentFile": "openscales/oas.osd",
+    "assessmentLocale": "en"
+  },
+  "rses": {
+    "versionId": "openscales-rses-1.0-en",
+    "assessmentFile": "openscales/rses.osd",
+    "assessmentLocale": "en"
+  },
+  "sfive": {
+    "versionId": "openscales-sfive-1.0-en",
+    "assessmentFile": "openscales/sfive.osd",
+    "assessmentLocale": "en"
+  },
+  "sgm": {
+    "versionId": "openscales-sgm-1.0-en",
+    "assessmentFile": "openscales/sgm.osd",
+    "assessmentLocale": "en"
+  },
+  "spasa": {
+    "versionId": "openscales-spasa-1.0-en",
+    "assessmentFile": "openscales/spasa.osd",
+    "assessmentLocale": "en"
+  },
+  "maia": {
+    "versionId": "openscales-maia-1.0-en",
+    "assessmentFile": "openscales/maia.osd",
+    "assessmentLocale": "en"
+  },
+  "shas": {
+    "versionId": "openscales-shas-1.0-en",
+    "assessmentFile": "openscales/shas.osd",
+    "assessmentLocale": "en"
+  },
+  "aaq-s": {
+    "versionId": "openscales-aaq-s-1.0-en",
+    "assessmentFile": "openscales/aaq-s.osd",
+    "assessmentLocale": "en"
+  },
+  "cia": {
+    "versionId": "openscales-cia-1.0-en",
+    "assessmentFile": "openscales/cia.osd",
+    "assessmentLocale": "en"
+  },
+  "csq-sf": {
+    "versionId": "openscales-csq-sf-1.0-en",
+    "assessmentFile": "openscales/csq-sf.osd",
+    "assessmentLocale": "en"
+  },
+  "erq": {
+    "versionId": "openscales-erq-1.0-en",
+    "assessmentFile": "openscales/erq.osd",
+    "assessmentLocale": "en"
+  },
+  "evs": {
+    "versionId": "openscales-evs-1.0-en",
+    "assessmentFile": "openscales/evs.osd",
+    "assessmentLocale": "en"
+  },
+  "ffmq": {
+    "versionId": "openscales-ffmq-1.0-en",
+    "assessmentFile": "openscales/ffmq.osd",
+    "assessmentLocale": "en"
+  },
+  "ffmq15": {
+    "versionId": "openscales-ffmq15-1.0-en",
+    "assessmentFile": "openscales/ffmq15.osd",
+    "assessmentLocale": "en"
+  },
+  "fowars": {
+    "versionId": "openscales-fowars-1.0-en",
+    "assessmentFile": "openscales/fowars.osd",
+    "assessmentLocale": "en"
+  },
+  "ipss3": {
+    "versionId": "openscales-ipss3-1.0-en",
+    "assessmentFile": "openscales/ipss3.osd",
+    "assessmentLocale": "en"
+  },
+  "oxpos": {
+    "versionId": "openscales-oxpos-1.0-en",
+    "assessmentFile": "openscales/oxpos.osd",
+    "assessmentLocale": "en"
+  },
+  "paradise24": {
+    "versionId": "openscales-paradise24-1.0-en",
+    "assessmentFile": "openscales/paradise24.osd",
+    "assessmentLocale": "en"
+  },
+  "ppts": {
+    "versionId": "openscales-ppts-1.0-en",
+    "assessmentFile": "openscales/ppts.osd",
+    "assessmentLocale": "en"
+  },
+  "rgpts": {
+    "versionId": "openscales-rgpts-1.0-en",
+    "assessmentFile": "openscales/rgpts.osd",
+    "assessmentLocale": "en"
+  },
+  "sibord": {
+    "versionId": "openscales-sibord-1.0-en",
+    "assessmentFile": "openscales/sibord.osd",
+    "assessmentLocale": "en"
+  },
+  "adai10": {
+    "versionId": "openscales-adai10-1.0-en",
+    "assessmentFile": "openscales/adai10.osd",
+    "assessmentLocale": "en"
+  },
+  "adak22": {
+    "versionId": "openscales-adak22-1.0-en",
+    "assessmentFile": "openscales/adak22.osd",
+    "assessmentLocale": "en"
+  },
+  "bmcq": {
+    "versionId": "openscales-bmcq-1.0-en",
+    "assessmentFile": "openscales/bmcq.osd",
+    "assessmentLocale": "en"
+  },
+  "crave": {
+    "versionId": "openscales-crave-1.0-en",
+    "assessmentFile": "openscales/crave.osd",
+    "assessmentLocale": "en"
+  },
+  "mos-mopa": {
+    "versionId": "openscales-mos-mopa-1.0-en",
+    "assessmentFile": "openscales/mos-mopa.osd",
+    "assessmentLocale": "en"
+  },
+  "paa": {
+    "versionId": "openscales-paa-1.0-en",
+    "assessmentFile": "openscales/paa.osd",
+    "assessmentLocale": "en"
+  },
+  "pbsm": {
+    "versionId": "openscales-pbsm-1.0-en",
+    "assessmentFile": "openscales/pbsm.osd",
+    "assessmentLocale": "en"
+  },
+  "psq18": {
+    "versionId": "openscales-psq18-1.0-en",
+    "assessmentFile": "openscales/psq18.osd",
+    "assessmentLocale": "en"
+  },
+  "vsq9": {
+    "versionId": "openscales-vsq9-1.0-en",
+    "assessmentFile": "openscales/vsq9.osd",
+    "assessmentLocale": "en"
+  },
+  "aaq-us": {
+    "versionId": "openscales-aaq-us-1.0-en",
+    "assessmentFile": "openscales/aaq-us.osd",
+    "assessmentLocale": "en"
+  },
+  "awes": {
+    "versionId": "openscales-awes-1.0-en",
+    "assessmentFile": "openscales/awes.osd",
+    "assessmentLocale": "en"
+  }
+}

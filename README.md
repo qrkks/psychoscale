@@ -42,7 +42,9 @@ pnpm scales:sync --from manifest.json --apply
 
 `--limit` 指批量目录的目标总数，默认为 100。同步保留已发布条目的 ID，优先使用人工目录中的同一量表。上游暂时缺失的记录保留并列入报告。为批量条目补写人工记录时，沿用它现有的页面 ID，避免已分享的链接失效。
 
-`data/scales/catalog.json` 存放人工条目，`data/scales/openscales.json` 存放生成的快照。静态构建直接读取两份本地目录。开通在线自评时，在人工目录关联已核验的 `.osd` 文件，浏览器进入相应页面后才加载题项。
+`data/scales/catalog.json` 存放人工条目，`data/scales/openscales.json` 存放生成的快照。批量开通自评的条目另在 `data/scales/openscales-assessments.json` 关联已核验的 `.osd` 文件。浏览器进入对应页面后加载题项并在本地计算所有已定义的分数。
+
+使用 `pnpm scales:enable --from <目录>` 批量核对题项、译文、许可和计分。输入文件按目录 ID 命名，扩展名为 `.osd` 或 `.json`。命令输出可开通条目和待核对原因。审阅报告后加 `--apply` 写入本地数据。批量自评展示原计分规则的数值和计分依据，量表常模与诊断解释由相应专业人员结合人群与场景判断。
 
 ## 技术栈
 

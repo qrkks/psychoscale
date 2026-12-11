@@ -11,8 +11,8 @@ export type Condition =
 interface ResponseScale {
   points: number
   min: number
-  max: number
-  labels: string[]
+  max?: number
+  labels: (string | null)[]
   question_head?: string
   order?: 'ascending' | 'descending'
 }
@@ -35,6 +35,20 @@ interface Item {
 }
 
 type Threshold = { min: number; max: number; label: string }
+type Interpretation = { description: string; nextStep: string }
+
+export interface Outcome {
+  dimension: string
+  label?: string
+  minimum?: number
+  maximum: number
+  rawMaximum?: number
+  method: string
+  direction?: string
+  interpretations: Record<string, Interpretation>
+  defaultInterpretation?: Interpretation
+  showBands?: boolean
+}
 
 interface Rule {
   method: 'sum_coded' | 'mean_coded'
@@ -63,16 +77,9 @@ export interface OsdBundle {
     rights: string
     allowRedistribution?: boolean
     sources: { label: string; url: string }[]
-    outcome: {
-      dimension: string
-      minimum?: number
-      maximum: number
-      rawMaximum?: number
-      method: string
-      direction: string
-      interpretations: Record<string, { description: string; nextStep: string }>
-      defaultInterpretation?: { description: string; nextStep: string }
-    }
+    outcome: Outcome
+    additionalOutcomes?: Outcome[]
+    supportItem?: string
   }
 }
 
@@ -95,9 +102,10 @@ function validateCondition(condition: Condition, seen: Set<string>, parameters: 
 }
 
 function responseScale(definition: OsdBundle['definition'], item: Item) {
-  return item.response_scale
+  const scale = item.response_scale
     ? definition.response_scales?.[item.response_scale]
     : definition.likert_options ?? definition.response_scales?.default
+  return scale && { ...scale, max: scale.max ?? scale.min + scale.points - 1 }
 }
 
 export function parseOsd(raw: string): OsdBundle {
@@ -131,7 +139,7 @@ export function parseOsd(raw: string): OsdBundle {
       const scale = responseScale(definition, item)
       if (!scale || !Number.isInteger(scale.points) || scale.points < 2 ||
         scale.max - scale.min + 1 !== scale.points || scale.labels.length !== scale.points ||
-        scale.labels.some(key => !labels[key]) || (scale.question_head && !labels[scale.question_head])) {
+          scale.labels.some(key => key !== null && !labels[key]) || (scale.question_head && !labels[scale.question_head])) {
         throw new Error('选项或译文不完整：' + item.id)
       }
     }
@@ -142,7 +150,9 @@ export function parseOsd(raw: string): OsdBundle {
   }
 
   const scored = new Map(definition.items.map(item => [item.id, item]))
-  if (!definition.scoring[meta.outcome.dimension]) throw new Error('结果页引用的计分维度不存在')
+  if ([meta.outcome, ...(meta.additionalOutcomes ?? [])].some(outcome => !definition.scoring[outcome.dimension])) {
+    throw new Error('结果页引用的计分维度不存在')
+  }
   for (const rule of Object.values(definition.scoring)) {
     if (!['sum_coded', 'mean_coded'].includes(rule.method) || !rule.items ||
         ['scores', 'value_map', 'item_coding', 'variants'].some(key => Object.hasOwn(rule, key))) {
@@ -169,6 +179,10 @@ export function translate(bundle: OsdBundle, key?: string): string {
   return key ? bundle.translations[bundle['x-psychoscale'].locale]![key] ?? '' : ''
 }
 
+export function getQuestionHead(bundle: OsdBundle, item: Item) {
+  return translate(bundle, item.question_head ?? (item.type === 'likert' ? responseScale(bundle.definition, item)?.question_head : undefined))
+}
+
 export function getOptions(bundle: OsdBundle, item: Item) {
   if (item.type === 'multi') {
     return item.options!.map(option => ({ label: translate(bundle, option.text_key), value: option.value }))
@@ -176,7 +190,10 @@ export function getOptions(bundle: OsdBundle, item: Item) {
   if (item.type !== 'likert') return []
 
   const scale = responseScale(bundle.definition, item)!
-  const options = scale.labels.map((key, offset) => ({ label: translate(bundle, key), value: scale.min + offset }))
+  const options = scale.labels.map((key, offset) => ({
+    label: key === null ? String(scale.min + offset) : translate(bundle, key),
+    value: scale.min + offset
+  }))
   if (item.likert_reverse ?? scale.order === 'descending') options.reverse()
   return options
 }
@@ -223,11 +240,7 @@ export function getPresentation(bundle: OsdBundle, answers: Answers) {
   return { visible, questions, activeAnswers, missing: questions.filter(item => activeAnswers[item.id] === undefined) }
 }
 
-export function getResult(bundle: OsdBundle, answers: Answers) {
-  const { missing, activeAnswers } = getPresentation(bundle, answers)
-  if (missing.length) return null
-
-  const outcome = bundle['x-psychoscale'].outcome
+function scoreOutcome(bundle: OsdBundle, activeAnswers: Answers, outcome: Outcome) {
   const rule = bundle.definition.scoring[outcome.dimension]!
   const included = Array.isArray(rule.items) ? rule.items.map(id => [id, 1] as const) : Object.entries(rule.items)
   const scores: number[] = []
@@ -252,10 +265,28 @@ export function getResult(bundle: OsdBundle, answers: Answers) {
     if (step.op === 'subtract') return score - step.value
     return score + step.value
   }, raw)
-  const band = rule.norms?.thresholds.find(range => value >= range.min && value <= range.max)
+  const band = outcome.showBands === false ? undefined : rule.norms?.thresholds?.find(range => value >= range.min && value <= range.max)
   const interpretation = (band ? outcome.interpretations[band.label] : undefined) ?? outcome.defaultInterpretation
 
   return { raw, value, band: band?.label, interpretation }
+}
+
+export function getAssessmentResults(bundle: OsdBundle, answers: Answers) {
+  const { missing, activeAnswers } = getPresentation(bundle, answers)
+  if (missing.length) return null
+
+  const { outcome, additionalOutcomes = [] } = bundle['x-psychoscale']
+  const results = []
+  for (const entry of [outcome, ...additionalOutcomes]) {
+    const score = scoreOutcome(bundle, activeAnswers, entry)
+    if (!score) return null
+    results.push({ outcome: entry, score })
+  }
+  return results
+}
+
+export function getResult(bundle: OsdBundle, answers: Answers) {
+  return getAssessmentResults(bundle, answers)?.[0]?.score ?? null
 }
 
 export function exportOsd(bundle: OsdBundle) {

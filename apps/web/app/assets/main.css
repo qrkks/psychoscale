@@ -337,6 +337,8 @@ h1, h2, h3 { line-height: 1.3; }
 .question-input { width: min(100%, 25rem); min-height: 2.75rem; border: 1px solid var(--control-line); border-radius: .48rem; padding: .4rem .6rem; }
 .question--missing legend { text-decoration: underline; text-underline-offset: .18em; }
 .field-error { margin-top: .5rem; font-size: .9rem; font-weight: 650; }
+.assessment-support { margin-block: 1rem; padding: 1rem 1.15rem; border: 1px solid var(--control-line); border-radius: var(--radius-control); background: var(--quiet); color: var(--quiet-ink); }
+.assessment-support p + p { margin-top: .45rem; }
 .form-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem; margin-top: 1.25rem; }
 
 .score-card {
@@ -358,6 +360,7 @@ h1, h2, h3 { line-height: 1.3; }
 .score-meter::-webkit-meter-optimum-value { background: var(--accent); border-radius: 999px; }
 .score-meter::-moz-meter-bar { background: var(--accent); }
 .score-card > p + p { margin-top: .3rem; }
+.score-card + .score-card { margin-top: .85rem; }
 .result-section h2:not(:first-child) { margin-top: 1.25rem; }
 
 @media (max-width: 44rem) {

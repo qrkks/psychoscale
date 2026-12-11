@@ -1,6 +1,5 @@
 import { fileURLToPath } from 'node:url'
-import catalog from '../../data/scales/catalog.json'
-import imported from '../../data/scales/openscales.json'
+import { scaleCatalog } from './app/lib/catalog'
 
 const scaleDirectory = fileURLToPath(new URL('../../data/scales/', import.meta.url))
 
@@ -32,10 +31,9 @@ export default defineNuxtConfig({
       routes: [
         '/',
         '/search/',
-        ...catalog.flatMap(scale => scale.status === 'available'
+        ...scaleCatalog.flatMap(scale => scale.status === 'available'
           ? ['/scales/' + scale.id + '/', '/assess/' + scale.id + '/']
-          : ['/scales/' + scale.id + '/']),
-        ...imported.map(scale => '/scales/' + scale.id + '/')
+          : ['/scales/' + scale.id + '/'])
       ]
     }
   }

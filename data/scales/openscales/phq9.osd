@@ -1,0 +1,194 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "Patient Health Questionnaire-9",
+      "code": "PHQ9",
+      "abbreviation": "PHQ-9",
+      "description": "9-item depression screening tool measuring symptom severity over the past 2 weeks. Scores range from 0 to 27. A score of ≥10 has 88% sensitivity and 88% specificity for major depression. Note: The PHQ-8 is this scale with item 9 (suicidal/self-harm thoughts) omitted, for use in contexts where adequate intervention for suicidal ideation cannot be provided (e.g., large population surveys). PHQ-8 uses the same scoring cutoffs. See Kroenke et al. (2009), https://doi.org/10.1016/j.jad.2008.06.026.",
+      "citation": "Kroenke, K., Spitzer, R. L., & Williams, J. B. (2001). The PHQ-9: Validity of a brief depression severity measure. Journal of General Internal Medicine, 16(9), 606-613. https://doi.org/10.1046/j.1525-1497.2001.016009606.x",
+      "license": "free to use",
+      "license_explanation": "Pfizer released all PHQ and GAD-7 screeners without copyright restriction. The phqscreeners.com terms of use state: 'Content found at the PHQ Screeners site is expressly exempted from Pfizer's general copyright restrictions; content found on the PHQ Screeners site is free for download and use as stated within the PHQ Screeners site.' No permission is required to reproduce, translate, display, or distribute.",
+      "license_url": "https://www.phqscreeners.com/",
+      "version": "1.0",
+      "url": "https://doi.org/10.1046/j.1525-1497.2001.016009606.x",
+      "domain": "Mental Health"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale administers the fixed nine-item PHQ-9."
+    },
+    "likert_options": {
+      "points": 4,
+      "min": 0,
+      "max": 3,
+      "labels": [
+        "likert_1",
+        "likert_2",
+        "likert_3",
+        "likert_4"
+      ],
+      "question_head": "question_head"
+    },
+    "dimensions": [
+      {
+        "id": "depression",
+        "name": "Depression Severity"
+      }
+    ],
+    "items": [
+      {
+        "id": "phq1",
+        "text_key": "phq1",
+        "type": "likert"
+      },
+      {
+        "id": "phq2",
+        "text_key": "phq2",
+        "type": "likert"
+      },
+      {
+        "id": "phq3",
+        "text_key": "phq3",
+        "type": "likert"
+      },
+      {
+        "id": "phq4",
+        "text_key": "phq4",
+        "type": "likert"
+      },
+      {
+        "id": "phq5",
+        "text_key": "phq5",
+        "type": "likert"
+      },
+      {
+        "id": "phq6",
+        "text_key": "phq6",
+        "type": "likert"
+      },
+      {
+        "id": "phq7",
+        "text_key": "phq7",
+        "type": "likert"
+      },
+      {
+        "id": "phq8",
+        "text_key": "phq8",
+        "type": "likert"
+      },
+      {
+        "id": "phq9",
+        "text_key": "phq9",
+        "type": "likert"
+      }
+    ],
+    "scoring": {
+      "depression": {
+        "description": "Sum of all items (0-27 for PHQ-9, 0-24 for PHQ-8). Severity: 0-4 minimal, 5-9 mild, 10-14 moderate, 15-19 moderately severe, 20-27 severe.",
+        "method": "sum_coded",
+        "items": [
+          "phq1",
+          "phq2",
+          "phq3",
+          "phq4",
+          "phq5",
+          "phq6",
+          "phq7",
+          "phq8",
+          "phq9"
+        ],
+        "norms": {
+          "thresholds": [
+            {
+              "min": 0,
+              "max": 4,
+              "label": "Minimal"
+            },
+            {
+              "min": 5,
+              "max": 9,
+              "label": "Mild"
+            },
+            {
+              "min": 10,
+              "max": 14,
+              "label": "Moderate"
+            },
+            {
+              "min": 15,
+              "max": 19,
+              "label": "Moderately Severe"
+            },
+            {
+              "min": 20,
+              "max": 27,
+              "label": "Severe"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "likert_1": "从来沒有",
+      "likert_2": "有几天",
+      "likert_3": "刚超过 一半 天数",
+      "likert_4": "接近 每天",
+      "question_head": "在过去两周，您经常受到以下问题的困扰吗?",
+      "phq1": "做任何事都觉得沉闷或者根本不想做任何事",
+      "phq2": "情绪低落、抑郁或绝望",
+      "phq4": "觉得疲倦或沒有活力",
+      "phq5": "胃口极差或饮食过量",
+      "phq6": "不喜欢自己──觉得自己做得不好、对自己失望或有负家人 期望",
+      "phq7": "难于集中精神做事，例如看报纸或看电视",
+      "phq8": "其它人反映你行动或说话迟缓；或者相反，你比平常活动更 多──坐立不安、停不下来",
+      "phq9": "想到自己最好去死或者自残",
+      "debrief": "Thank you for completing this questionnaire.",
+      "phq3": "难于入睡；半夜会醒，或相反，睡觉时间过多"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "phq9",
+    "versionId": "openscales-phq9-1.0-zh-cn",
+    "locale": "zh-cn",
+    "edition": "OpenScales 大陆简体中文版 · PHQ-9 九项版",
+    "rights": "PHQ 手册允许复制、翻译、展示和分发。中文题项及 OSD 编码来自 OpenScales。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=PHQ9&repo=open"
+      },
+      {
+        "label": "PHQ 原版手册与计分",
+        "url": "https://www.hss.gov.nt.ca/professionals/sites/professionals/files/resources/instruction-manual-phq-scoring.pdf"
+      },
+      {
+        "label": "PHQ-9 第九项的随访说明",
+        "url": "https://recursos.opas.org.br/en/tools/phq-9"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://www.phqscreeners.com/"
+      }
+    ],
+    "outcome": {
+      "dimension": "depression",
+      "label": "总分",
+      "maximum": 27,
+      "method": "取 9 题相加。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 0,
+      "direction": "分数范围为 0–27。分数越高，表示过去两周报告的抑郁相关症状越频繁。"
+    },
+    "additionalOutcomes": [],
+    "supportItem": "phq9"
+  }
+}
