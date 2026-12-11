@@ -1,0 +1,7 @@
+node_modules/
+.nuxt/
+.output/
+/apps/web/dist/
+output/
+.playwright-cli/
+*.log

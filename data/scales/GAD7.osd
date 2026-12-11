@@ -1,0 +1,97 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "广泛性焦虑量表（中国大陆简体中文）",
+      "code": "GAD7",
+      "description": "过去两周的焦虑症状频度。使用 PHQ Screeners 的中国大陆简体中文表单。",
+      "citation": "Spitzer RL, Kroenke K, Williams JBW, Löwe B. A Brief Measure for Assessing Generalized Anxiety Disorder: The GAD-7. Arch Intern Med. 2006;166(10):1092–1097. 本量表开发获得 Pfizer Inc. 教育基金支持。简体中文版：https://projectteachny.org/app/uploads/2022/07/GAD7_Simplified-Chinese-for-Mainland-China.pdf",
+      "license": "No permission required to reproduce, translate, display, or distribute.",
+      "version": "1.0",
+      "url": "https://doi.org/10.1001/archinte.166.10.1092"
+    },
+    "likert_options": {
+      "points": 4,
+      "min": 0,
+      "max": 3,
+      "labels": ["choice0", "choice1", "choice2", "choice3"]
+    },
+    "dimensions": [{ "id": "anxiety", "name": "焦虑症状" }],
+    "items": [
+      { "id": "instructions", "type": "inst", "text_key": "instructions" },
+      { "id": "gad1", "type": "likert", "text_key": "gad1" },
+      { "id": "gad2", "type": "likert", "text_key": "gad2" },
+      { "id": "gad3", "type": "likert", "text_key": "gad3" },
+      { "id": "gad4", "type": "likert", "text_key": "gad4" },
+      { "id": "gad5", "type": "likert", "text_key": "gad5" },
+      { "id": "gad6", "type": "likert", "text_key": "gad6" },
+      { "id": "gad7", "type": "likert", "text_key": "gad7" }
+    ],
+    "scoring": {
+      "anxiety": {
+        "method": "sum_coded",
+        "items": ["gad1", "gad2", "gad3", "gad4", "gad5", "gad6", "gad7"],
+        "norms": {
+          "thresholds": [
+            { "min": 0, "max": 4, "label": "焦虑症状较少" },
+            { "min": 5, "max": 9, "label": "轻度焦虑症状" },
+            { "min": 10, "max": 14, "label": "中度焦虑症状" },
+            { "min": 15, "max": 21, "label": "重度焦虑症状" }
+          ]
+        }
+      }
+    }
+  },
+  "translations": {
+    "zh": {
+      "instructions": "在过去两周，您经常受到以下问题的困扰吗？",
+      "choice0": "从来没有",
+      "choice1": "有几天",
+      "choice2": "刚超过一半天数",
+      "choice3": "接近每天",
+      "gad1": "感觉心神不安、焦虑或高度紧张",
+      "gad2": "不能停止或控制担心",
+      "gad3": "为各种各样的事情过度担心",
+      "gad4": "难以放松",
+      "gad5": "非常不安静以至于难以坐定",
+      "gad6": "变得易恼火或易急躁",
+      "gad7": "害怕发生可怕的事情"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "gad-7",
+    "versionId": "gad-7-zh-cn",
+    "locale": "zh",
+    "edition": "PHQ Screeners · 中国大陆简体中文版",
+    "rights": "采用 PHQ Screeners 的大陆简体表单。原表单注明复制、翻译、展示和分发无需许可。",
+    "allowRedistribution": true,
+    "sources": [
+      { "label": "中国大陆简体中文版（Project TEACH 存档）", "url": "https://projectteachny.org/app/uploads/2022/07/GAD7_Simplified-Chinese-for-Mainland-China.pdf" },
+      { "label": "PHQ 与 GAD-7 使用手册", "url": "https://www.hss.gov.nt.ca/professionals/sites/professionals/files/resources/instruction-manual-phq-scoring.pdf#page=6" }
+    ],
+    "outcome": {
+      "dimension": "anxiety",
+      "maximum": 21,
+      "method": "将七题的选项分数相加，每题 0 到 3 分，总分 0 到 21 分。",
+      "direction": "分数越高，表示过去两周报告的焦虑症状越频繁。常用分界点为 5、10 和 15 分。",
+      "interpretations": {
+        "焦虑症状较少": {
+          "description": "根据这次作答，量表所涵盖的焦虑症状在过去两周出现较少。",
+          "nextStep": "如果仍有持续困扰或生活受到影响，可以把具体情境和感受记录下来，必要时与专业人员沟通。"
+        },
+        "轻度焦虑症状": {
+          "description": "根据使用手册的分级，这次得分落在轻度焦虑症状范围。",
+          "nextStep": "可以留意担心通常在什么情况下出现。如果持续困扰你，可以向医生或心理健康专业人员咨询。"
+        },
+        "中度焦虑症状": {
+          "description": "根据使用手册的分级，这次得分落在中度焦虑症状范围。",
+          "nextStep": "手册建议从 10 分起考虑进一步评估。可以和医生或心理健康专业人员讨论近期的困扰。"
+        },
+        "重度焦虑症状": {
+          "description": "根据使用手册的分级，这次得分落在重度焦虑症状范围。",
+          "nextStep": "建议尽早和医生或心理健康专业人员联系，可以带上这次结果，说明它对日常生活的影响。"
+        }
+      }
+    }
+  }
+}

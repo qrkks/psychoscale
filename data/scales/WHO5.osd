@@ -1,0 +1,94 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "世界卫生组织五项身心健康指标（中国大陆简体中文）",
+      "code": "WHO5",
+      "description": "过去两周的心理幸福感自评。简体中文题项来源于 WHO 发布的 Chinese PR 表单，保留原有计分和选项顺序。",
+      "citation": "World Health Organization. The World Health Organization-Five Well-Being Index (WHO-5). Geneva: World Health Organization; 2024. License: CC BY-NC-SA 3.0 IGO. 简体中文译本由 Ernest Volinn 协调，题项来源：https://cdn.who.int/media/docs/default-source/mental-health/five-well-being-index-(who-5)/who5_chinese_pr.pdf",
+      "license": "CC BY-NC-SA 3.0 IGO",
+      "version": "1.0",
+      "url": "https://www.who.int/publications/m/item/WHO-UCN-MSD-MHE-2024.01"
+    },
+    "implementation": {
+      "author": "PsychoScale",
+      "license": "CC BY-NC-SA 3.0 IGO",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/igo/",
+      "notes": "数字化保留原题及响应选项。站点界面及结果说明由 PsychoScale 编写，使用本量表不代表 WHO 背书。"
+    },
+    "likert_options": {
+      "points": 6,
+      "min": 0,
+      "max": 5,
+      "labels": ["choice0", "choice1", "choice2", "choice3", "choice4", "choice5"]
+    },
+    "dimensions": [{ "id": "wellbeing", "name": "心理幸福感" }],
+    "items": [
+      { "id": "instructions", "type": "inst", "text_key": "instructions" },
+      { "id": "who1", "type": "likert", "text_key": "who1", "likert_reverse": true },
+      { "id": "who2", "type": "likert", "text_key": "who2", "likert_reverse": true },
+      { "id": "who3", "type": "likert", "text_key": "who3", "likert_reverse": true },
+      { "id": "who4", "type": "likert", "text_key": "who4", "likert_reverse": true },
+      { "id": "who5", "type": "likert", "text_key": "who5", "likert_reverse": true }
+    ],
+    "scoring": {
+      "wellbeing": {
+        "method": "sum_coded",
+        "items": ["who1", "who2", "who3", "who4", "who5"],
+        "transform": [{ "op": "multiply", "value": 4 }],
+        "norms": {
+          "thresholds": [
+            { "min": 0, "max": 48, "label": "近期幸福感偏低" },
+            { "min": 52, "max": 100, "label": "达到量表参考分界" }
+          ]
+        }
+      }
+    }
+  },
+  "translations": {
+    "zh": {
+      "instructions": "请根据过去两星期的感受，为每句陈述选择最接近自己情况的选项。",
+      "choice0": "从未有过",
+      "choice1": "有时候",
+      "choice2": "少于一半的时间",
+      "choice3": "超过一半的时间",
+      "choice4": "大部分时间",
+      "choice5": "所有时间",
+      "who1": "我感觉快乐、心情舒畅",
+      "who2": "我感觉宁静和放松",
+      "who3": "我感觉充满活力、精力充沛",
+      "who4": "我睡醒时感到清新、得到了足够休息",
+      "who5": "我每天生活充满了有趣的事情"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "who-5",
+    "versionId": "who-5-zh-cn",
+    "locale": "zh",
+    "edition": "中国大陆简体中文 · WHO 收录的 2007 译本",
+    "rights": "按 CC BY-NC-SA 3.0 IGO 用于非商业用途。题项来自 WHO 收录的既有译本，PsychoScale 编写了线上简短作答指引和结果说明。",
+    "allowRedistribution": true,
+    "sources": [
+      { "label": "中国大陆简体中文版（WHO 收录）", "url": "https://cdn.who.int/media/docs/default-source/mental-health/five-well-being-index-(who-5)/who5_chinese_pr.pdf" },
+      { "label": "WHO 计分说明（2024）", "url": "https://cdn.who.int/media/docs/default-source/mental-health/who-5_english-original4da539d6ed4b49389e3afe47cda2326a.pdf#page=7" },
+      { "label": "CC BY-NC-SA 3.0 IGO 使用条款", "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/igo/" }
+    ],
+    "outcome": {
+      "dimension": "wellbeing",
+      "maximum": 100,
+      "rawMaximum": 25,
+      "method": "五题分数相加得到原始分，再乘以 4 换算成 0 到 100 分。",
+      "direction": "分数越高，表示过去两周感受到的心理幸福感越好。WHO 将低于 50 分作为可考虑进一步评估的参考。",
+      "interpretations": {
+        "近期幸福感偏低": {
+          "description": "过去两周里，愉快、有活力或休息充分的感受可能出现得较少。",
+          "nextStep": "如果这种状态持续或已经影响日常生活，可以带着结果和医生或心理健康专业人员聊聊。"
+        },
+        "达到量表参考分界": {
+          "description": "你的分数处在 WHO 建议分界值的上方，反映的是过去两周的感受。",
+          "nextStep": "如果仍有让你困扰的感受，可以记录它们何时出现，也可以和信任的人或专业人员聊聊。"
+        }
+      }
+    }
+  }
+}

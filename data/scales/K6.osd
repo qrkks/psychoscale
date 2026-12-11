@@ -1,0 +1,80 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "凯斯勒六项心理困扰量表（普通话）",
+      "code": "K6",
+      "description": "过去 30 天的非特异性心理困扰。提取作者普通话自评 K6+ 表单中用于 K6 计分的六项。",
+      "citation": "Kessler RC, Barker PR, Colpe LJ, et al. Screening for serious mental illness in the general population. Arch Gen Psychiatry. 2003;60(2):184–189. Chinese translation: Yueqin Huang and Ping Liu, Peking University.",
+      "license": "Copyright © Ronald C. Kessler, PhD. All rights reserved. Translations posted for unrestricted use with copyright notice and attribution.",
+      "version": "1.0",
+      "url": "https://rckessler.scholars.harvard.edu/k10-and-k6-scales"
+    },
+    "implementation": {
+      "author": "PsychoScale",
+      "notes": "保留普通话 K6+ 核心六项与原答选顺序，省去个人资料字段和 K6+ 附加问题。按作者计分 FAQ 使用 0–4 计分。"
+    },
+    "likert_options": {
+      "points": 5,
+      "min": 0,
+      "max": 4,
+      "labels": ["choice0", "choice1", "choice2", "choice3", "choice4"]
+    },
+    "dimensions": [{ "id": "distress", "name": "心理困扰" }],
+    "items": [
+      { "id": "instructions", "type": "inst", "text_key": "instructions" },
+      { "id": "k6_1", "type": "likert", "text_key": "k6_1", "likert_reverse": true },
+      { "id": "k6_2", "type": "likert", "text_key": "k6_2", "likert_reverse": true },
+      { "id": "k6_3", "type": "likert", "text_key": "k6_3", "likert_reverse": true },
+      { "id": "k6_4", "type": "likert", "text_key": "k6_4", "likert_reverse": true },
+      { "id": "k6_5", "type": "likert", "text_key": "k6_5", "likert_reverse": true },
+      { "id": "k6_6", "type": "likert", "text_key": "k6_6", "likert_reverse": true }
+    ],
+    "scoring": {
+      "distress": {
+        "method": "sum_coded",
+        "items": ["k6_1", "k6_2", "k6_3", "k6_4", "k6_5", "k6_6"]
+      }
+    }
+  },
+  "translations": {
+    "zh": {
+      "instructions": "在过去 30 天中，您经常会感到……",
+      "choice0": "无",
+      "choice1": "偶尔",
+      "choice2": "一部分时间",
+      "choice3": "大部分时间",
+      "choice4": "全部时间",
+      "k6_1": "紧张？",
+      "k6_2": "绝望？",
+      "k6_3": "不安或烦躁？",
+      "k6_4": "太沮丧以至于什么都不能让您愉快起来？",
+      "k6_5": "做每一件事情都很费劲？",
+      "k6_6": "无价值？"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "k6",
+    "versionId": "k6-zh-mandarin",
+    "locale": "zh",
+    "edition": "作者发布的普通话 K6+ 自评表单 · 六项计分题",
+    "rights": "© Ronald C. Kessler, PhD. All rights reserved. 作者当前发布页允许在标注版权并引用原始论文后使用对应译本。普通话译者为黄悦勤、刘平（北京大学精神卫生研究所）。",
+    "allowRedistribution": true,
+    "sources": [
+      { "label": "K6 普通话自评表单", "url": "https://rckessler.scholars.harvard.edu/sites/g/files/omnuum8166/files/2026-03/Chinese_Mandarin_K6.pdf" },
+      { "label": "Kessler 团队计分说明", "url": "https://rckessler.scholars.harvard.edu/sites/g/files/omnuum8166/files/2026-03/Scoring_K6_K10.pdf" },
+      { "label": "Kessler 等的原始研究（2003）", "url": "https://doi.org/10.1001/archpsyc.60.2.184" }
+    ],
+    "outcome": {
+      "dimension": "distress",
+      "maximum": 24,
+      "method": "六题相加。每题按感受频度从「无」0 分到「全部时间」4 分，总分 0 到 24 分。",
+      "direction": "分数越高，表示过去 30 天所报告的整体心理困扰越多。",
+      "interpretations": {},
+      "defaultInterpretation": {
+        "description": "这个分数综合了几种不同心理困扰出现的频度。你可以结合近一个月的生活情况，回看哪些感受最常出现。",
+        "nextStep": "如果这些感受持续、加重或影响睡眠和日常生活，可以把困扰和这次结果带给医生或心理健康专业人员讨论。"
+      }
+    }
+  }
+}

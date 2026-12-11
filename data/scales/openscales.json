@@ -1,0 +1,2620 @@
+[
+  {
+    "id": "dass21",
+    "code": "DASS21",
+    "versionId": "openscales-dass21",
+    "name": "Depression Anxiety Stress Scales-21",
+    "topic": "心理健康",
+    "itemCount": 21,
+    "status": "reference",
+    "aliases": [
+      "抑郁",
+      "抑郁症状",
+      "焦虑",
+      "焦虑症状",
+      "压力",
+      "压力感受",
+      "抑郁焦虑压力量表"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=DASS21&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "ar",
+        "bg",
+        "bs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "eu",
+        "fa",
+        "fi",
+        "fil",
+        "fr",
+        "hi",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "lt",
+        "lv",
+        "mn",
+        "ne",
+        "no",
+        "pt",
+        "ro",
+        "ru",
+        "sk",
+        "sl",
+        "sq",
+        "sr",
+        "sv",
+        "ta",
+        "th",
+        "tr",
+        "uk",
+        "vi",
+        "zh"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "dass42",
+    "code": "DASS42",
+    "versionId": "openscales-dass42",
+    "name": "Depression Anxiety Stress Scales-42",
+    "topic": "心理健康",
+    "itemCount": 42,
+    "status": "reference",
+    "aliases": [
+      "抑郁",
+      "抑郁症状",
+      "焦虑",
+      "焦虑症状",
+      "压力",
+      "压力感受",
+      "抑郁焦虑压力量表"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=DASS42&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "ar",
+        "bg",
+        "bs",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "eu",
+        "fa",
+        "fi",
+        "fr",
+        "he",
+        "hi",
+        "hu",
+        "id",
+        "ja",
+        "ko",
+        "lv",
+        "ms",
+        "nl",
+        "no",
+        "sk",
+        "sl",
+        "sq",
+        "sr",
+        "sv",
+        "th",
+        "tr",
+        "vi",
+        "zh"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "dassy",
+    "code": "DASSY",
+    "versionId": "openscales-dassy",
+    "name": "Depression Anxiety Stress Scales for Youth",
+    "topic": "心理健康",
+    "itemCount": 21,
+    "status": "reference",
+    "aliases": [
+      "抑郁",
+      "抑郁症状",
+      "焦虑",
+      "焦虑症状",
+      "压力",
+      "压力感受",
+      "抑郁焦虑压力量表"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=DASSY&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fa",
+        "he",
+        "hi",
+        "id",
+        "nl",
+        "pl",
+        "sr",
+        "tr",
+        "vi",
+        "zh",
+        "zh-tw"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "phq9",
+    "code": "PHQ9",
+    "versionId": "openscales-phq9",
+    "name": "Patient Health Questionnaire-9",
+    "topic": "心理健康",
+    "itemCount": 9,
+    "status": "reference",
+    "aliases": [
+      "患者健康问卷",
+      "抑郁症状"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=PHQ9&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "ar",
+        "bg",
+        "en",
+        "es",
+        "fi",
+        "fil",
+        "fr",
+        "it",
+        "ja",
+        "kn",
+        "ko",
+        "lv",
+        "ms",
+        "nl",
+        "no",
+        "pl",
+        "pt-br",
+        "pt-pt",
+        "ro",
+        "ru",
+        "sv",
+        "uk",
+        "zh-cn"
+      ],
+      "version": "1.0",
+      "license": "free to use"
+    }
+  },
+  {
+    "id": "bps",
+    "code": "BPS",
+    "versionId": "openscales-bps",
+    "name": "Bedtime Procrastination Scale for Adolescents",
+    "topic": "身体健康",
+    "itemCount": 17,
+    "status": "reference",
+    "aliases": [
+      "睡眠",
+      "睡眠质量",
+      "睡前拖延",
+      "拖延"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=BPS&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "kdqol-36",
+    "code": "KDQOL-36",
+    "versionId": "openscales-kdqol-36",
+    "name": "Kidney Disease Quality of Life 36-Item Short Form",
+    "topic": "身体健康",
+    "itemCount": 13,
+    "status": "reference",
+    "aliases": [
+      "生活质量",
+      "生命质量",
+      "肾病"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=KDQOL-36&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "kdqol-sf",
+    "code": "KDQOL-SF",
+    "versionId": "openscales-kdqol-sf",
+    "name": "Kidney Disease Quality of Life Short Form v1.3",
+    "topic": "身体健康",
+    "itemCount": 82,
+    "status": "reference",
+    "aliases": [
+      "生活质量",
+      "生命质量",
+      "肾病"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=KDQOL-SF&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.3",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "qolie-31",
+    "code": "QOLIE-31",
+    "versionId": "openscales-qolie-31",
+    "name": "Quality of Life in Epilepsy Inventory-31",
+    "topic": "身体健康",
+    "itemCount": 31,
+    "status": "reference",
+    "aliases": [
+      "生活质量",
+      "生命质量",
+      "癫痫"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=QOLIE-31&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "qolie-89",
+    "code": "QOLIE-89",
+    "versionId": "openscales-qolie-89",
+    "name": "Quality of Life in Epilepsy Inventory-89",
+    "topic": "身体健康",
+    "itemCount": 37,
+    "status": "reference",
+    "aliases": [
+      "生活质量",
+      "生命质量",
+      "癫痫"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=QOLIE-89&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "rand-iaql",
+    "code": "RAND-IAQL",
+    "versionId": "openscales-rand-iaql",
+    "name": "RAND Asthma Quality of Life Item Bank",
+    "topic": "身体健康",
+    "itemCount": 65,
+    "status": "reference",
+    "aliases": [
+      "生活质量",
+      "生命质量",
+      "哮喘"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=RAND-IAQL&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "rand-iaql-12",
+    "code": "RAND-IAQL-12",
+    "versionId": "openscales-rand-iaql-12",
+    "name": "RAND Asthma Quality of Life 12-Item Short Form",
+    "topic": "身体健康",
+    "itemCount": 12,
+    "status": "reference",
+    "aliases": [
+      "生活质量",
+      "生命质量",
+      "哮喘"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=RAND-IAQL-12&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "rand-iaql-4",
+    "code": "RAND-IAQL-4",
+    "versionId": "openscales-rand-iaql-4",
+    "name": "RAND Asthma Quality of Life 4-Item Ultra-Brief Form",
+    "topic": "身体健康",
+    "itemCount": 4,
+    "status": "reference",
+    "aliases": [
+      "生活质量",
+      "生命质量",
+      "哮喘"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=RAND-IAQL-4&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "save6",
+    "code": "SAVE6",
+    "versionId": "openscales-save6",
+    "name": "Stress and Anxiety to Viral Epidemics-6",
+    "topic": "身体健康",
+    "itemCount": 6,
+    "status": "reference",
+    "aliases": [
+      "焦虑",
+      "焦虑症状",
+      "压力",
+      "压力感受"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=SAVE6&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "bfnes",
+    "code": "BFNES",
+    "versionId": "openscales-bfnes",
+    "name": "Brief Fear of Negative Evaluation Scale - Straightforward",
+    "topic": "心理健康",
+    "itemCount": 8,
+    "status": "reference",
+    "aliases": [
+      "焦虑",
+      "焦虑症状"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=BFNES&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 2.0"
+    }
+  },
+  {
+    "id": "catq",
+    "code": "CATQ",
+    "versionId": "openscales-catq",
+    "name": "Camouflaging Autistic Traits Questionnaire",
+    "topic": "心理健康",
+    "itemCount": 25,
+    "status": "reference",
+    "aliases": [
+      "孤独症",
+      "自闭症"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=CATQ&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "cdisf",
+    "code": "CDISF",
+    "versionId": "openscales-cdisf",
+    "name": "Cardiac Distress Inventory Short Form",
+    "topic": "心理健康",
+    "itemCount": 24,
+    "status": "reference",
+    "aliases": [
+      "压力",
+      "压力感受"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=CDISF&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "cesd",
+    "code": "CESD",
+    "versionId": "openscales-cesd",
+    "name": "Center for Epidemiologic Studies Depression Scale",
+    "topic": "心理健康",
+    "itemCount": 20,
+    "status": "reference",
+    "aliases": [
+      "抑郁",
+      "抑郁症状"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=CESD&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "cmciss",
+    "code": "CMCISS",
+    "versionId": "openscales-cmciss",
+    "name": "Coping Mechanisms and Coping Inventory for Stressful Situations",
+    "topic": "自我与应对",
+    "itemCount": 16,
+    "status": "reference",
+    "aliases": [
+      "压力",
+      "压力感受",
+      "心理应对",
+      "应对压力"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=CMCISS&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "gds15",
+    "code": "GDS15",
+    "versionId": "openscales-gds15",
+    "name": "Geriatric Depression Scale (Short Form)",
+    "topic": "心理健康",
+    "itemCount": 15,
+    "status": "reference",
+    "aliases": [
+      "抑郁",
+      "抑郁症状"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=GDS15&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "pcl5",
+    "code": "PCL5",
+    "versionId": "openscales-pcl5",
+    "name": "PTSD Checklist for DSM-5",
+    "topic": "心理健康",
+    "itemCount": 20,
+    "status": "reference",
+    "aliases": [
+      "创伤后应激",
+      "创伤后应激障碍"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=PCL5&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "pcptsd5",
+    "code": "PCPTSD5",
+    "versionId": "openscales-pcptsd5",
+    "name": "Primary Care PTSD Screen for DSM-5",
+    "topic": "心理健康",
+    "itemCount": 6,
+    "status": "reference",
+    "aliases": [
+      "创伤后应激",
+      "创伤后应激障碍"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=PCPTSD5&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "pswq",
+    "code": "PSWQ",
+    "versionId": "openscales-pswq",
+    "name": "Penn State Worry Questionnaire",
+    "topic": "心理健康",
+    "itemCount": 16,
+    "status": "reference",
+    "aliases": [
+      "焦虑",
+      "焦虑症状"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=PSWQ&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "raads14",
+    "code": "RAADS14",
+    "versionId": "openscales-raads14",
+    "name": "RAADS-14 Screen",
+    "topic": "心理健康",
+    "itemCount": 14,
+    "status": "reference",
+    "aliases": [
+      "孤独症",
+      "自闭症"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=RAADS14&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 2.0"
+    }
+  },
+  {
+    "id": "raadsr",
+    "code": "RAADSR",
+    "versionId": "openscales-raadsr",
+    "name": "Ritvo Autism Asperger Diagnostic Scale-Revised",
+    "topic": "心理健康",
+    "itemCount": 80,
+    "status": "reference",
+    "aliases": [
+      "孤独症",
+      "自闭症"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=RAADSR&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "free to use"
+    }
+  },
+  {
+    "id": "ews",
+    "code": "EWS",
+    "versionId": "openscales-ews",
+    "name": "Environmental Worry Scale",
+    "topic": "身体健康",
+    "itemCount": 33,
+    "status": "reference",
+    "aliases": [
+      "焦虑",
+      "焦虑症状"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=EWS&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "de",
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "mosslp",
+    "code": "MOSSLP",
+    "versionId": "openscales-mosslp",
+    "name": "MOS Sleep Scale",
+    "topic": "身体健康",
+    "itemCount": 12,
+    "status": "reference",
+    "aliases": [
+      "睡眠",
+      "睡眠质量"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=MOSSLP&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "pedsql-23",
+    "code": "PedsQL-23",
+    "versionId": "openscales-pedsql-23",
+    "name": "Pediatric Quality of Life Inventory Generic Core Scales (Child Self-Report, Ages 8–12)",
+    "topic": "身体健康",
+    "itemCount": 23,
+    "status": "reference",
+    "aliases": [
+      "生活质量",
+      "生命质量"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=PedsQL-23&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "4.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "ivs",
+    "code": "IVS",
+    "versionId": "openscales-ivs",
+    "name": "Integrative Vitality Scale",
+    "topic": "幸福感",
+    "itemCount": 22,
+    "status": "reference",
+    "aliases": [
+      "心理幸福感",
+      "幸福感"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=IVS&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en",
+        "ko"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "ons-swb4",
+    "code": "ONS-SWB4",
+    "versionId": "openscales-ons-swb4",
+    "name": "ONS Subjective Well-being Scale",
+    "topic": "幸福感",
+    "itemCount": 4,
+    "status": "reference",
+    "aliases": [
+      "心理幸福感",
+      "幸福感"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=ONS-SWB4&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY-NC-ND 4.0"
+    }
+  },
+  {
+    "id": "swls",
+    "code": "SWLS",
+    "versionId": "openscales-swls",
+    "name": "Satisfaction With Life Scale",
+    "topic": "幸福感",
+    "itemCount": 5,
+    "status": "reference",
+    "aliases": [
+      "生活满意度",
+      "生活满意度量表"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=SWLS&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "wemwbs",
+    "code": "WEMWBS",
+    "versionId": "openscales-wemwbs",
+    "name": "Warwick-Edinburgh Mental Well-being Scale",
+    "topic": "幸福感",
+    "itemCount": 14,
+    "status": "reference",
+    "aliases": [
+      "心理幸福感",
+      "幸福感"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=WEMWBS&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 2.0"
+    }
+  },
+  {
+    "id": "beds",
+    "code": "BEDS",
+    "versionId": "openscales-beds",
+    "name": "Brief Emotion Dysregulation Scale",
+    "topic": "心理健康",
+    "itemCount": 12,
+    "status": "reference",
+    "aliases": [
+      "情绪调节"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=BEDS&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Free for research use"
+    }
+  },
+  {
+    "id": "brcs",
+    "code": "BRCS",
+    "versionId": "openscales-brcs",
+    "name": "Brief Resilient Coping Scale",
+    "topic": "自我与应对",
+    "itemCount": 4,
+    "status": "reference",
+    "aliases": [
+      "心理应对",
+      "应对压力"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=BRCS&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "cet",
+    "code": "CET",
+    "versionId": "openscales-cet",
+    "name": "Compulsive Exercise Test (CET)",
+    "topic": "心理健康",
+    "itemCount": 24,
+    "status": "reference",
+    "aliases": [
+      "进食障碍"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=CET&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY"
+    }
+  },
+  {
+    "id": "cfsr",
+    "code": "CFSR",
+    "versionId": "openscales-cfsr",
+    "name": "Coping Flexibility Scale – Revised",
+    "topic": "自我与应对",
+    "itemCount": 12,
+    "status": "reference",
+    "aliases": [
+      "心理应对",
+      "应对压力"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=CFSR&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "dai10",
+    "code": "DAI10",
+    "versionId": "openscales-dai10",
+    "name": "Drug Attitudes Inventory–10 (Modified, Antidepressants)",
+    "topic": "心理健康",
+    "itemCount": 10,
+    "status": "reference",
+    "aliases": [
+      "抗抑郁药"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=DAI10&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "oas",
+    "code": "OAS",
+    "versionId": "openscales-oas",
+    "name": "Oxford Agoraphobic Avoidance Scale",
+    "topic": "心理健康",
+    "itemCount": 16,
+    "status": "reference",
+    "aliases": [
+      "广场恐惧"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=OAS&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY"
+    }
+  },
+  {
+    "id": "phqpanic",
+    "code": "PHQPANIC",
+    "versionId": "openscales-phqpanic",
+    "name": "PHQ Panic Disorder Module",
+    "topic": "心理健康",
+    "itemCount": 15,
+    "status": "reference",
+    "aliases": [
+      "惊恐障碍"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=PHQPANIC&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "free to use"
+    }
+  },
+  {
+    "id": "rses",
+    "code": "RSES",
+    "versionId": "openscales-rses",
+    "name": "Rosenberg Self-Esteem Scale",
+    "topic": "自我与应对",
+    "itemCount": 10,
+    "status": "reference",
+    "aliases": [
+      "自尊",
+      "自尊量表"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=RSES&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "scs",
+    "code": "SCS",
+    "versionId": "openscales-scs",
+    "name": "Self-Compassion Scale",
+    "topic": "自我与应对",
+    "itemCount": 26,
+    "status": "reference",
+    "aliases": [
+      "自我关怀",
+      "自我同情"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=SCS&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "free to use"
+    }
+  },
+  {
+    "id": "scssf",
+    "code": "SCSSF",
+    "versionId": "openscales-scssf",
+    "name": "Self-Compassion Scale – Short Form",
+    "topic": "自我与应对",
+    "itemCount": 12,
+    "status": "reference",
+    "aliases": [
+      "自我关怀",
+      "自我同情"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=SCSSF&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "sfive",
+    "code": "SFIVE",
+    "versionId": "openscales-sfive",
+    "name": "S-Five Misophonia Scale",
+    "topic": "心理健康",
+    "itemCount": 25,
+    "status": "reference",
+    "aliases": [
+      "厌声"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=SFIVE&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "sgm",
+    "code": "SGM",
+    "versionId": "openscales-sgm",
+    "name": "Stress-Related Growth Measure",
+    "topic": "自我与应对",
+    "itemCount": 5,
+    "status": "reference",
+    "aliases": [
+      "压力",
+      "压力感受"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=SGM&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "spasa",
+    "code": "SPASA",
+    "versionId": "openscales-spasa",
+    "name": "Self-Perceived Anhedonia Scale for Adults",
+    "topic": "心理健康",
+    "itemCount": 20,
+    "status": "reference",
+    "aliases": [
+      "快感缺失"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=SPASA&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "esi-55",
+    "code": "ESI-55",
+    "versionId": "openscales-esi-55",
+    "name": "Epilepsy Surgery Inventory-55",
+    "topic": "身体健康",
+    "itemCount": 55,
+    "status": "reference",
+    "aliases": [
+      "癫痫"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=ESI-55&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "hasmid-10",
+    "code": "HASMID-10",
+    "versionId": "openscales-hasmid-10",
+    "name": "Health and Self-Management in Diabetes Questionnaire (HASMID-10)",
+    "topic": "身体健康",
+    "itemCount": 10,
+    "status": "reference",
+    "aliases": [
+      "糖尿病"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=HASMID-10&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "ipaq",
+    "code": "IPAQ",
+    "versionId": "openscales-ipaq",
+    "name": "International Physical Activity Questionnaire Short Form",
+    "topic": "身体健康",
+    "itemCount": 7,
+    "status": "reference",
+    "aliases": [
+      "体力活动"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=IPAQ&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "open access"
+    }
+  },
+  {
+    "id": "maia",
+    "code": "MAIA",
+    "versionId": "openscales-maia",
+    "name": "Multidimensional Assessment of Interoceptive Awareness",
+    "topic": "身体健康",
+    "itemCount": 32,
+    "status": "reference",
+    "aliases": [
+      "内感受"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=MAIA&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "mantas",
+    "code": "MAntAS",
+    "versionId": "openscales-mantas",
+    "name": "Maternal Antenatal Attachment Scale (MAAS)",
+    "topic": "身体健康",
+    "itemCount": 19,
+    "status": "reference",
+    "aliases": [
+      "依恋"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=MAntAS&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 3.0 AU"
+    }
+  },
+  {
+    "id": "phq15",
+    "code": "PHQ15",
+    "versionId": "openscales-phq15",
+    "name": "Patient Health Questionnaire-15",
+    "topic": "身体健康",
+    "itemCount": 15,
+    "status": "reference",
+    "aliases": [
+      "躯体症状"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=PHQ15&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "free to use"
+    }
+  },
+  {
+    "id": "zaq",
+    "code": "ZAQ",
+    "versionId": "openscales-zaq",
+    "name": "schiZotypy Autism Questionnaire",
+    "topic": "临床心理",
+    "itemCount": 121,
+    "status": "reference",
+    "aliases": [
+      "孤独症",
+      "自闭症"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=ZAQ&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "shas",
+    "code": "SHAS",
+    "versionId": "openscales-shas",
+    "name": "Short Home Attachment Scale",
+    "topic": "幸福感",
+    "itemCount": 7,
+    "status": "reference",
+    "aliases": [
+      "依恋"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=SHAS&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "aaq-ahl",
+    "code": "AAQ-AHL",
+    "versionId": "openscales-aaq-ahl",
+    "name": "Acceptance and Action Questionnaire – Adult Hearing Loss",
+    "topic": "自我与应对",
+    "itemCount": 12,
+    "status": "reference",
+    "aliases": [
+      "听力损失"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=AAQ-AHL&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "aaq-mchl",
+    "code": "AAQ-MCHL",
+    "versionId": "openscales-aaq-mchl",
+    "name": "Acceptance and Action Questionnaire—Managing Child Hearing Loss",
+    "topic": "自我与应对",
+    "itemCount": 8,
+    "status": "reference",
+    "aliases": [
+      "听力损失"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=AAQ-MCHL&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "aaq-s",
+    "code": "AAQ-S",
+    "versionId": "openscales-aaq-s",
+    "name": "Acceptance and Action Questionnaire – Stigma",
+    "topic": "自我与应对",
+    "itemCount": 21,
+    "status": "reference",
+    "aliases": [
+      "污名"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=AAQ-S&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "aaqh",
+    "code": "AAQH",
+    "versionId": "openscales-aaqh",
+    "name": "Acceptance and Action Questionnaire for Hoarding",
+    "topic": "自我与应对",
+    "itemCount": 14,
+    "status": "reference",
+    "aliases": [
+      "囤积"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=AAQH&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "approve-social",
+    "code": "AppRoVE-Social",
+    "versionId": "openscales-approve-social",
+    "name": "AppRoVE-Social: Assertive (vs. Passive or Provoking) Responding to Others",
+    "topic": "心理健康",
+    "itemCount": 15,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=AppRoVE-Social&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "approve-voices",
+    "code": "AppRoVE-Voices",
+    "versionId": "openscales-approve-voices",
+    "name": "AppRoVE-Voices: Assertive (vs. Passive or Provoking) Responding to Voice-hearing Experiences",
+    "topic": "心理健康",
+    "itemCount": 15,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=AppRoVE-Voices&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "audit",
+    "code": "AUDIT",
+    "versionId": "openscales-audit",
+    "name": "Alcohol Use Disorders Identification Test",
+    "topic": "物质使用",
+    "itemCount": 12,
+    "status": "reference",
+    "aliases": [
+      "饮酒",
+      "酒精使用"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=AUDIT&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "auh",
+    "code": "AUH",
+    "versionId": "openscales-auh",
+    "name": "Alcohol Use History",
+    "topic": "物质使用",
+    "itemCount": 15,
+    "status": "reference",
+    "aliases": [
+      "饮酒",
+      "酒精使用"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=AUH&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "public domain"
+    }
+  },
+  {
+    "id": "cage",
+    "code": "CAGE",
+    "versionId": "openscales-cage",
+    "name": "CAGE Questionnaire",
+    "topic": "物质使用",
+    "itemCount": 4,
+    "status": "reference",
+    "aliases": [
+      "饮酒",
+      "酒精使用"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=CAGE&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "cia",
+    "code": "CIA",
+    "versionId": "openscales-cia",
+    "name": "Clinical Impairment Assessment 3.0",
+    "topic": "心理健康",
+    "itemCount": 16,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=CIA&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 3.0"
+    }
+  },
+  {
+    "id": "core10",
+    "code": "CORE10",
+    "versionId": "openscales-core10",
+    "name": "Clinical Outcomes in Routine Evaluation 10 (CORE-10)",
+    "topic": "心理健康",
+    "itemCount": 10,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=CORE10&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY"
+    }
+  },
+  {
+    "id": "csq-sf",
+    "code": "CSQ-SF",
+    "versionId": "openscales-csq-sf",
+    "name": "Cognitive Style Questionnaire — Short Form",
+    "topic": "心理健康",
+    "itemCount": 72,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=CSQ-SF&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 3.0"
+    }
+  },
+  {
+    "id": "erq",
+    "code": "ERQ",
+    "versionId": "openscales-erq",
+    "name": "Emotion Regulation Questionnaire",
+    "topic": "自我与应对",
+    "itemCount": 10,
+    "status": "reference",
+    "aliases": [
+      "情绪调节"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=ERQ&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "evs",
+    "code": "EVS",
+    "versionId": "openscales-evs",
+    "name": "Emotional Vulnerability Scale",
+    "topic": "心理健康",
+    "itemCount": 16,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=EVS&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "fast",
+    "code": "FAST",
+    "versionId": "openscales-fast",
+    "name": "Fast Alcohol Screening Test (FAST)",
+    "topic": "物质使用",
+    "itemCount": 4,
+    "status": "reference",
+    "aliases": [
+      "饮酒",
+      "酒精使用"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=FAST&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "ffmq",
+    "code": "FFMQ",
+    "versionId": "openscales-ffmq",
+    "name": "Five Facet Mindfulness Questionnaire",
+    "topic": "自我与应对",
+    "itemCount": 39,
+    "status": "reference",
+    "aliases": [
+      "正念"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=FFMQ&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 3.0"
+    }
+  },
+  {
+    "id": "ffmq15",
+    "code": "FFMQ15",
+    "versionId": "openscales-ffmq15",
+    "name": "Five Facet Mindfulness Questionnaire – 15-Item Short Form",
+    "topic": "自我与应对",
+    "itemCount": 15,
+    "status": "reference",
+    "aliases": [
+      "正念"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=FFMQ15&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 3.0"
+    }
+  },
+  {
+    "id": "fowars",
+    "code": "FOWARS",
+    "versionId": "openscales-fowars",
+    "name": "Fear of War Scale",
+    "topic": "心理健康",
+    "itemCount": 13,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=FOWARS&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en",
+        "hu"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "ipss3",
+    "code": "IPSS3",
+    "versionId": "openscales-ipss3",
+    "name": "Impostor Phenomenon Short Scale",
+    "topic": "自我与应对",
+    "itemCount": 3,
+    "status": "reference",
+    "aliases": [
+      "冒名顶替感"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=IPSS3&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "mast",
+    "code": "MAST",
+    "versionId": "openscales-mast",
+    "name": "Michigan Alcohol Screening Test (MAST)",
+    "topic": "物质使用",
+    "itemCount": 24,
+    "status": "reference",
+    "aliases": [
+      "饮酒",
+      "酒精使用"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=MAST&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "mcq17",
+    "code": "MCQ17",
+    "versionId": "openscales-mcq17",
+    "name": "Mcq17",
+    "topic": "心理健康",
+    "itemCount": 17,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=MCQ17&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "mhi38",
+    "code": "MHI38",
+    "versionId": "openscales-mhi38",
+    "name": "Mental Health Inventory (MHI-38)",
+    "topic": "心理健康",
+    "itemCount": 38,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=MHI38&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "mhi5",
+    "code": "MHI5",
+    "versionId": "openscales-mhi5",
+    "name": "Mental Health Inventory-5",
+    "topic": "心理健康",
+    "itemCount": 5,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=MHI5&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "oxpos",
+    "code": "OxPos",
+    "versionId": "openscales-oxpos",
+    "name": "Oxford Positive Self Scale",
+    "topic": "心理健康",
+    "itemCount": 24,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=OxPos&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY"
+    }
+  },
+  {
+    "id": "paradise24",
+    "code": "PARADISE24",
+    "versionId": "openscales-paradise24",
+    "name": "Psychosocial fActors Relevant to BrAin DISorders in Europe–24 (PARADISE 24)",
+    "topic": "心理健康",
+    "itemCount": 24,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=PARADISE24&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY"
+    }
+  },
+  {
+    "id": "ppts",
+    "code": "PPTS",
+    "versionId": "openscales-ppts",
+    "name": "Procrastination and Precrastination Traits Scale",
+    "topic": "自我与应对",
+    "itemCount": 18,
+    "status": "reference",
+    "aliases": [
+      "拖延"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=PPTS&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "rgpts",
+    "code": "RGPTS",
+    "versionId": "openscales-rgpts",
+    "name": "Revised Green et al. Paranoid Thoughts Scale",
+    "topic": "心理健康",
+    "itemCount": 18,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=RGPTS&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY"
+    }
+  },
+  {
+    "id": "sibord",
+    "code": "SIBord",
+    "versionId": "openscales-sibord",
+    "name": "Screening Instrument for Borderline Personality Disorder",
+    "topic": "心理健康",
+    "itemCount": 5,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=SIBord&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "wchs",
+    "code": "WCHS",
+    "versionId": "openscales-wchs",
+    "name": "Words Can Harm Scale",
+    "topic": "心理健康",
+    "itemCount": 10,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=WCHS&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "ace",
+    "code": "ACE",
+    "versionId": "openscales-ace",
+    "name": "Altarum Consumer Engagement Measure",
+    "topic": "身体健康",
+    "itemCount": 21,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=ACE&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "adai10",
+    "code": "ADAI10",
+    "versionId": "openscales-adai10",
+    "name": "Antidepressant Attitude Inventory",
+    "topic": "临床心理",
+    "itemCount": 10,
+    "status": "reference",
+    "aliases": [
+      "抗抑郁药"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=ADAI10&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "adak22",
+    "code": "ADAK22",
+    "versionId": "openscales-adak22",
+    "name": "Antidepressant Knowledge Inventory",
+    "topic": "临床心理",
+    "itemCount": 22,
+    "status": "reference",
+    "aliases": [
+      "抗抑郁药"
+    ],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=ADAK22&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "bmcq",
+    "code": "BMCQ",
+    "versionId": "openscales-bmcq",
+    "name": "Body-Mind Connection Questionnaire",
+    "topic": "身体健康",
+    "itemCount": 13,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=BMCQ&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "crave",
+    "code": "CRAVE",
+    "versionId": "openscales-crave",
+    "name": "Cravings for Rest and Volitional Energy Expenditure Scale",
+    "topic": "身体健康",
+    "itemCount": 13,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=CRAVE&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "mos-mopa",
+    "code": "MOS-MOPA",
+    "versionId": "openscales-mos-mopa",
+    "name": "MOS Patient Adherence Scale",
+    "topic": "身体健康",
+    "itemCount": 5,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=MOS-MOPA&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "mos-sexual",
+    "code": "MOS-SEXUAL",
+    "versionId": "openscales-mos-sexual",
+    "name": "MOS Sexual Problems Measures",
+    "topic": "身体健康",
+    "itemCount": 11,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=MOS-SEXUAL&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "mos-sf-12",
+    "code": "MOS-SF-12",
+    "versionId": "openscales-mos-sf-12",
+    "name": "MOS 12-Item Short Form Health Survey",
+    "topic": "身体健康",
+    "itemCount": 12,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=MOS-SF-12&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "mos-sf-20",
+    "code": "MOS-SF-20",
+    "versionId": "openscales-mos-sf-20",
+    "name": "MOS 20-Item Short Form Health Survey",
+    "topic": "身体健康",
+    "itemCount": 20,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=MOS-SF-20&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "mos-sf-36",
+    "code": "MOS-SF-36",
+    "versionId": "openscales-mos-sf-36",
+    "name": "MOS 36-Item Short Form Health Survey (RAND-36)",
+    "topic": "身体健康",
+    "itemCount": 36,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=MOS-SF-36&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "paa",
+    "code": "PAA",
+    "versionId": "openscales-paa",
+    "name": "Perceived Autonomy in Old Age",
+    "topic": "身体健康",
+    "itemCount": 4,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=PAA&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "de",
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "pbsm",
+    "code": "PBSM",
+    "versionId": "openscales-pbsm",
+    "name": "Protective Behavioral Strategies for Marijuana Scale",
+    "topic": "身体健康",
+    "itemCount": 17,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=PBSM&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "prhm",
+    "code": "PRHM",
+    "versionId": "openscales-prhm",
+    "name": "Pharmacist Role in Hypertension Management Questionnaire (PRHM)",
+    "topic": "身体健康",
+    "itemCount": 28,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=PRHM&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "psq-iii",
+    "code": "PSQ-III",
+    "versionId": "openscales-psq-iii",
+    "name": "Patient Satisfaction Questionnaire III",
+    "topic": "身体健康",
+    "itemCount": 51,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=PSQ-III&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "psq18",
+    "code": "PSQ18",
+    "versionId": "openscales-psq18",
+    "name": "Patient Satisfaction Questionnaire - Short Form",
+    "topic": "身体健康",
+    "itemCount": 18,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=PSQ18&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "vfq-25",
+    "code": "VFQ-25",
+    "versionId": "openscales-vfq-25",
+    "name": "National Eye Institute Visual Function Questionnaire-25",
+    "topic": "身体健康",
+    "itemCount": 27,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=VFQ-25&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "2000",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "vsq9",
+    "code": "VSQ9",
+    "versionId": "openscales-vsq9",
+    "name": "Visit-Specific Satisfaction Instrument",
+    "topic": "身体健康",
+    "itemCount": 9,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=VSQ9&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "Public Domain"
+    }
+  },
+  {
+    "id": "aaq-us",
+    "code": "AAQ-US",
+    "versionId": "openscales-aaq-us",
+    "name": "Acceptance and Action Questionnaire for University Students",
+    "topic": "幸福感",
+    "itemCount": 12,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=AAQ-US&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  },
+  {
+    "id": "awes",
+    "code": "AWES",
+    "versionId": "openscales-awes",
+    "name": "Awe Experience Scale",
+    "topic": "幸福感",
+    "itemCount": 30,
+    "status": "reference",
+    "aliases": [],
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=AWES&repo=open"
+      }
+    ],
+    "external": {
+      "languages": [
+        "en"
+      ],
+      "version": "1.0",
+      "license": "CC BY 4.0"
+    }
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "name": "psychoscale",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.33.2",
+  "scripts": {
+    "dev": "pnpm --filter @psychoscale/web dev",
+    "generate": "pnpm --filter @psychoscale/web generate",
+    "scales:sync": "node scripts/sync-openscales.mjs",
+    "preview": "pnpm --filter @psychoscale/web preview",
+    "test": "pnpm --filter @psychoscale/web test",
+    "typecheck": "pnpm --filter @psychoscale/web typecheck"
+  },
+  "engines": { "node": ">=22.18" }
+}

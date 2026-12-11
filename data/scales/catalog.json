@@ -1,0 +1,270 @@
+[
+  {
+    "id": "who-5",
+    "code": "WHO-5",
+    "versionId": "who-5-zh-cn",
+    "assessmentFile": "WHO5.osd",
+    "name": "世界卫生组织五项幸福感指数",
+    "instrumentTitle": "WHO-5 幸福感自评",
+    "topic": "心理幸福感",
+    "description": "了解过去两周的心理幸福感，包括心情、精力、休息和对日常生活的兴趣。",
+    "population": "成人",
+    "recall": "过去两周",
+    "itemCount": 5,
+    "status": "available",
+    "aliases": ["WHO5", "幸福感", "心理健康", "身心状态", "最近状态不太好", "心情不好", "最近很累", "休息不好"],
+    "sources": [
+      { "label": "WHO 发布页", "url": "https://www.who.int/publications/m/item/WHO-UCN-MSD-MHE-2024.01" }
+    ]
+  },
+  {
+    "id": "gad-7",
+    "code": "GAD-7",
+    "versionId": "gad-7-zh-cn",
+    "assessmentFile": "GAD7.osd",
+    "name": "广泛性焦虑量表",
+    "instrumentTitle": "GAD-7 焦虑症状自评",
+    "topic": "焦虑",
+    "description": "了解过去两周的焦虑症状频度，包括紧张、担心和难以放松。",
+    "population": "成人",
+    "recall": "过去两周",
+    "itemCount": 7,
+    "status": "available",
+    "aliases": ["GAD7", "焦虑量表", "焦虑自评", "焦虑症", "焦虑症状", "总是担心", "过度担心", "紧张", "心神不安", "坐立不安", "静不下来", "难以放松", "anxiety"],
+    "sources": [
+      { "label": "原始量表论文", "url": "https://doi.org/10.1001/archinte.166.10.1092" }
+    ]
+  },
+  {
+    "id": "phq-2",
+    "code": "PHQ-2",
+    "versionId": "phq-2-zh-cn",
+    "assessmentFile": "PHQ2.osd",
+    "name": "两项抑郁症状筛查问卷",
+    "instrumentTitle": "PHQ-2 情绪低落自评",
+    "topic": "情绪低落",
+    "description": "用两道题了解过去两周情绪低落和兴趣减退出现的频度。",
+    "population": "成人",
+    "recall": "过去两周",
+    "itemCount": 2,
+    "status": "available",
+    "aliases": ["PHQ2", "抑郁", "抑郁症状", "抑郁自评", "情绪低落", "心情低落", "提不起兴趣", "没有兴趣", "不想做事", "depression"],
+    "sources": [
+      { "label": "PHQ-2 原始效度研究", "url": "https://doi.org/10.1097/01.MLR.0000093487.78664.3C" }
+    ],
+    "evidence": [
+      {
+        "title": "中文 PHQ-2 与 PHQ-9 的效度综述",
+        "citation": "Yin 等 · Health Equity · 2022",
+        "description": "系统综述比较了中文研究采用的筛查分界值和诊断参照，并报告不同研究间的差异。",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36081885/"
+      }
+    ]
+  },
+  {
+    "id": "k6",
+    "code": "K6",
+    "versionId": "k6-zh-mandarin",
+    "assessmentFile": "K6.osd",
+    "name": "凯斯勒六项心理困扰量表",
+    "instrumentTitle": "K6 心理困扰自评",
+    "topic": "整体心理困扰",
+    "description": "了解过去 30 天较广泛的心理困扰，包括紧张、烦躁、沮丧和做事费力的感受。",
+    "population": "成人",
+    "recall": "过去 30 天",
+    "itemCount": 6,
+    "status": "available",
+    "aliases": ["K-6", "凯斯勒", "心理困扰", "心理痛苦", "最近压力很大", "压力很大", "做什么都很累", "整体心理状态", "distress"],
+    "sources": [
+      { "label": "Kessler 团队量表发布页", "url": "https://rckessler.scholars.harvard.edu/k10-and-k6-scales" }
+    ],
+    "evidence": [
+      {
+        "title": "中国大陆老年样本的 K6 测量研究",
+        "citation": "Zhang 与 Li · BMC Geriatrics · 2020",
+        "description": "研究分析了中国家庭追踪调查中 60 岁及以上参与者的 K6 数据，为该样本中的量表结构提供了证据。",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32962656/"
+      }
+    ]
+  },
+  {
+    "id": "gse",
+    "code": "GSE",
+    "versionId": "gse-openscales-zh",
+    "assessmentFile": "GSE.osd",
+    "name": "一般自我效能感量表",
+    "instrumentTitle": "GSE 自我效能感自评",
+    "topic": "应对困难的信心",
+    "description": "了解自己在面对变化、挑战和意外时，对解决问题与应对困难的信心。",
+    "population": "成人",
+    "recall": "一般情况",
+    "itemCount": 10,
+    "status": "available",
+    "aliases": ["GSES", "一般自我效能", "自我效能感", "应对困难", "面对挑战", "解决问题的信心", "没信心", "self efficacy"],
+    "sources": [
+      { "label": "OpenScales 中文版与授权出处", "url": "https://openscales.net/scale.php?code=GSE" }
+    ],
+    "evidence": [
+      {
+        "title": "一般自我效能感量表的中文适配研究",
+        "citation": "Zhang 与 Schwarzer · Psychologia · 1995",
+        "description": "研究报告了 10 项 GSE 的中文适配，并在中国香港的学生样本中检验了测量表现。",
+        "url": "https://www.jstage.jst.go.jp/article/psysoc/38/3/38_1995.174/_pdf"
+      }
+    ]
+  },
+  {
+    "id": "sci-sc",
+    "code": "SCI-SC",
+    "versionId": "sci-sc-8-zh-cn",
+    "name": "简体中文版睡眠状况指标",
+    "topic": "睡眠",
+    "description": "评估入睡或维持睡眠的困难、对睡眠的满意度，以及对日间生活的影响。",
+    "population": "成人",
+    "recall": "过去一个月",
+    "itemCount": 8,
+    "status": "reference",
+    "edition": "SCI-SC · 8 项简体中文版",
+    "access": {
+      "label": "查看简体版论文",
+      "description": "简体版研究请使用者向第一作者获取正式表单与计分说明。"
+    },
+    "aliases": ["SCI", "SCI-8", "SCI08", "睡眠障碍", "失眠", "睡不好", "睡不着", "晚上总醒", "夜里总醒", "入睡困难", "睡眠质量", "insomnia"],
+    "sources": [
+      { "label": "SCI-SC 原文及获取说明", "url": "https://www.mdpi.com/2076-328X/12/11/433" },
+      { "label": "原版 SCI 的开发、计分与许可", "url": "https://doi.org/10.1136/bmjopen-2013-004183" }
+    ],
+    "evidence": [
+      {
+        "title": "SCI-SC 在社区居民中的测量属性",
+        "citation": "Meng 等 · Behavioral Sciences · 2022",
+        "description": "研究在社区居民中检验了 8 项简体中文版的测量属性。",
+        "url": "https://www.mdpi.com/2076-328X/12/11/433"
+      }
+    ]
+  },
+  {
+    "id": "pss-10",
+    "code": "PSS-10",
+    "versionId": "pss-10-cn-reference",
+    "name": "知觉压力量表",
+    "topic": "压力感受",
+    "description": "评估过去一个月里，对生活事件不可预测、难以掌控或负担过重的主观感受。",
+    "population": "成人",
+    "recall": "过去一个月",
+    "itemCount": 10,
+    "status": "reference",
+    "edition": "PSS-10 · 10 项版",
+    "access": {
+      "label": "查看作者的授权说明",
+      "description": "作者实验室指定通过 Mapi Research Trust 的 ePROVIDE 平台申请使用许可。"
+    },
+    "aliases": ["PSS10", "PSS", "感知压力量表", "知觉压力", "感受到的压力", "心理压力", "压力太大", "压力自测", "perceived stress"],
+    "sources": [
+      { "label": "Cohen 实验室量表与许可说明", "url": "https://www.cmu.edu/dietrich/psychology/stress-immunity-disease-lab/scales/index.html" }
+    ],
+    "evidence": [
+      {
+        "title": "中国社区样本的知觉压力量表研究",
+        "citation": "Huang 等 · BMC Psychiatry · 2020",
+        "description": "在中国成人社区样本中比较了不同长度的 PSS 及其测量表现。",
+        "url": "https://doi.org/10.1186/s12888-020-02520-4"
+      }
+    ]
+  },
+  {
+    "id": "zbi-12",
+    "code": "ZBI-12",
+    "versionId": "zbi-12-bedard-reference",
+    "name": "Zarit 照护负担量表短版",
+    "topic": "家庭照护负担",
+    "description": "评估照顾亲友所带来的主观负担，包括时间压力、个人生活和情绪受到的影响。",
+    "population": "成年家庭照护者",
+    "recall": "按正式表单说明",
+    "itemCount": 12,
+    "status": "reference",
+    "edition": "Bédard 等提出的 ZBI-12",
+    "access": {
+      "label": "查看 ZBI 授权与译本",
+      "description": "通过 ePROVIDE 核对对应的 12 项短版、译本及使用条件。"
+    },
+    "aliases": ["ZBI12", "ZBI", "Zarit", "照护负担", "照顾者负担", "照顾家人", "照顾父母", "照顾家人压力很大", "照顾家人太累", "照护压力", "caregiver burden"],
+    "sources": [
+      { "label": "ePROVIDE 译本与许可目录", "url": "https://eprovide.mapi-trust.org/zbi-zarit-burden-interview/" }
+    ],
+    "evidence": [
+      {
+        "title": "Bédard 短版在中国家庭照护者研究中的应用",
+        "citation": "Yao 等 · BMC Psychiatry · 2024",
+        "description": "一项中国研究使用该短版评估成年精神疾病患者非正式照护者的负担，并报告了该样本的内部一致性。",
+        "url": "https://doi.org/10.1186/s12888-024-06239-4"
+      }
+    ]
+  },
+  {
+    "id": "fcri-sf",
+    "code": "FCRI-SF",
+    "versionId": "fcri-sf-9-reference",
+    "name": "癌症复发恐惧量表短版",
+    "topic": "康复与复发担忧",
+    "description": "了解癌症治疗或康复期间，人们对疾病复发的担忧程度。",
+    "population": "成年癌症患者及康复者",
+    "recall": "按正式表单说明",
+    "itemCount": 9,
+    "status": "reference",
+    "edition": "FCRI-SF · 9 项短版",
+    "access": {
+      "label": "查看原始量表论文",
+      "description": "原始论文介绍量表的开发。施测中文版前，请核对所需译本的获取方式及使用许可。"
+    },
+    "aliases": ["FCRISF", "FCRI", "癌症复发", "复发恐惧", "复发担忧", "害怕癌症复发", "怕复发", "担心复发", "fear of recurrence"],
+    "sources": [
+      { "label": "原始量表开发与验证", "url": "https://pubmed.ncbi.nlm.nih.gov/18414902/" },
+      { "label": "开发者的 FCRI 大学存档", "url": "https://constellation.uqac.ca/id/eprint/9814/" }
+    ],
+    "evidence": [
+      {
+        "title": "中文短版在乳腺癌康复者中的测量研究",
+        "citation": "Peng 等 · Frontiers in Psychiatry · 2019",
+        "description": "研究在中国乳腺癌康复者中评估了 FCRI 短版的心理测量属性。",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31447709/"
+      }
+    ]
+  },
+  {
+    "id": "facit-cost",
+    "code": "FACIT-COST",
+    "versionId": "facit-cost-v2",
+    "name": "癌症相关经济毒性量表",
+    "topic": "治疗与经济压力",
+    "description": "了解癌症治疗相关的经济压力，以及医疗开支对患者金钱状况和生活的影响。",
+    "population": "18 岁及以上的癌症患者",
+    "recall": "过去 7 天",
+    "itemCount": 12,
+    "status": "reference",
+    "edition": "FACIT-COST Version 2",
+    "access": {
+      "label": "前往 FACIT 官网",
+      "description": "通过 FACIT 查找所需语言版本，并按官方条款申请许可。"
+    },
+    "aliases": ["FACITCOST", "COST", "经济毒性", "经济负担", "经济压力", "治疗费用", "癌症治疗费用", "医药费", "financial toxicity"],
+    "sources": [
+      { "label": "FACIT 官方量表与许可申请", "url": "https://www.facit.org/measures/facit-cost" },
+      { "label": "FACIT 使用条款", "url": "https://www.facit.org/copyright-terms-of-use" }
+    ],
+    "evidence": [
+      {
+        "title": "中国大陆癌症人群的验证与反应度研究",
+        "citation": "Yu 等 · Journal of Pain and Symptom Management · 2021",
+        "description": "研究覆盖三家肿瘤中心，基线纳入 440 人、6 个月随访 268 人。在该样本中，两因子结构对中文版数据的解释更好。",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33412268/"
+      },
+      {
+        "title": "繁体中文 Version 2 的翻译与验证",
+        "citation": "Chan 等 · Health and Quality of Life Outcomes · 2021",
+        "description": "研究的主要验证阶段纳入 640 名癌症患者，评估了内容效度、内部一致性与重测信度。",
+        "url": "https://doi.org/10.1186/s12955-020-01646-z"
+      }
+    ]
+  }
+]
