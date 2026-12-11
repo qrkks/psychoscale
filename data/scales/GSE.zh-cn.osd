@@ -1,0 +1,161 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "一般自我效能感量表（繁体中文）",
+      "code": "GSE",
+      "citation": "Schwarzer, R., & Jerusalem, M. (1995). Generalized Self-Efficacy scale. In J. Weinman, S. Wright, & M. Johnston (Eds.), Measures in health psychology: A user's portfolio. Causal and control beliefs (pp. 35–37). Windsor, UK: NFER-NELSON. Chinese adaptation: Zhang & Schwarzer (1995). OSD source: OpenScales, https://openscales.net/scale.php?code=GSE",
+      "license": "CC BY 4.0",
+      "version": "1.0",
+      "url": "https://openscales.net/scale.php?code=GSE"
+    },
+    "implementation": {
+      "author": "OpenScales Project; adapted by PsychoScale",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "取 OpenScales 的 CC BY 4.0 版 GSE 的繁体中文文本，保留该版本的题序、选项与计分，另加网站作答指引与结果解释。OpenScales 记录的作者授权日期为 2026 年 6 月。 PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 4,
+      "min": 1,
+      "max": 4,
+      "labels": [
+        "gse_r1",
+        "gse_r2",
+        "gse_r3",
+        "gse_r4"
+      ]
+    },
+    "dimensions": [
+      {
+        "id": "self_efficacy",
+        "name": "一般自我效能感"
+      }
+    ],
+    "items": [
+      {
+        "id": "instructions",
+        "type": "inst",
+        "text_key": "instructions"
+      },
+      {
+        "id": "gse1",
+        "type": "likert",
+        "text_key": "gse1"
+      },
+      {
+        "id": "gse2",
+        "type": "likert",
+        "text_key": "gse2"
+      },
+      {
+        "id": "gse3",
+        "type": "likert",
+        "text_key": "gse3"
+      },
+      {
+        "id": "gse4",
+        "type": "likert",
+        "text_key": "gse4"
+      },
+      {
+        "id": "gse5",
+        "type": "likert",
+        "text_key": "gse5"
+      },
+      {
+        "id": "gse6",
+        "type": "likert",
+        "text_key": "gse6"
+      },
+      {
+        "id": "gse7",
+        "type": "likert",
+        "text_key": "gse7"
+      },
+      {
+        "id": "gse8",
+        "type": "likert",
+        "text_key": "gse8"
+      },
+      {
+        "id": "gse9",
+        "type": "likert",
+        "text_key": "gse9"
+      },
+      {
+        "id": "gse10",
+        "type": "likert",
+        "text_key": "gse10"
+      }
+    ],
+    "scoring": {
+      "self_efficacy": {
+        "method": "sum_coded",
+        "items": [
+          "gse1",
+          "gse2",
+          "gse3",
+          "gse4",
+          "gse5",
+          "gse6",
+          "gse7",
+          "gse8",
+          "gse9",
+          "gse10"
+        ]
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "instructions": "请选出每一句话符合自己平时情况的程度。",
+      "gse1": "如果我尽力去做的话，我总是能够解决难题的。",
+      "gse2": "即使别人反对我，我仍有办法取得我所要的。",
+      "gse3": "对我来说，坚持理想和达成目标是轻而易举的。",
+      "gse4": "我自信能有效地应付任何突如其来的事情。",
+      "gse5": "以我的才智，我定能应付意料之外的情况。",
+      "gse6": "如果我付出必要的努力，我一定能解决大多数的难题。",
+      "gse7": "我能冷静地面对困难，因为我可信赖自己处理问题的能力。",
+      "gse8": "面对一个难题时，我通常能找到几个解决方法。",
+      "gse9": "有麻烦的时候，我通常能想到一些应付的方法。",
+      "gse10": "无论什么事在我身上发生，我都能够应付自如。",
+      "gse_r1": "完全不正确",
+      "gse_r2": "尚算正确",
+      "gse_r3": "多数正确",
+      "gse_r4": "完全正确"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "gse",
+    "versionId": "gse-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "依 GSE 已收录的繁体题本转写为简体中文，保留开放许可。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 的授权记录与 OSD 原件",
+        "url": "https://openscales.net/scale.php?code=GSE"
+      },
+      {
+        "label": "开发者介绍的量表和计分",
+        "url": "https://userpage.fu-berlin.de/health/engscal.htm"
+      },
+      {
+        "label": "CC BY 4.0 使用条款",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "outcome": {
+      "dimension": "self_efficacy",
+      "minimum": 10,
+      "maximum": 40,
+      "method": "依原量表规则计算 10 项的合计分。",
+      "interpretations": {},
+      "label": "self_efficacy",
+      "showBands": false
+    },
+    "translationStatus": "unvalidated"
+  }
+}

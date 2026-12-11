@@ -1,0 +1,180 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "大学生接纳与行动问卷",
+      "code": "AAQ-US",
+      "version": "1.0",
+      "citation": "Levin, M. E., Haeger, J., Pierce, B., & Twohig, M. P. (2017). Web-based acceptance and commitment therapy for mental health problems in college students. Behavior Modification, 41(1), 141–162.",
+      "license": "CC BY 4.0",
+      "abbreviation": "AAQ-US",
+      "domain": "Well-being",
+      "url": "https://www.utahact.com/measures-we-developed.html",
+      "license_explanation": "CC BY 4.0 license granted by Mike Levin (personal communication).",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 7,
+      "min": 1,
+      "max": 7,
+      "labels": [
+        "lk_1",
+        "lk_2",
+        "lk_3",
+        "lk_4",
+        "lk_5",
+        "lk_6",
+        "lk_7"
+      ],
+      "question_head": "question_head"
+    },
+    "dimensions": [
+      {
+        "id": "total",
+        "name": "Total"
+      }
+    ],
+    "items": [
+      {
+        "id": "aaq_us_1",
+        "text_key": "aaq_us_1",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_us_2",
+        "text_key": "aaq_us_2",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_us_3",
+        "text_key": "aaq_us_3",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_us_4",
+        "text_key": "aaq_us_4",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_us_5",
+        "text_key": "aaq_us_5",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_us_6",
+        "text_key": "aaq_us_6",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_us_7",
+        "text_key": "aaq_us_7",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_us_8",
+        "text_key": "aaq_us_8",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_us_9",
+        "text_key": "aaq_us_9",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_us_10",
+        "text_key": "aaq_us_10",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_us_11",
+        "text_key": "aaq_us_11",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_us_12",
+        "text_key": "aaq_us_12",
+        "type": "likert"
+      }
+    ],
+    "scoring": {
+      "total": {
+        "method": "sum_coded",
+        "items": [
+          "aaq_us_1",
+          "aaq_us_2",
+          "aaq_us_3",
+          "aaq_us_4",
+          "aaq_us_5",
+          "aaq_us_6",
+          "aaq_us_7",
+          "aaq_us_8",
+          "aaq_us_9",
+          "aaq_us_10",
+          "aaq_us_11",
+          "aaq_us_12"
+        ]
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "aaq_us_1": "心情不好时，我会拖延功课。",
+      "aaq_us_2": "我觉得自己在学校只是走过场。",
+      "aaq_us_3": "与学校有关的想法让我纠结。",
+      "aaq_us_4": "感到焦虑或情绪低落时，我发现自己会逃避上课。",
+      "aaq_us_5": "如果我觉得作业太难或太让人困惑，我就会放弃。",
+      "aaq_us_6": "上课时，我很难专心听老师讲什么。",
+      "aaq_us_7": "我对即将到来的考试担心得手足无措，无法学习。",
+      "aaq_us_8": "担忧妨碍我在学业上取得好成绩。",
+      "aaq_us_9": "我的想法和感受妨碍我学习。",
+      "aaq_us_10": "有负面想法时，我上课什么也学不到。",
+      "aaq_us_11": "我常觉得自己不够聪明，不适合上大学或读这个专业。",
+      "aaq_us_12": "考试时，我太沉浸在担忧里，很难专注于考试本身。",
+      "question_head": "以下是大学生可能有的经历。请判断每条陈述在多大程度上符合您的情况。",
+      "lk_1": "从不符合",
+      "lk_2": "极少符合",
+      "lk_3": "很少符合",
+      "lk_4": "有时符合",
+      "lk_5": "经常符合",
+      "lk_6": "几乎总是符合",
+      "lk_7": "总是符合"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "aaq-us",
+    "versionId": "aaq-us-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=AAQ-US&repo=open"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "outcome": {
+      "dimension": "total",
+      "label": "总分",
+      "maximum": 84,
+      "method": "依原量表规则计算 12 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 12
+    },
+    "additionalOutcomes": [],
+    "translationStatus": "unvalidated"
+  }
+}

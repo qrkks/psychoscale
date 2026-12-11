@@ -1,0 +1,343 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "code": "SPASA",
+      "name": "成人自我感知快感缺失量表",
+      "abbreviation": "SPAS-A",
+      "citation": "Apostol, O. A., Cioca, I. E., Morcov, M.-V., Sporea, C., Morcov, C.-G., Pellegrini, A., & Bordea, E.-N. (2025). Development and validation of the Self-Perceived Anhedonia Scale for Adults: A novel tool for assessing pleasure deficits. Psychiatry International, 6(2), 1–23. https://doi.org/10.3390/psychiatryint6020043",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.3390/psychiatryint6020043",
+      "version": "1.0",
+      "domain": "Mental Health"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-06-09",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 5,
+      "min": 1,
+      "labels": [
+        "SPASA_r1",
+        "SPASA_r2",
+        "SPASA_r3",
+        "SPASA_r4",
+        "SPASA_r5"
+      ],
+      "question_head": "SPASA_head"
+    },
+    "dimensions": [
+      {
+        "id": "SOC",
+        "name": "Social Anhedonia",
+        "description": "Diminished pleasure and connection in social contexts"
+      },
+      {
+        "id": "PHYS",
+        "name": "Physical Anhedonia",
+        "description": "Diminished pleasure in physical activities and bodily experiences"
+      },
+      {
+        "id": "COG",
+        "name": "Cognitive Anhedonia",
+        "description": "Diminished pleasure in intellectual and creative engagement"
+      },
+      {
+        "id": "EMOT",
+        "name": "Emotional Anhedonia",
+        "description": "Diminished capacity to experience, share, or anticipate positive emotions"
+      }
+    ],
+    "items": [
+      {
+        "id": "SPASA001",
+        "type": "likert",
+        "text_key": "SPASA001",
+        "dimension": "SOC"
+      },
+      {
+        "id": "SPASA002",
+        "type": "likert",
+        "text_key": "SPASA002",
+        "dimension": "SOC"
+      },
+      {
+        "id": "SPASA003",
+        "type": "likert",
+        "text_key": "SPASA003",
+        "dimension": "SOC"
+      },
+      {
+        "id": "SPASA004",
+        "type": "likert",
+        "text_key": "SPASA004",
+        "dimension": "SOC"
+      },
+      {
+        "id": "SPASA005",
+        "type": "likert",
+        "text_key": "SPASA005",
+        "dimension": "SOC"
+      },
+      {
+        "id": "SPASA006",
+        "type": "likert",
+        "text_key": "SPASA006",
+        "dimension": "PHYS"
+      },
+      {
+        "id": "SPASA007",
+        "type": "likert",
+        "text_key": "SPASA007",
+        "dimension": "PHYS"
+      },
+      {
+        "id": "SPASA008",
+        "type": "likert",
+        "text_key": "SPASA008",
+        "dimension": "PHYS"
+      },
+      {
+        "id": "SPASA009",
+        "type": "likert",
+        "text_key": "SPASA009",
+        "dimension": "PHYS"
+      },
+      {
+        "id": "SPASA010",
+        "type": "likert",
+        "text_key": "SPASA010",
+        "dimension": "PHYS"
+      },
+      {
+        "id": "SPASA011",
+        "type": "likert",
+        "text_key": "SPASA011",
+        "dimension": "COG"
+      },
+      {
+        "id": "SPASA012",
+        "type": "likert",
+        "text_key": "SPASA012",
+        "dimension": "COG"
+      },
+      {
+        "id": "SPASA013",
+        "type": "likert",
+        "text_key": "SPASA013",
+        "dimension": "COG"
+      },
+      {
+        "id": "SPASA014",
+        "type": "likert",
+        "text_key": "SPASA014",
+        "dimension": "COG"
+      },
+      {
+        "id": "SPASA015",
+        "type": "likert",
+        "text_key": "SPASA015",
+        "dimension": "COG"
+      },
+      {
+        "id": "SPASA016",
+        "type": "likert",
+        "text_key": "SPASA016",
+        "dimension": "EMOT"
+      },
+      {
+        "id": "SPASA017",
+        "type": "likert",
+        "text_key": "SPASA017",
+        "dimension": "EMOT"
+      },
+      {
+        "id": "SPASA018",
+        "type": "likert",
+        "text_key": "SPASA018",
+        "dimension": "EMOT"
+      },
+      {
+        "id": "SPASA019",
+        "type": "likert",
+        "text_key": "SPASA019",
+        "dimension": "EMOT"
+      },
+      {
+        "id": "SPASA020",
+        "type": "likert",
+        "text_key": "SPASA020",
+        "dimension": "EMOT"
+      }
+    ],
+    "scoring": {
+      "SOC": {
+        "method": "sum_coded",
+        "items": {
+          "SPASA001": 1,
+          "SPASA002": 1,
+          "SPASA003": 1,
+          "SPASA004": 1,
+          "SPASA005": 1
+        }
+      },
+      "PHYS": {
+        "method": "sum_coded",
+        "items": {
+          "SPASA006": 1,
+          "SPASA007": 1,
+          "SPASA008": 1,
+          "SPASA009": 1,
+          "SPASA010": 1
+        }
+      },
+      "COG": {
+        "method": "sum_coded",
+        "items": {
+          "SPASA011": 1,
+          "SPASA012": 1,
+          "SPASA013": 1,
+          "SPASA014": 1,
+          "SPASA015": 1
+        }
+      },
+      "EMOT": {
+        "method": "sum_coded",
+        "items": {
+          "SPASA016": 1,
+          "SPASA017": 1,
+          "SPASA018": 1,
+          "SPASA019": 1,
+          "SPASA020": 1
+        }
+      },
+      "TOTAL": {
+        "method": "sum_coded",
+        "items": {
+          "SPASA001": 1,
+          "SPASA002": 1,
+          "SPASA003": 1,
+          "SPASA004": 1,
+          "SPASA005": 1,
+          "SPASA006": 1,
+          "SPASA007": 1,
+          "SPASA008": 1,
+          "SPASA009": 1,
+          "SPASA010": 1,
+          "SPASA011": 1,
+          "SPASA012": 1,
+          "SPASA013": 1,
+          "SPASA014": 1,
+          "SPASA015": 1,
+          "SPASA016": 1,
+          "SPASA017": 1,
+          "SPASA018": 1,
+          "SPASA019": 1,
+          "SPASA020": 1
+        }
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "SPASA001": "感到与社会隔绝。",
+      "SPASA002": "无法融入社交群体。",
+      "SPASA003": "在社交活动中遭到别人拒绝。",
+      "SPASA004": "在情感上与周围群体疏离。",
+      "SPASA005": "缺少社会支持。",
+      "SPASA006": "即使睡够了还是感到很疲惫。",
+      "SPASA007": "做日常活动时缺乏活力。",
+      "SPASA008": "没有精力享受身体活动。",
+      "SPASA009": "吃东西时感觉不到乐趣。",
+      "SPASA010": "无法品味食物。",
+      "SPASA011": "无法集中足够的注意力来阅读或学习。",
+      "SPASA012": "缺少对知识或事物的好奇心。",
+      "SPASA013": "无法从所学或所经历的事情中找到意义。",
+      "SPASA014": "无法欣赏周围事物的美或复杂之处。",
+      "SPASA015": "无法发挥创造力或想象力。",
+      "SPASA016": "无法深入体验积极情绪。",
+      "SPASA017": "无法和他人分享积极情绪。",
+      "SPASA018": "无法有效调节消极情绪。",
+      "SPASA019": "无法识别或表达自己的情绪。",
+      "SPASA020": "无法期待乐趣或快乐。",
+      "SPASA_head": "请选择您多常有以下感受。",
+      "SPASA_r1": "从不",
+      "SPASA_r2": "很少",
+      "SPASA_r3": "有时",
+      "SPASA_r4": "经常",
+      "SPASA_r5": "总是"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "spasa",
+    "versionId": "spasa-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=SPASA&repo=open"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "outcome": {
+      "dimension": "SOC",
+      "label": "社交快感缺失",
+      "maximum": 25,
+      "method": "依原量表规则计算 5 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 5
+    },
+    "additionalOutcomes": [
+      {
+        "dimension": "PHYS",
+        "label": "躯体快感缺失",
+        "maximum": 25,
+        "method": "依原量表规则计算 5 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 5
+      },
+      {
+        "dimension": "COG",
+        "label": "认知快感缺失",
+        "maximum": 25,
+        "method": "依原量表规则计算 5 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 5
+      },
+      {
+        "dimension": "EMOT",
+        "label": "情绪快感缺失",
+        "maximum": 25,
+        "method": "依原量表规则计算 5 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 5
+      },
+      {
+        "dimension": "TOTAL",
+        "label": "总分",
+        "maximum": 100,
+        "method": "依原量表规则计算 20 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 20
+      }
+    ],
+    "translationStatus": "unvalidated"
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "code": "HASMID-10",
+      "name": "Health and Self-Management in Diabetes Questionnaire (HASMID-10)",
+      "abbreviation": "HASMID-10",
+      "description": "10-item self-report measure of the quality-of-life impact of self-managing diabetes, covering mood, hypoglycaemia worry, vitality, social limitations, perceived control, hassle, stress, and support. Items are scored 0-3 (good end = 3) and summed to a 0-30 total; higher = better diabetes-related quality of life. Two 2-item subscales: Mood and Social Limitations.",
+      "citation": "Carlton, J., Rowen, D., & Elliott, J. (2020). Assessment of the psychometric properties and refinement of the Health and Self-Management in Diabetes Questionnaire (HASMID). Health and Quality of Life Outcomes, 18, 59. https://doi.org/10.1186/s12955-020-01305-3",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_explanation": "Published open access in Health and Quality of Life Outcomes (BMC) under CC BY 4.0; the instrument copyright is held by the authors (no third-party restriction). Free to use, share, and adapt with attribution. Items reproduced from Table 5 of Carlton, Rowen, & Elliott (2020).",
+      "url": "https://doi.org/10.1186/s12955-020-01305-3",
+      "version": "1.0",
+      "domain": "Health"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-07-10",
+      "notes": "Items and scoring transcribed from Table 5 of Carlton, Rowen, & Elliott (2020, HQLO, CC BY 4.0). Each item is answered on a 4-point scale whose 'best' anchor comes first; scoring recodes the best anchor to 3 and the worst to 0 via value_map [3,2,1,0], then SUMS the 10 items to a 0-30 total (higher = better QoL). Four anchor sets are used: frequency (Never/Sometimes/Usually/Always) for items 1-6; frequency (Never/Sometimes/Often/Always) for items 8-9 (hassle, stress); control (A lot/Some/Little/No) for item 7; support (Totally/A lot/A little/No) for item 10. Subscales: Mood (items 1-2), Social Limitations (items 5-6). No separate reverse-coding step — the value_map handles direction. Found via the HTx PROM overview (BMC lead). PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. Encoded the Table 5 response order as 0–3 with reverse scoring (first anchor scores 3).",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "likert_options": {
+      "points": 4,
+      "min": 0,
+      "question_head": "hasmid_inst",
+      "labels": [
+        "hasmid_r_never",
+        "hasmid_r_sometimes",
+        "hasmid_r_usually",
+        "hasmid_r_always"
+      ],
+      "max": 3
+    },
+    "response_scales": {
+      "hassle": {
+        "points": 4,
+        "min": 0,
+        "labels": [
+          "hasmid_r_never",
+          "hasmid_r_sometimes",
+          "hasmid_r_often",
+          "hasmid_r_always"
+        ],
+        "max": 3
+      },
+      "control": {
+        "points": 4,
+        "min": 0,
+        "labels": [
+          "hasmid_c_alot",
+          "hasmid_c_some",
+          "hasmid_c_little",
+          "hasmid_c_no"
+        ],
+        "max": 3
+      },
+      "support": {
+        "points": 4,
+        "min": 0,
+        "labels": [
+          "hasmid_s_totally",
+          "hasmid_s_alot",
+          "hasmid_s_little",
+          "hasmid_s_no"
+        ],
+        "max": 3
+      }
+    },
+    "dimensions": [
+      {
+        "id": "hasmid_total",
+        "name": "HASMID-10 Total",
+        "description": "Sum of all 10 items (each recoded 0-3, good end = 3). Range 0-30; higher = better diabetes-related quality of life."
+      }
+    ],
+    "items": [
+      {
+        "id": "hasmid01",
+        "type": "likert",
+        "text_key": "hasmid01",
+        "dimension": "hasmid_total"
+      },
+      {
+        "id": "hasmid02",
+        "type": "likert",
+        "text_key": "hasmid02",
+        "dimension": "hasmid_total"
+      },
+      {
+        "id": "hasmid03",
+        "type": "likert",
+        "text_key": "hasmid03",
+        "dimension": "hasmid_total"
+      },
+      {
+        "id": "hasmid04",
+        "type": "likert",
+        "text_key": "hasmid04",
+        "dimension": "hasmid_total"
+      },
+      {
+        "id": "hasmid05",
+        "type": "likert",
+        "text_key": "hasmid05",
+        "dimension": "hasmid_total"
+      },
+      {
+        "id": "hasmid06",
+        "type": "likert",
+        "text_key": "hasmid06",
+        "dimension": "hasmid_total"
+      },
+      {
+        "id": "hasmid07",
+        "type": "likert",
+        "text_key": "hasmid07",
+        "dimension": "hasmid_total",
+        "response_scale": "control"
+      },
+      {
+        "id": "hasmid08",
+        "type": "likert",
+        "text_key": "hasmid08",
+        "dimension": "hasmid_total",
+        "response_scale": "hassle"
+      },
+      {
+        "id": "hasmid09",
+        "type": "likert",
+        "text_key": "hasmid09",
+        "dimension": "hasmid_total",
+        "response_scale": "hassle"
+      },
+      {
+        "id": "hasmid10",
+        "type": "likert",
+        "text_key": "hasmid10",
+        "dimension": "hasmid_total",
+        "response_scale": "support"
+      }
+    ],
+    "scoring": {
+      "hasmid_total": {
+        "name": "HASMID-10 total",
+        "method": "sum_coded",
+        "items": {
+          "hasmid01": -1,
+          "hasmid02": -1,
+          "hasmid03": -1,
+          "hasmid04": -1,
+          "hasmid05": -1,
+          "hasmid06": -1,
+          "hasmid07": -1,
+          "hasmid08": -1,
+          "hasmid09": -1,
+          "hasmid10": -1
+        }
+      }
+    },
+    "report": {
+      "template": "standard",
+      "include": [
+        "timestamp",
+        "completion_time",
+        "dimension_scores"
+      ],
+      "header": "Health and Self-Management in Diabetes (HASMID-10) Report",
+      "footer_refs": [
+        "Carlton, J., Rowen, D., & Elliott, J. (2020). Assessment of the psychometric properties and refinement of the Health and Self-Management in Diabetes Questionnaire (HASMID). Health and Quality of Life Outcomes, 18, 59. https://doi.org/10.1186/s12955-020-01305-3",
+        "Scoring: each item recoded 0-3 (best anchor=3), summed to 0-30; higher = better diabetes-related quality of life."
+      ]
+    }
+  },
+  "translations": {
+    "en": {
+      "hasmid_inst": "The following statements are about the impact of living with and managing your diabetes. For each one, please choose the response that best applies to you.",
+      "hasmid01": "You find yourself losing your temper over small things.",
+      "hasmid02": "You are irritable.",
+      "hasmid03": "You worry about going hypo (having a hypoglycaemic attack).",
+      "hasmid04": "You are tired.",
+      "hasmid05": "Your days are tied to meal times.",
+      "hasmid06": "Your diabetes limits your social activities.",
+      "hasmid07": "How much control do you feel you have over your diabetes?",
+      "hasmid08": "You find your life with diabetes is a hassle.",
+      "hasmid09": "You find your life with diabetes is stressful.",
+      "hasmid10": "How much support do you feel you have with your diabetes?",
+      "hasmid_r_never": "Never",
+      "hasmid_r_sometimes": "Sometimes",
+      "hasmid_r_usually": "Usually",
+      "hasmid_r_often": "Often",
+      "hasmid_r_always": "Always",
+      "hasmid_c_alot": "A lot",
+      "hasmid_c_some": "Some",
+      "hasmid_c_little": "Little",
+      "hasmid_c_no": "No control",
+      "hasmid_s_totally": "Totally",
+      "hasmid_s_alot": "A lot",
+      "hasmid_s_little": "A little",
+      "hasmid_s_no": "No support",
+      "debrief": "Thank you for completing this questionnaire."
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "hasmid-10",
+    "versionId": "openscales-hasmid-10-1.0-en",
+    "locale": "en",
+    "edition": "OpenScales 版 1.0",
+    "rights": "题项许可为 CC BY 4.0。以 OpenScales 题本为基础，保留作者与来源署名。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=HASMID-10&repo=open"
+      },
+      {
+        "label": "HASMID-10 论文及表 5",
+        "url": "https://doi.org/10.1186/s12955-020-01305-3"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "outcome": {
+      "dimension": "hasmid_total",
+      "label": "HASMID-10 Total",
+      "maximum": 30,
+      "method": "取 10 题，其中 10 题反向计分，随后相加。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 0
+    },
+    "additionalOutcomes": []
+  }
+}

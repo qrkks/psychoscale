@@ -1,0 +1,114 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "韧性应对简表",
+      "code": "BRCS",
+      "abbreviation": "BRCS",
+      "citation": "Sinclair, V. G., & Wallston, K. A. (2004). The development and psychometric evaluation of the Brief Resilient Coping Scale. Assessment, 11(1), 94-101. https://doi.org/10.1177/1073191103258144",
+      "license": "Public Domain",
+      "version": "1.0",
+      "url": "https://doi.org/10.1177/1073191103258144",
+      "domain": "Self & Coping"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 5,
+      "min": 1,
+      "max": 5,
+      "labels": [
+        "likert_1",
+        "likert_2",
+        "likert_3",
+        "likert_4",
+        "likert_5"
+      ],
+      "question_head": "question_head"
+    },
+    "dimensions": [
+      {
+        "id": "resilient_coping",
+        "name": "Resilient Coping"
+      }
+    ],
+    "items": [
+      {
+        "id": "brcs1",
+        "text_key": "brcs1",
+        "type": "likert"
+      },
+      {
+        "id": "brcs2",
+        "text_key": "brcs2",
+        "type": "likert"
+      },
+      {
+        "id": "brcs3",
+        "text_key": "brcs3",
+        "type": "likert"
+      },
+      {
+        "id": "brcs4",
+        "text_key": "brcs4",
+        "type": "likert"
+      }
+    ],
+    "scoring": {
+      "resilient_coping": {
+        "method": "sum_coded",
+        "items": [
+          "brcs1",
+          "brcs2",
+          "brcs3",
+          "brcs4"
+        ]
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "brcs1": "我会寻找有创意的办法来改变困难处境。",
+      "brcs2": "无论遇到什么事，我相信自己能控制对此事的反应。",
+      "brcs3": "我相信应对困难能让我获得积极的成长。",
+      "brcs4": "我会主动寻找办法来弥补生活中遭遇的损失。",
+      "question_head": "请考虑以下陈述多大程度上符合您的行为和做法。",
+      "likert_1": "完全不符合",
+      "likert_2": "不符合",
+      "likert_3": "既不符合也不违背",
+      "likert_4": "符合",
+      "likert_5": "非常符合"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "brcs",
+    "versionId": "brcs-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=BRCS&repo=open"
+      }
+    ],
+    "outcome": {
+      "dimension": "resilient_coping",
+      "label": "韧性应对",
+      "maximum": 20,
+      "method": "依原量表规则计算 4 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 4
+    },
+    "additionalOutcomes": [],
+    "translationStatus": "unvalidated"
+  }
+}

@@ -1,0 +1,1263 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "MOS 36-Item Short Form Health Survey (RAND-36)",
+      "code": "MOS-SF-36",
+      "abbreviation": "MOS-SF-36",
+      "description": "36-item health survey measuring 8 dimensions of health. Items use multiple response formats; standard RAND 0–100 subscale scoring requires post-hoc recoding in R/Python. The framework sum_coded scores are relative indicators only (higher = better health). See RAND SF-36 scoring manual for official 0–100 transformation.",
+      "citation": "Hays, R. D., Sherbourne, C. D., & Mazel, R. M. (1993). The RAND 36-Item Health Survey 1.0. Health Economics, 2(3), 217–227. https://doi.org/10.1002/hec.4730020305",
+      "license": "RAND 36-Item Short Form Health Survey terms of use",
+      "version": "1.0",
+      "url": "https://www.rand.org/health/surveys_tools/mos/36-item-short-form.html",
+      "license_explanation": "RAND Corporation places their health survey instruments in the public domain. RAND explicitly states these instruments are available for use without permission or fee.",
+      "license_url": "https://www.rand.org/health/surveys/mos/36-item-short-form/terms.html",
+      "domain": "Health"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. Developed at RAND as part of the Medical Outcomes Study. PsychoScale adapted the digital layout and encoded responses using RAND Tables 1 and 2. The health-change item is not used in the eight scale scores."
+    },
+    "likert_options": null,
+    "dimensions": [
+      {
+        "id": "pf",
+        "name": "Physical Functioning",
+        "abbreviation": "PF",
+        "description": "Extent to which health limits physical activities. Range: 10–30 (higher = less limitation).",
+        "enabled_param": null
+      },
+      {
+        "id": "rp",
+        "name": "Role Limitations – Physical",
+        "abbreviation": "RP",
+        "description": "Extent to which physical health limits work/daily activities. Range: 0–4 (higher = fewer limitations).",
+        "enabled_param": null
+      },
+      {
+        "id": "re",
+        "name": "Role Limitations – Emotional",
+        "abbreviation": "RE",
+        "description": "Extent to which emotional problems limit work/daily activities. Range: 0–3 (higher = fewer limitations).",
+        "enabled_param": null
+      },
+      {
+        "id": "ef",
+        "name": "Energy/Fatigue",
+        "abbreviation": "EF",
+        "description": "Level of energy and fatigue (Vitality). Range: 4–24 (higher = more vitality).",
+        "enabled_param": null
+      },
+      {
+        "id": "ewb",
+        "name": "Emotional Well-Being",
+        "abbreviation": "EWB",
+        "description": "Extent of anxiety and depression. Range: 5–30 (higher = better mental health).",
+        "enabled_param": null
+      },
+      {
+        "id": "sf",
+        "name": "Social Functioning",
+        "abbreviation": "SF",
+        "description": "Extent to which health problems interfere with social activities. Range: 2–10 (higher = less interference).",
+        "enabled_param": null
+      },
+      {
+        "id": "pain",
+        "name": "Pain",
+        "abbreviation": "PAIN",
+        "description": "Intensity of pain and its interference with normal activities. Range: 2–11 (higher = less pain).",
+        "enabled_param": null
+      },
+      {
+        "id": "gh",
+        "name": "General Health",
+        "abbreviation": "GH",
+        "description": "Personal evaluation of health, including current health, health outlook, and resistance to illness. Range: 5–25 (higher = better perceived health).",
+        "enabled_param": null
+      }
+    ],
+    "items": [
+      {
+        "id": "sf36_inst1",
+        "text_key": "sf36_inst1",
+        "type": "inst"
+      },
+      {
+        "id": "sf36_q1",
+        "text_key": "sf36_q1",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "sf36_health1",
+            "value": 100
+          },
+          {
+            "text_key": "sf36_health2",
+            "value": 75
+          },
+          {
+            "text_key": "sf36_health3",
+            "value": 50
+          },
+          {
+            "text_key": "sf36_health4",
+            "value": 25
+          },
+          {
+            "text_key": "sf36_health5",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "id": "sf36_q2",
+        "text_key": "sf36_q2",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "sf36_change1",
+            "value": 100
+          },
+          {
+            "text_key": "sf36_change2",
+            "value": 75
+          },
+          {
+            "text_key": "sf36_change3",
+            "value": 50
+          },
+          {
+            "text_key": "sf36_change4",
+            "value": 25
+          },
+          {
+            "text_key": "sf36_change5",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "id": "sf36_inst3",
+        "text_key": "sf36_inst3",
+        "type": "inst"
+      },
+      {
+        "id": "sf36_q3a",
+        "text_key": "sf36_q3a",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "sf36_pf1",
+            "value": 0
+          },
+          {
+            "text_key": "sf36_pf2",
+            "value": 50
+          },
+          {
+            "text_key": "sf36_pf3",
+            "value": 100
+          }
+        ]
+      },
+      {
+        "id": "sf36_q3b",
+        "text_key": "sf36_q3b",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "sf36_pf1",
+            "value": 0
+          },
+          {
+            "text_key": "sf36_pf2",
+            "value": 50
+          },
+          {
+            "text_key": "sf36_pf3",
+            "value": 100
+          }
+        ]
+      },
+      {
+        "id": "sf36_q3c",
+        "text_key": "sf36_q3c",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "sf36_pf1",
+            "value": 0
+          },
+          {
+            "text_key": "sf36_pf2",
+            "value": 50
+          },
+          {
+            "text_key": "sf36_pf3",
+            "value": 100
+          }
+        ]
+      },
+      {
+        "id": "sf36_q3d",
+        "text_key": "sf36_q3d",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "sf36_pf1",
+            "value": 0
+          },
+          {
+            "text_key": "sf36_pf2",
+            "value": 50
+          },
+          {
+            "text_key": "sf36_pf3",
+            "value": 100
+          }
+        ]
+      },
+      {
+        "id": "sf36_q3e",
+        "text_key": "sf36_q3e",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "sf36_pf1",
+            "value": 0
+          },
+          {
+            "text_key": "sf36_pf2",
+            "value": 50
+          },
+          {
+            "text_key": "sf36_pf3",
+            "value": 100
+          }
+        ]
+      },
+      {
+        "id": "sf36_q3f",
+        "text_key": "sf36_q3f",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "sf36_pf1",
+            "value": 0
+          },
+          {
+            "text_key": "sf36_pf2",
+            "value": 50
+          },
+          {
+            "text_key": "sf36_pf3",
+            "value": 100
+          }
+        ]
+      },
+      {
+        "id": "sf36_q3g",
+        "text_key": "sf36_q3g",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "sf36_pf1",
+            "value": 0
+          },
+          {
+            "text_key": "sf36_pf2",
+            "value": 50
+          },
+          {
+            "text_key": "sf36_pf3",
+            "value": 100
+          }
+        ]
+      },
+      {
+        "id": "sf36_q3h",
+        "text_key": "sf36_q3h",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "sf36_pf1",
+            "value": 0
+          },
+          {
+            "text_key": "sf36_pf2",
+            "value": 50
+          },
+          {
+            "text_key": "sf36_pf3",
+            "value": 100
+          }
+        ]
+      },
+      {
+        "id": "sf36_q3i",
+        "text_key": "sf36_q3i",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "sf36_pf1",
+            "value": 0
+          },
+          {
+            "text_key": "sf36_pf2",
+            "value": 50
+          },
+          {
+            "text_key": "sf36_pf3",
+            "value": 100
+          }
+        ]
+      },
+      {
+        "id": "sf36_q3j",
+        "text_key": "sf36_q3j",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "sf36_pf1",
+            "value": 0
+          },
+          {
+            "text_key": "sf36_pf2",
+            "value": 50
+          },
+          {
+            "text_key": "sf36_pf3",
+            "value": 100
+          }
+        ]
+      },
+      {
+        "id": "sf36_inst4",
+        "text_key": "sf36_inst4",
+        "type": "inst"
+      },
+      {
+        "id": "sf36_q4a",
+        "text_key": "sf36_q4a",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "sf36_yes",
+            "value": 0
+          },
+          {
+            "text_key": "sf36_no",
+            "value": 100
+          }
+        ]
+      },
+      {
+        "id": "sf36_q4b",
+        "text_key": "sf36_q4b",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "sf36_yes",
+            "value": 0
+          },
+          {
+            "text_key": "sf36_no",
+            "value": 100
+          }
+        ]
+      },
+      {
+        "id": "sf36_q4c",
+        "text_key": "sf36_q4c",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "sf36_yes",
+            "value": 0
+          },
+          {
+            "text_key": "sf36_no",
+            "value": 100
+          }
+        ]
+      },
+      {
+        "id": "sf36_q4d",
+        "text_key": "sf36_q4d",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "sf36_yes",
+            "value": 0
+          },
+          {
+            "text_key": "sf36_no",
+            "value": 100
+          }
+        ]
+      },
+      {
+        "id": "sf36_inst5",
+        "text_key": "sf36_inst5",
+        "type": "inst"
+      },
+      {
+        "id": "sf36_q5a",
+        "text_key": "sf36_q5a",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "sf36_yes",
+            "value": 0
+          },
+          {
+            "text_key": "sf36_no",
+            "value": 100
+          }
+        ]
+      },
+      {
+        "id": "sf36_q5b",
+        "text_key": "sf36_q5b",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "sf36_yes",
+            "value": 0
+          },
+          {
+            "text_key": "sf36_no",
+            "value": 100
+          }
+        ]
+      },
+      {
+        "id": "sf36_q5c",
+        "text_key": "sf36_q5c",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "sf36_yes",
+            "value": 0
+          },
+          {
+            "text_key": "sf36_no",
+            "value": 100
+          }
+        ]
+      },
+      {
+        "id": "sf36_q6",
+        "text_key": "sf36_q6",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "sf36_sf6_1",
+            "value": 100
+          },
+          {
+            "text_key": "sf36_sf6_2",
+            "value": 75
+          },
+          {
+            "text_key": "sf36_sf6_3",
+            "value": 50
+          },
+          {
+            "text_key": "sf36_sf6_4",
+            "value": 25
+          },
+          {
+            "text_key": "sf36_sf6_5",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "id": "sf36_q7",
+        "text_key": "sf36_q7",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "sf36_pain7_1",
+            "value": 100
+          },
+          {
+            "text_key": "sf36_pain7_2",
+            "value": 80
+          },
+          {
+            "text_key": "sf36_pain7_3",
+            "value": 60
+          },
+          {
+            "text_key": "sf36_pain7_4",
+            "value": 40
+          },
+          {
+            "text_key": "sf36_pain7_5",
+            "value": 20
+          },
+          {
+            "text_key": "sf36_pain7_6",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "id": "sf36_q8",
+        "text_key": "sf36_q8",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "sf36_pain8_1",
+            "value": 100
+          },
+          {
+            "text_key": "sf36_pain8_2",
+            "value": 75
+          },
+          {
+            "text_key": "sf36_pain8_3",
+            "value": 50
+          },
+          {
+            "text_key": "sf36_pain8_4",
+            "value": 25
+          },
+          {
+            "text_key": "sf36_pain8_5",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "id": "sf36_q9a",
+        "text_key": "sf36_q9a",
+        "type": "multi",
+        "question_head": "sf36_q9_head",
+        "options": [
+          {
+            "text_key": "sf36_freq1",
+            "value": 100
+          },
+          {
+            "text_key": "sf36_freq2",
+            "value": 80
+          },
+          {
+            "text_key": "sf36_freq3",
+            "value": 60
+          },
+          {
+            "text_key": "sf36_freq4",
+            "value": 40
+          },
+          {
+            "text_key": "sf36_freq5",
+            "value": 20
+          },
+          {
+            "text_key": "sf36_freq6",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "id": "sf36_q9b",
+        "text_key": "sf36_q9b",
+        "type": "multi",
+        "question_head": "sf36_q9_head",
+        "options": [
+          {
+            "text_key": "sf36_freq1",
+            "value": 0
+          },
+          {
+            "text_key": "sf36_freq2",
+            "value": 20
+          },
+          {
+            "text_key": "sf36_freq3",
+            "value": 40
+          },
+          {
+            "text_key": "sf36_freq4",
+            "value": 60
+          },
+          {
+            "text_key": "sf36_freq5",
+            "value": 80
+          },
+          {
+            "text_key": "sf36_freq6",
+            "value": 100
+          }
+        ]
+      },
+      {
+        "id": "sf36_q9c",
+        "text_key": "sf36_q9c",
+        "type": "multi",
+        "question_head": "sf36_q9_head",
+        "options": [
+          {
+            "text_key": "sf36_freq1",
+            "value": 0
+          },
+          {
+            "text_key": "sf36_freq2",
+            "value": 20
+          },
+          {
+            "text_key": "sf36_freq3",
+            "value": 40
+          },
+          {
+            "text_key": "sf36_freq4",
+            "value": 60
+          },
+          {
+            "text_key": "sf36_freq5",
+            "value": 80
+          },
+          {
+            "text_key": "sf36_freq6",
+            "value": 100
+          }
+        ]
+      },
+      {
+        "id": "sf36_q9d",
+        "text_key": "sf36_q9d",
+        "type": "multi",
+        "question_head": "sf36_q9_head",
+        "options": [
+          {
+            "text_key": "sf36_freq1",
+            "value": 100
+          },
+          {
+            "text_key": "sf36_freq2",
+            "value": 80
+          },
+          {
+            "text_key": "sf36_freq3",
+            "value": 60
+          },
+          {
+            "text_key": "sf36_freq4",
+            "value": 40
+          },
+          {
+            "text_key": "sf36_freq5",
+            "value": 20
+          },
+          {
+            "text_key": "sf36_freq6",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "id": "sf36_q9e",
+        "text_key": "sf36_q9e",
+        "type": "multi",
+        "question_head": "sf36_q9_head",
+        "options": [
+          {
+            "text_key": "sf36_freq1",
+            "value": 100
+          },
+          {
+            "text_key": "sf36_freq2",
+            "value": 80
+          },
+          {
+            "text_key": "sf36_freq3",
+            "value": 60
+          },
+          {
+            "text_key": "sf36_freq4",
+            "value": 40
+          },
+          {
+            "text_key": "sf36_freq5",
+            "value": 20
+          },
+          {
+            "text_key": "sf36_freq6",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "id": "sf36_q9f",
+        "text_key": "sf36_q9f",
+        "type": "multi",
+        "question_head": "sf36_q9_head",
+        "options": [
+          {
+            "text_key": "sf36_freq1",
+            "value": 0
+          },
+          {
+            "text_key": "sf36_freq2",
+            "value": 20
+          },
+          {
+            "text_key": "sf36_freq3",
+            "value": 40
+          },
+          {
+            "text_key": "sf36_freq4",
+            "value": 60
+          },
+          {
+            "text_key": "sf36_freq5",
+            "value": 80
+          },
+          {
+            "text_key": "sf36_freq6",
+            "value": 100
+          }
+        ]
+      },
+      {
+        "id": "sf36_q9g",
+        "text_key": "sf36_q9g",
+        "type": "multi",
+        "question_head": "sf36_q9_head",
+        "options": [
+          {
+            "text_key": "sf36_freq1",
+            "value": 0
+          },
+          {
+            "text_key": "sf36_freq2",
+            "value": 20
+          },
+          {
+            "text_key": "sf36_freq3",
+            "value": 40
+          },
+          {
+            "text_key": "sf36_freq4",
+            "value": 60
+          },
+          {
+            "text_key": "sf36_freq5",
+            "value": 80
+          },
+          {
+            "text_key": "sf36_freq6",
+            "value": 100
+          }
+        ]
+      },
+      {
+        "id": "sf36_q9h",
+        "text_key": "sf36_q9h",
+        "type": "multi",
+        "question_head": "sf36_q9_head",
+        "options": [
+          {
+            "text_key": "sf36_freq1",
+            "value": 100
+          },
+          {
+            "text_key": "sf36_freq2",
+            "value": 80
+          },
+          {
+            "text_key": "sf36_freq3",
+            "value": 60
+          },
+          {
+            "text_key": "sf36_freq4",
+            "value": 40
+          },
+          {
+            "text_key": "sf36_freq5",
+            "value": 20
+          },
+          {
+            "text_key": "sf36_freq6",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "id": "sf36_q9i",
+        "text_key": "sf36_q9i",
+        "type": "multi",
+        "question_head": "sf36_q9_head",
+        "options": [
+          {
+            "text_key": "sf36_freq1",
+            "value": 0
+          },
+          {
+            "text_key": "sf36_freq2",
+            "value": 20
+          },
+          {
+            "text_key": "sf36_freq3",
+            "value": 40
+          },
+          {
+            "text_key": "sf36_freq4",
+            "value": 60
+          },
+          {
+            "text_key": "sf36_freq5",
+            "value": 80
+          },
+          {
+            "text_key": "sf36_freq6",
+            "value": 100
+          }
+        ]
+      },
+      {
+        "id": "sf36_q10",
+        "text_key": "sf36_q10",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "sf36_time1",
+            "value": 0
+          },
+          {
+            "text_key": "sf36_time2",
+            "value": 25
+          },
+          {
+            "text_key": "sf36_time3",
+            "value": 50
+          },
+          {
+            "text_key": "sf36_time4",
+            "value": 75
+          },
+          {
+            "text_key": "sf36_time5",
+            "value": 100
+          }
+        ]
+      },
+      {
+        "id": "sf36_inst11",
+        "text_key": "sf36_inst11",
+        "type": "inst"
+      },
+      {
+        "id": "sf36_q11a",
+        "text_key": "sf36_q11a",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "sf36_hp1",
+            "value": 0
+          },
+          {
+            "text_key": "sf36_hp2",
+            "value": 25
+          },
+          {
+            "text_key": "sf36_hp3",
+            "value": 50
+          },
+          {
+            "text_key": "sf36_hp4",
+            "value": 75
+          },
+          {
+            "text_key": "sf36_hp5",
+            "value": 100
+          }
+        ]
+      },
+      {
+        "id": "sf36_q11b",
+        "text_key": "sf36_q11b",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "sf36_hp1",
+            "value": 100
+          },
+          {
+            "text_key": "sf36_hp2",
+            "value": 75
+          },
+          {
+            "text_key": "sf36_hp3",
+            "value": 50
+          },
+          {
+            "text_key": "sf36_hp4",
+            "value": 25
+          },
+          {
+            "text_key": "sf36_hp5",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "id": "sf36_q11c",
+        "text_key": "sf36_q11c",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "sf36_hp1",
+            "value": 0
+          },
+          {
+            "text_key": "sf36_hp2",
+            "value": 25
+          },
+          {
+            "text_key": "sf36_hp3",
+            "value": 50
+          },
+          {
+            "text_key": "sf36_hp4",
+            "value": 75
+          },
+          {
+            "text_key": "sf36_hp5",
+            "value": 100
+          }
+        ]
+      },
+      {
+        "id": "sf36_q11d",
+        "text_key": "sf36_q11d",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "sf36_hp1",
+            "value": 100
+          },
+          {
+            "text_key": "sf36_hp2",
+            "value": 75
+          },
+          {
+            "text_key": "sf36_hp3",
+            "value": 50
+          },
+          {
+            "text_key": "sf36_hp4",
+            "value": 25
+          },
+          {
+            "text_key": "sf36_hp5",
+            "value": 0
+          }
+        ]
+      }
+    ],
+    "scoring": {
+      "pf": {
+        "method": "mean_coded",
+        "items": [
+          "sf36_q3a",
+          "sf36_q3b",
+          "sf36_q3c",
+          "sf36_q3d",
+          "sf36_q3e",
+          "sf36_q3f",
+          "sf36_q3g",
+          "sf36_q3h",
+          "sf36_q3i",
+          "sf36_q3j"
+        ]
+      },
+      "rp": {
+        "method": "mean_coded",
+        "items": [
+          "sf36_q4a",
+          "sf36_q4b",
+          "sf36_q4c",
+          "sf36_q4d"
+        ]
+      },
+      "re": {
+        "method": "mean_coded",
+        "items": [
+          "sf36_q5a",
+          "sf36_q5b",
+          "sf36_q5c"
+        ]
+      },
+      "ef": {
+        "method": "mean_coded",
+        "items": [
+          "sf36_q9a",
+          "sf36_q9e",
+          "sf36_q9g",
+          "sf36_q9i"
+        ]
+      },
+      "ewb": {
+        "method": "mean_coded",
+        "items": [
+          "sf36_q9b",
+          "sf36_q9c",
+          "sf36_q9d",
+          "sf36_q9f",
+          "sf36_q9h"
+        ]
+      },
+      "sf": {
+        "method": "mean_coded",
+        "items": [
+          "sf36_q6",
+          "sf36_q10"
+        ]
+      },
+      "pain": {
+        "method": "mean_coded",
+        "items": [
+          "sf36_q7",
+          "sf36_q8"
+        ]
+      },
+      "gh": {
+        "method": "mean_coded",
+        "items": [
+          "sf36_q1",
+          "sf36_q11a",
+          "sf36_q11b",
+          "sf36_q11c",
+          "sf36_q11d"
+        ]
+      }
+    },
+    "report": {
+      "template": "standard",
+      "include": [
+        "timestamp",
+        "completion_time",
+        "dimension_scores"
+      ],
+      "header": "The RAND 36-Item Health Survey (SF-36) measures eight dimensions of health. Scores shown are sum-coded relative scores (higher = better health). Official RAND 0–100 scores require post-hoc recoding — see the RAND SF-36 scoring manual.",
+      "footer_refs": [
+        "Hays, R. D., Sherbourne, C. D., & Mazel, R. M. (1993). The RAND 36-Item Health Survey 1.0. Health Economics, 2(3), 217–227.",
+        "RAND SF-36 scoring manual: https://www.rand.org/health/surveys_tools/mos/36-item-short-form.html"
+      ]
+    },
+    "data_output": {
+      "individual_file": "SF36-{subnum}.csv",
+      "pooled_file": "SF36-pooled.csv",
+      "report_file": "SF36-report-{subnum}.html",
+      "columns": "subnum,order,timestamp,question_id,text_key,dimension,coding,response,rt",
+      "pooled_columns": ""
+    }
+  },
+  "translations": {
+    "en": {
+      "sf36_inst1": "This survey asks for your views about your health. This information will help track how you feel and how well you are able to do your usual activities. Answer every question by selecting the answer that best describes you. If you are unsure about how to answer a question, please give the best answer you can.",
+      "sf36_q1": "In general, would you say your health is:",
+      "sf36_health1": "Excellent",
+      "sf36_health2": "Very good",
+      "sf36_health3": "Good",
+      "sf36_health4": "Fair",
+      "sf36_health5": "Poor",
+      "sf36_q2": "Compared to one year ago, how would you rate your health in general now?",
+      "sf36_change1": "Much better now than one year ago",
+      "sf36_change2": "Somewhat better now than one year ago",
+      "sf36_change3": "About the same as one year ago",
+      "sf36_change4": "Somewhat worse now than one year ago",
+      "sf36_change5": "Much worse now than one year ago",
+      "sf36_inst3": "The following questions are about activities you might do during a typical day. Does your health now limit you in these activities? If so, how much?",
+      "sf36_pf1": "Yes, limited a lot",
+      "sf36_pf2": "Yes, limited a little",
+      "sf36_pf3": "No, not limited at all",
+      "sf36_q3a": "Vigorous activities, such as running, lifting heavy objects, participating in strenuous sports",
+      "sf36_q3b": "Moderate activities, such as moving a table, pushing a vacuum cleaner, bowling, or playing golf",
+      "sf36_q3c": "Lifting or carrying groceries",
+      "sf36_q3d": "Climbing several flights of stairs",
+      "sf36_q3e": "Climbing one flight of stairs",
+      "sf36_q3f": "Bending, kneeling, or stooping",
+      "sf36_q3g": "Walking more than a mile",
+      "sf36_q3h": "Walking several blocks",
+      "sf36_q3i": "Walking one block",
+      "sf36_q3j": "Bathing or dressing yourself",
+      "sf36_inst4": "During the past 4 weeks, have you had any of the following problems with your work or other regular daily activities as a result of your physical health?",
+      "sf36_yes": "Yes",
+      "sf36_no": "No",
+      "sf36_q4a": "Cut down the amount of time you spent on work or other activities",
+      "sf36_q4b": "Accomplished less than you would like",
+      "sf36_q4c": "Were limited in the kind of work or other activities",
+      "sf36_q4d": "Had difficulty performing the work or other activities (for example, it took extra effort)",
+      "sf36_inst5": "During the past 4 weeks, have you had any of the following problems with your work or other regular daily activities as a result of any emotional problems (such as feeling depressed or anxious)?",
+      "sf36_q5a": "Cut down the amount of time you spent on work or other activities",
+      "sf36_q5b": "Accomplished less than you would like",
+      "sf36_q5c": "Didn't do work or other activities as carefully as usual",
+      "sf36_q6": "During the past 4 weeks, to what extent has your physical health or emotional problems interfered with your normal social activities with family, friends, neighbors, or groups?",
+      "sf36_sf6_1": "Not at all",
+      "sf36_sf6_2": "Slightly",
+      "sf36_sf6_3": "Moderately",
+      "sf36_sf6_4": "Quite a bit",
+      "sf36_sf6_5": "Extremely",
+      "sf36_q7": "How much bodily pain have you had during the last 4 weeks?",
+      "sf36_pain7_1": "None",
+      "sf36_pain7_2": "Very mild",
+      "sf36_pain7_3": "Mild",
+      "sf36_pain7_4": "Moderate",
+      "sf36_pain7_5": "Severe",
+      "sf36_pain7_6": "Very severe",
+      "sf36_q8": "During the past 4 weeks, how much did pain interfere with your normal work (including both work outside the home and housework)?",
+      "sf36_pain8_1": "Not at all",
+      "sf36_pain8_2": "A little bit",
+      "sf36_pain8_3": "Moderately",
+      "sf36_pain8_4": "Quite a bit",
+      "sf36_pain8_5": "Extremely",
+      "sf36_q9_head": "How much of the time during the past 4 weeks...",
+      "sf36_freq1": "All of the time",
+      "sf36_freq2": "Most of the time",
+      "sf36_freq3": "A good bit of the time",
+      "sf36_freq4": "Some of the time",
+      "sf36_freq5": "A little of the time",
+      "sf36_freq6": "None of the time",
+      "sf36_q9a": "...did you feel full of pep?",
+      "sf36_q9b": "...have you been a very nervous person?",
+      "sf36_q9c": "...have you felt so down in the dumps that nothing could cheer you up?",
+      "sf36_q9d": "...have you felt calm and peaceful?",
+      "sf36_q9e": "...did you have a lot of energy?",
+      "sf36_q9f": "...have you felt downhearted and blue?",
+      "sf36_q9g": "...did you feel worn out?",
+      "sf36_q9h": "...have you been a happy person?",
+      "sf36_q9i": "...did you feel tired?",
+      "sf36_q10": "During the past 4 weeks, how much of the time has your physical health or emotional problems interfered with your social activities (like visiting with friends, relatives, etc.)?",
+      "sf36_time1": "All of the time",
+      "sf36_time2": "Most of the time",
+      "sf36_time3": "Some of the time",
+      "sf36_time4": "A little of the time",
+      "sf36_time5": "None of the time",
+      "sf36_inst11": "How TRUE or FALSE is each of the following statements for you?",
+      "sf36_hp1": "Definitely true",
+      "sf36_hp2": "Mostly true",
+      "sf36_hp3": "Don't know",
+      "sf36_hp4": "Mostly false",
+      "sf36_hp5": "Definitely false",
+      "sf36_q11a": "I seem to get sick a little easier than other people",
+      "sf36_q11b": "I am as healthy as anybody I know",
+      "sf36_q11c": "I expect my health to get worse",
+      "sf36_q11d": "My health is excellent",
+      "debrief": "Thank you for completing this survey.",
+      "likert_1": "Yes, limited a lot",
+      "likert_2": "Yes, limited a little",
+      "likert_3": "No, not limited at all"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "mos-sf-36",
+    "versionId": "openscales-mos-sf-36-1.0-en",
+    "locale": "en",
+    "edition": "OpenScales 版 1.0",
+    "rights": "Developed at RAND as part of the Medical Outcomes Study. 按 RAND 条款提供免费施测。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=MOS-SF-36&repo=open"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://www.rand.org/health/surveys/mos/36-item-short-form/terms.html"
+      },
+      {
+        "label": "RAND 36 项正式题本",
+        "url": "https://www.rand.org/health/surveys/mos/36-item-short-form/survey-instrument.html"
+      },
+      {
+        "label": "RAND 官方计分表",
+        "url": "https://www.rand.org/health/surveys/mos/36-item-short-form/scoring.html"
+      }
+    ],
+    "outcome": {
+      "dimension": "pf",
+      "label": "Physical Functioning",
+      "maximum": 100,
+      "method": "取 10 题取平均。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 0
+    },
+    "additionalOutcomes": [
+      {
+        "dimension": "rp",
+        "label": "Role Limitations – Physical",
+        "maximum": 100,
+        "method": "取 4 题取平均。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      },
+      {
+        "dimension": "re",
+        "label": "Role Limitations – Emotional",
+        "maximum": 100,
+        "method": "取 3 题取平均。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      },
+      {
+        "dimension": "ef",
+        "label": "Energy/Fatigue",
+        "maximum": 100,
+        "method": "取 4 题取平均。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      },
+      {
+        "dimension": "ewb",
+        "label": "Emotional Well-Being",
+        "maximum": 100,
+        "method": "取 5 题取平均。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      },
+      {
+        "dimension": "sf",
+        "label": "Social Functioning",
+        "maximum": 100,
+        "method": "取 2 题取平均。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      },
+      {
+        "dimension": "pain",
+        "label": "Pain",
+        "maximum": 100,
+        "method": "取 2 题取平均。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      },
+      {
+        "dimension": "gh",
+        "label": "General Health",
+        "maximum": 100,
+        "method": "取 5 题取平均。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      }
+    ]
+  }
+}

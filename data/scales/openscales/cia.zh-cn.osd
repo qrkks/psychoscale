@@ -1,0 +1,252 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "临床功能损害评估问卷（3.0 版）",
+      "code": "CIA",
+      "abbreviation": "CIA 3.0",
+      "citation": "Bohn, K., Doll, H. A., Cooper, Z., O'Connor, M., Palmer, R. L., & Fairburn, C. G. (2008). The measurement of impairment due to eating disorder psychopathology. Behaviour Research and Therapy, 46(10), 1105-1110. https://doi.org/10.1016/j.brat.2008.06.012",
+      "license": "CC BY 3.0",
+      "version": "1.0",
+      "url": "https://doi.org/10.1016/j.brat.2008.06.012",
+      "domain": "Mental Health"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 4,
+      "min": 0,
+      "max": 3,
+      "labels": [
+        "likert_1",
+        "likert_2",
+        "likert_3",
+        "likert_4"
+      ],
+      "question_head": "question_head"
+    },
+    "dimensions": [
+      {
+        "id": "personal_impairment",
+        "name": "Personal Impairment",
+        "description": "Distress related to self-evaluation (6 items, range 0–18)."
+      },
+      {
+        "id": "social_impairment",
+        "name": "Social Impairment",
+        "description": "Interference with social functioning (5 items, range 0–15)."
+      },
+      {
+        "id": "cognitive_impairment",
+        "name": "Cognitive Impairment",
+        "description": "Interference with cognitive functioning (5 items, range 0–15)."
+      }
+    ],
+    "items": [
+      {
+        "id": "cia9",
+        "text_key": "cia9",
+        "type": "likert",
+        "dimension": "personal_impairment"
+      },
+      {
+        "id": "cia11",
+        "text_key": "cia11",
+        "type": "likert",
+        "dimension": "personal_impairment"
+      },
+      {
+        "id": "cia2",
+        "text_key": "cia2",
+        "type": "likert",
+        "dimension": "personal_impairment"
+      },
+      {
+        "id": "cia14",
+        "text_key": "cia14",
+        "type": "likert",
+        "dimension": "personal_impairment"
+      },
+      {
+        "id": "cia8",
+        "text_key": "cia8",
+        "type": "likert",
+        "dimension": "personal_impairment"
+      },
+      {
+        "id": "cia16",
+        "text_key": "cia16",
+        "type": "likert",
+        "dimension": "personal_impairment"
+      },
+      {
+        "id": "cia7",
+        "text_key": "cia7",
+        "type": "likert",
+        "dimension": "social_impairment"
+      },
+      {
+        "id": "cia10",
+        "text_key": "cia10",
+        "type": "likert",
+        "dimension": "social_impairment"
+      },
+      {
+        "id": "cia12",
+        "text_key": "cia12",
+        "type": "likert",
+        "dimension": "social_impairment"
+      },
+      {
+        "id": "cia3",
+        "text_key": "cia3",
+        "type": "likert",
+        "dimension": "social_impairment"
+      },
+      {
+        "id": "cia15",
+        "text_key": "cia15",
+        "type": "likert",
+        "dimension": "social_impairment"
+      },
+      {
+        "id": "cia13",
+        "text_key": "cia13",
+        "type": "likert",
+        "dimension": "cognitive_impairment"
+      },
+      {
+        "id": "cia5",
+        "text_key": "cia5",
+        "type": "likert",
+        "dimension": "cognitive_impairment"
+      },
+      {
+        "id": "cia6",
+        "text_key": "cia6",
+        "type": "likert",
+        "dimension": "cognitive_impairment"
+      },
+      {
+        "id": "cia4",
+        "text_key": "cia4",
+        "type": "likert",
+        "dimension": "cognitive_impairment"
+      },
+      {
+        "id": "cia1",
+        "text_key": "cia1",
+        "type": "likert",
+        "dimension": "cognitive_impairment"
+      }
+    ],
+    "scoring": {
+      "personal_impairment": {
+        "method": "sum_coded",
+        "items": [
+          "cia9",
+          "cia11",
+          "cia2",
+          "cia14",
+          "cia8",
+          "cia16"
+        ]
+      },
+      "social_impairment": {
+        "method": "sum_coded",
+        "items": [
+          "cia7",
+          "cia10",
+          "cia12",
+          "cia3",
+          "cia15"
+        ]
+      },
+      "cognitive_impairment": {
+        "method": "sum_coded",
+        "items": [
+          "cia13",
+          "cia5",
+          "cia6",
+          "cia4",
+          "cia1"
+        ]
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "cia9": "使您为自己感到羞耻？",
+      "cia11": "使您感到内疚？",
+      "cia2": "使您对自己很苛刻？",
+      "cia14": "使您觉得自己是个失败者？",
+      "cia8": "使您心烦意乱？",
+      "cia16": "使您感到担忧？",
+      "cia7": "影响您与家人或朋友一起吃饭？",
+      "cia10": "让您很难和别人外出吃饭？",
+      "cia12": "影响您做过去喜欢做的事？",
+      "cia3": "妨碍您与别人一起外出？",
+      "cia15": "影响您与他人的关系？",
+      "cia13": "使您心不在焉？",
+      "cia5": "使您容易忘事？",
+      "cia6": "影响您作日常决定的能力？",
+      "cia4": "影响您的工作表现（如适用）？",
+      "cia1": "使您难以集中注意力？",
+      "question_head": "过去 28 天里，您的进食习惯、运动或对自身饮食、体形、体重的感受，在多大程度上……",
+      "likert_1": "完全没有",
+      "likert_2": "有一点",
+      "likert_3": "相当多",
+      "likert_4": "很多"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "cia",
+    "versionId": "cia-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=CIA&repo=open"
+      }
+    ],
+    "outcome": {
+      "dimension": "personal_impairment",
+      "label": "个人功能损害",
+      "maximum": 18,
+      "method": "依原量表规则计算 6 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 0
+    },
+    "additionalOutcomes": [
+      {
+        "dimension": "social_impairment",
+        "label": "社会功能损害",
+        "maximum": 15,
+        "method": "依原量表规则计算 5 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      },
+      {
+        "dimension": "cognitive_impairment",
+        "label": "认知功能损害",
+        "maximum": 15,
+        "method": "依原量表规则计算 5 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      }
+    ],
+    "translationStatus": "unvalidated"
+  }
+}

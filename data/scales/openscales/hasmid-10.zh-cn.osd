@@ -1,0 +1,224 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "code": "HASMID-10",
+      "name": "糖尿病健康与自我管理问卷（10 项）",
+      "abbreviation": "HASMID-10",
+      "citation": "Carlton, J., Rowen, D., & Elliott, J. (2020). Assessment of the psychometric properties and refinement of the Health and Self-Management in Diabetes Questionnaire (HASMID). Health and Quality of Life Outcomes, 18, 59. https://doi.org/10.1186/s12955-020-01305-3",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_explanation": "Published open access in Health and Quality of Life Outcomes (BMC) under CC BY 4.0; the instrument copyright is held by the authors (no third-party restriction). Free to use, share, and adapt with attribution. Items reproduced from Table 5 of Carlton, Rowen, & Elliott (2020).",
+      "url": "https://doi.org/10.1186/s12955-020-01305-3",
+      "version": "1.0",
+      "domain": "Health"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-07-10",
+      "notes": "Items and scoring transcribed from Table 5 of Carlton, Rowen, & Elliott (2020, HQLO, CC BY 4.0). Each item is answered on a 4-point scale whose 'best' anchor comes first; scoring recodes the best anchor to 3 and the worst to 0 via value_map [3,2,1,0], then SUMS the 10 items to a 0-30 total (higher = better QoL). Four anchor sets are used: frequency (Never/Sometimes/Usually/Always) for items 1-6; frequency (Never/Sometimes/Often/Always) for items 8-9 (hassle, stress); control (A lot/Some/Little/No) for item 7; support (Totally/A lot/A little/No) for item 10. Subscales: Mood (items 1-2), Social Limitations (items 5-6). No separate reverse-coding step — the value_map handles direction. Found via the HTx PROM overview (BMC lead). PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. Encoded the Table 5 response order as 0–3 with reverse scoring (first anchor scores 3). PsychoScale Chinese translation. This translation has not been psychometrically validated.",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "likert_options": {
+      "points": 4,
+      "min": 0,
+      "question_head": "hasmid_inst",
+      "labels": [
+        "hasmid_r_never",
+        "hasmid_r_sometimes",
+        "hasmid_r_usually",
+        "hasmid_r_always"
+      ],
+      "max": 3
+    },
+    "response_scales": {
+      "hassle": {
+        "points": 4,
+        "min": 0,
+        "labels": [
+          "hasmid_r_never",
+          "hasmid_r_sometimes",
+          "hasmid_r_often",
+          "hasmid_r_always"
+        ],
+        "max": 3
+      },
+      "control": {
+        "points": 4,
+        "min": 0,
+        "labels": [
+          "hasmid_c_alot",
+          "hasmid_c_some",
+          "hasmid_c_little",
+          "hasmid_c_no"
+        ],
+        "max": 3
+      },
+      "support": {
+        "points": 4,
+        "min": 0,
+        "labels": [
+          "hasmid_s_totally",
+          "hasmid_s_alot",
+          "hasmid_s_little",
+          "hasmid_s_no"
+        ],
+        "max": 3
+      }
+    },
+    "dimensions": [
+      {
+        "id": "hasmid_total",
+        "name": "HASMID-10 Total",
+        "description": "Sum of all 10 items (each recoded 0-3, good end = 3). Range 0-30; higher = better diabetes-related quality of life."
+      }
+    ],
+    "items": [
+      {
+        "id": "hasmid01",
+        "type": "likert",
+        "text_key": "hasmid01",
+        "dimension": "hasmid_total"
+      },
+      {
+        "id": "hasmid02",
+        "type": "likert",
+        "text_key": "hasmid02",
+        "dimension": "hasmid_total"
+      },
+      {
+        "id": "hasmid03",
+        "type": "likert",
+        "text_key": "hasmid03",
+        "dimension": "hasmid_total"
+      },
+      {
+        "id": "hasmid04",
+        "type": "likert",
+        "text_key": "hasmid04",
+        "dimension": "hasmid_total"
+      },
+      {
+        "id": "hasmid05",
+        "type": "likert",
+        "text_key": "hasmid05",
+        "dimension": "hasmid_total"
+      },
+      {
+        "id": "hasmid06",
+        "type": "likert",
+        "text_key": "hasmid06",
+        "dimension": "hasmid_total"
+      },
+      {
+        "id": "hasmid07",
+        "type": "likert",
+        "text_key": "hasmid07",
+        "dimension": "hasmid_total",
+        "response_scale": "control"
+      },
+      {
+        "id": "hasmid08",
+        "type": "likert",
+        "text_key": "hasmid08",
+        "dimension": "hasmid_total",
+        "response_scale": "hassle"
+      },
+      {
+        "id": "hasmid09",
+        "type": "likert",
+        "text_key": "hasmid09",
+        "dimension": "hasmid_total",
+        "response_scale": "hassle"
+      },
+      {
+        "id": "hasmid10",
+        "type": "likert",
+        "text_key": "hasmid10",
+        "dimension": "hasmid_total",
+        "response_scale": "support"
+      }
+    ],
+    "scoring": {
+      "hasmid_total": {
+        "name": "HASMID-10 total",
+        "method": "sum_coded",
+        "items": {
+          "hasmid01": -1,
+          "hasmid02": -1,
+          "hasmid03": -1,
+          "hasmid04": -1,
+          "hasmid05": -1,
+          "hasmid06": -1,
+          "hasmid07": -1,
+          "hasmid08": -1,
+          "hasmid09": -1,
+          "hasmid10": -1
+        }
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "hasmid01": "我发现自己会为小事发脾气。",
+      "hasmid02": "我容易烦躁。",
+      "hasmid03": "我担心出现低血糖发作。",
+      "hasmid04": "我觉得疲倦。",
+      "hasmid05": "我的日常安排受到用餐时间的牵制。",
+      "hasmid06": "糖尿病限制了我的社交活动。",
+      "hasmid07": "您觉得自己能在多大程度上控制糖尿病？",
+      "hasmid08": "我觉得患糖尿病让生活变得麻烦。",
+      "hasmid09": "我觉得患糖尿病让生活压力很大。",
+      "hasmid10": "在应对糖尿病方面，您觉得自己得到多少支持？",
+      "hasmid_inst": "以下陈述涉及糖尿病以及管理糖尿病对生活的影响。请逐题选择最符合您情况的答案。",
+      "hasmid_r_never": "从不",
+      "hasmid_r_sometimes": "有时",
+      "hasmid_r_usually": "通常",
+      "hasmid_r_always": "总是",
+      "hasmid_r_often": "经常",
+      "hasmid_c_alot": "能控制很多",
+      "hasmid_c_some": "能控制一些",
+      "hasmid_c_little": "只能控制一点",
+      "hasmid_c_no": "完全无法控制",
+      "hasmid_s_totally": "完全得到支持",
+      "hasmid_s_alot": "得到很多支持",
+      "hasmid_s_little": "得到一点支持",
+      "hasmid_s_no": "完全没有支持"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "hasmid-10",
+    "versionId": "hasmid-10-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=HASMID-10&repo=open"
+      },
+      {
+        "label": "HASMID-10 论文及表 5",
+        "url": "https://doi.org/10.1186/s12955-020-01305-3"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "outcome": {
+      "dimension": "hasmid_total",
+      "label": "HASMID-10 总分",
+      "maximum": 30,
+      "method": "依原量表规则计算 10 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 0
+    },
+    "additionalOutcomes": [],
+    "translationStatus": "unvalidated"
+  }
+}

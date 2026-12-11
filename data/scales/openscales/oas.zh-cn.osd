@@ -1,0 +1,322 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "牛津广场恐惧回避量表",
+      "code": "OAS",
+      "abbreviation": "O-AS",
+      "citation": "Lambe, S., Bird, J. C., Loe, B. S., Rosebrock, L., Kabir, T., Petit, A., Mulhall, S., Jenner, L., Aynsworth, C., Murphy, E., Jones, J., Powling, R., Chapman, K., Dudley, R., Morrison, A., O'Regan, E., Yu, L.-M., Clark, D. M., Waite, F., & Freeman, D. (2021). The Oxford Agoraphobic Avoidance Scale. Psychological Medicine. https://doi.org/10.1017/S0033291721002713",
+      "license": "CC BY",
+      "version": "1.0",
+      "url": "https://doi.org/10.1017/S0033291721002713",
+      "domain": "Mental Health"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 11,
+      "min": 0,
+      "max": 10,
+      "labels": [
+        "dist_0",
+        null,
+        null,
+        null,
+        null,
+        "dist_5",
+        null,
+        null,
+        null,
+        null,
+        "dist_10"
+      ],
+      "question_head": "dist_head"
+    },
+    "dimensions": [
+      {
+        "id": "avoidance",
+        "name": "Avoidance",
+        "description": "Number of activities avoided due to anxiety (0–8). Higher scores = greater avoidance."
+      },
+      {
+        "id": "distress",
+        "name": "Distress",
+        "description": "Sum of anticipated distress ratings 0–10 per activity (total 0–80). Higher scores = greater anticipated distress."
+      }
+    ],
+    "items": [
+      {
+        "id": "oas1_av",
+        "text_key": "oas1",
+        "question_head": "av_head",
+        "type": "multi",
+        "dimension": "avoidance",
+        "options": [
+          {
+            "text_key": "avoidance_yes",
+            "value": 0
+          },
+          {
+            "text_key": "avoidance_no",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "oas1_dist",
+        "text_key": "oas1",
+        "type": "likert",
+        "dimension": "distress"
+      },
+      {
+        "id": "oas2_av",
+        "text_key": "oas2",
+        "question_head": "av_head",
+        "type": "multi",
+        "dimension": "avoidance",
+        "options": [
+          {
+            "text_key": "avoidance_yes",
+            "value": 0
+          },
+          {
+            "text_key": "avoidance_no",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "oas2_dist",
+        "text_key": "oas2",
+        "type": "likert",
+        "dimension": "distress"
+      },
+      {
+        "id": "oas3_av",
+        "text_key": "oas3",
+        "question_head": "av_head",
+        "type": "multi",
+        "dimension": "avoidance",
+        "options": [
+          {
+            "text_key": "avoidance_yes",
+            "value": 0
+          },
+          {
+            "text_key": "avoidance_no",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "oas3_dist",
+        "text_key": "oas3",
+        "type": "likert",
+        "dimension": "distress"
+      },
+      {
+        "id": "oas4_av",
+        "text_key": "oas4",
+        "question_head": "av_head",
+        "type": "multi",
+        "dimension": "avoidance",
+        "options": [
+          {
+            "text_key": "avoidance_yes",
+            "value": 0
+          },
+          {
+            "text_key": "avoidance_no",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "oas4_dist",
+        "text_key": "oas4",
+        "type": "likert",
+        "dimension": "distress"
+      },
+      {
+        "id": "oas5_av",
+        "text_key": "oas5",
+        "question_head": "av_head",
+        "type": "multi",
+        "dimension": "avoidance",
+        "options": [
+          {
+            "text_key": "avoidance_yes",
+            "value": 0
+          },
+          {
+            "text_key": "avoidance_no",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "oas5_dist",
+        "text_key": "oas5",
+        "type": "likert",
+        "dimension": "distress"
+      },
+      {
+        "id": "oas6_av",
+        "text_key": "oas6",
+        "question_head": "av_head",
+        "type": "multi",
+        "dimension": "avoidance",
+        "options": [
+          {
+            "text_key": "avoidance_yes",
+            "value": 0
+          },
+          {
+            "text_key": "avoidance_no",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "oas6_dist",
+        "text_key": "oas6",
+        "type": "likert",
+        "dimension": "distress"
+      },
+      {
+        "id": "oas7_av",
+        "text_key": "oas7",
+        "question_head": "av_head",
+        "type": "multi",
+        "dimension": "avoidance",
+        "options": [
+          {
+            "text_key": "avoidance_yes",
+            "value": 0
+          },
+          {
+            "text_key": "avoidance_no",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "oas7_dist",
+        "text_key": "oas7",
+        "type": "likert",
+        "dimension": "distress"
+      },
+      {
+        "id": "oas8_av",
+        "text_key": "oas8",
+        "question_head": "av_head",
+        "type": "multi",
+        "dimension": "avoidance",
+        "options": [
+          {
+            "text_key": "avoidance_yes",
+            "value": 0
+          },
+          {
+            "text_key": "avoidance_no",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "oas8_dist",
+        "text_key": "oas8",
+        "type": "likert",
+        "dimension": "distress"
+      }
+    ],
+    "scoring": {
+      "avoidance": {
+        "method": "sum_coded",
+        "items": [
+          "oas1_av",
+          "oas2_av",
+          "oas3_av",
+          "oas4_av",
+          "oas5_av",
+          "oas6_av",
+          "oas7_av",
+          "oas8_av"
+        ]
+      },
+      "distress": {
+        "method": "sum_coded",
+        "items": [
+          "oas1_dist",
+          "oas2_dist",
+          "oas3_dist",
+          "oas4_dist",
+          "oas5_dist",
+          "oas6_dist",
+          "oas7_dist",
+          "oas8_dist"
+        ]
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "oas1": "独自在自己家门外站 5 分钟",
+      "av_head": "您现在能做到这件事吗？",
+      "avoidance_yes": "是的，我现在能做到",
+      "avoidance_no": "不能，我会太焦虑",
+      "oas2": "独自在一条安静的街道上走",
+      "oas3": "和一个认识的人一起走过一条繁忙的街道",
+      "oas4": "独自乘公交车坐几站",
+      "oas5": "独自在全科医生诊所或社区卫生中心的候诊室等 5 分钟",
+      "oas6": "向附近商店的店员买一件东西",
+      "oas7": "独自去购物中心待 15 分钟",
+      "oas8": "独自在咖啡馆坐 10 分钟",
+      "dist_head": "做这件事时，您会有多焦虑？",
+      "dist_0": "完全不困扰",
+      "dist_5": "中度困扰",
+      "dist_10": "极度困扰"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "oas",
+    "versionId": "oas-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=OAS&repo=open"
+      }
+    ],
+    "outcome": {
+      "dimension": "avoidance",
+      "label": "回避",
+      "maximum": 8,
+      "method": "依原量表规则计算 8 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 0
+    },
+    "additionalOutcomes": [
+      {
+        "dimension": "distress",
+        "label": "困扰",
+        "maximum": 80,
+        "method": "依原量表规则计算 8 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      }
+    ],
+    "translationStatus": "unvalidated"
+  }
+}

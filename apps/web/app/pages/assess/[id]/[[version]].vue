@@ -18,14 +18,19 @@ if (!version) throw createError({ statusCode: 404, statusMessage: t('assess.unav
 const bundle = await loadAssessment(scale, version)
 const metadata = bundle['x-psychoscale']
 const localized = computed(() => localizeScale(scale, locale.value))
-const title = computed(() => localized.value.instrumentTitle ?? localized.value.name)
+const title = computed(() => locale.value === 'zh' && scale.external
+  ? localized.value.name
+  : localized.value.instrumentTitle ?? localized.value.name)
 const language = computed(() => languageLabel(version.assessmentLocale, locale.value))
 const formatScore = computed(() => new Intl.NumberFormat(locale.value === 'en' ? 'en' : 'zh-CN', { maximumFractionDigits: 3 }).format)
 const formDetails = computed(() => [t('search.items', scale.itemCount), localized.value.recall,
   localized.value.population, language.value].filter(Boolean).join(' · '))
 const englishCopy = englishAssessments[scale.id]
 const edition = computed(() => {
-  if (version.versionId !== scale.versionId) return locale.value === 'en' ? metadata.edition : t('assess.englishOriginal')
+  if (metadata.translationStatus === 'unvalidated') return t('assess.unvalidatedEdition')
+  if (version.versionId !== scale.versionId) return locale.value === 'zh' && metadata.locale === 'en'
+    ? t('assess.englishOriginal')
+    : metadata.edition
   if (locale.value === 'zh') return metadata.edition
   return englishCopy?.edition ?? (scale.external?.version ? t('assess.importedEdition', { version: scale.external.version }) : metadata.edition)
 })
@@ -44,21 +49,40 @@ const missingIds = computed(() => new Set(presentation.value.missing.map(item =>
 const numbers = computed(() => new Map(presentation.value.questions.map((item, index) => [item.id, index + 1])))
 const results = computed(() => submitted.value ? getAssessmentResults(bundle, answers.value) : null)
 const shownResults = computed(() => results.value?.map(({ outcome, score }) => {
+  if (metadata.translationStatus === 'unvalidated') {
+    return { outcome, score, label: undefined, interpretation: undefined, direction: undefined }
+  }
   const copy = bandCopy(bundle, outcome.dimension, score.band, locale.value)
   const interpretation = locale.value === 'en' ? copy.interpretation ?? englishCopy?.defaultInterpretation : score.interpretation
   const direction = scale.id === 'phq9' ? t('assess.phq9Direction')
-    : locale.value === 'en' ? englishCopy?.direction : outcome.direction
+    : locale.value === 'en' ? englishCopy?.direction ?? (metadata.locale === 'en' ? outcome.direction : undefined)
+    : outcome.direction
   return { outcome, score, label: copy.label, interpretation, direction }
 }))
+const primaryResults = computed(() => shownResults.value?.filter(({ outcome }) => !outcome.parentDimension))
+const facetsByDimension = computed(() => {
+  const groups = new Map<string, NonNullable<typeof shownResults.value>>()
+  for (const result of shownResults.value ?? []) {
+    const parent = result.outcome.parentDimension
+    if (!parent) continue
+    const group = groups.get(parent) ?? []
+    group.push(result)
+    groups.set(parent, group)
+  }
+  return groups
+})
 const supportNeeded = computed(() => metadata.supportItem && Number(answers.value[metadata.supportItem]) > 0)
-const answeredCount = computed(() => presentation.value.questions.length - presentation.value.missing.length)
+const answeredCount = computed(() => Object.keys(presentation.value.activeAnswers).length)
 
 function scoreMethod(outcome: Outcome) {
-  if (locale.value === 'zh' && version?.versionId === scale?.versionId) return outcome.method
   const rule = bundle.definition.scoring[outcome.dimension]!
   const entries = Array.isArray(rule.items) ? rule.items.map(id => [id, 1] as const) : Object.entries(rule.items)
-  const count = entries.filter(([, code]) => code !== 0).length
-  const reversed = entries.filter(([, code]) => code === -1).length
+  const scored = entries.filter(([, code]) => code !== 0)
+  const answered = scored.filter(([id]) => Object.hasOwn(presentation.value.activeAnswers, id))
+  if (!answered.length && outcome.scoreEmptyAsZero) return t('assess.zeroSkipped')
+  if (locale.value === 'zh' && version?.versionId === scale?.versionId && answered.length === scored.length) return outcome.method
+  const count = answered.length
+  const reversed = answered.filter(([, code]) => code === -1).length
   return [t(rule.method === 'mean_coded' ? 'assess.mean' : 'assess.sum', count),
     reversed ? t('assess.reverse', reversed) : '',
     ...(rule.transform ?? []).map(step => t('assess.' + step.op, { value: step.value }))].filter(Boolean).join(' ')
@@ -115,7 +139,9 @@ async function revise(clear: boolean) {
       </header>
 
       <AssessmentSupport v-if="supportNeeded" />
-      <section v-for="{ outcome, score, label, direction } in shownResults" :key="outcome.dimension" class="score-card" :aria-label="outcome.label ?? t('assess.total')">
+      <p v-if="!shownResults.length" class="muted">{{ t('assess.noScores') }}</p>
+      <p v-else-if="shownResults.length < (metadata.additionalOutcomes?.length ?? 0) + 1" class="muted">{{ t('assess.partialScores') }}</p>
+      <section v-for="{ outcome, score, label, direction } in primaryResults" :key="outcome.dimension" class="score-card" :aria-label="outcome.label ?? t('assess.total')">
         <div class="score-top">
           <div>
             <p class="score-caption">{{ scale.id !== 'phq9' && outcome.label ? outcome.label : t(outcome.rawMaximum ? 'assess.standard' : 'assess.total') }}</p>
@@ -127,6 +153,15 @@ async function revise(clear: boolean) {
         <p v-if="scale.external" class="muted">{{ t('assess.range', { min: formatScore(outcome.minimum ?? 0), max: formatScore(outcome.maximum) }) }}</p>
         <p v-if="outcome.rawMaximum" class="muted">{{ t('assess.raw', { value: score.raw, maximum: outcome.rawMaximum }) }}</p>
         <p v-if="direction">{{ direction }}</p>
+        <details v-if="facetsByDimension.has(outcome.dimension)" class="score-facets">
+          <summary>{{ t('assess.facets', { trait: outcome.label }) }}</summary>
+          <dl class="facts">
+            <div v-for="facet in facetsByDimension.get(outcome.dimension)" :key="facet.outcome.dimension">
+              <dt>{{ facet.outcome.label }}</dt>
+              <dd>{{ formatScore(facet.score.value) }} / {{ formatScore(facet.outcome.maximum) }}</dd>
+            </div>
+          </dl>
+        </details>
       </section>
 
       <section v-if="shownResults[0]?.interpretation" class="info-section result-section">
@@ -136,9 +171,10 @@ async function revise(clear: boolean) {
         <p>{{ shownResults[0].interpretation.nextStep }}</p>
       </section>
 
-      <section class="info-section result-section">
+      <section v-if="shownResults.length" class="info-section result-section">
         <h2>{{ t('assess.method') }}</h2>
-        <p v-for="{ outcome } in shownResults" :key="outcome.dimension"><template v-if="shownResults.length > 1">{{ outcome.label }} · </template>{{ scoreMethod(outcome) }}</p>
+        <p v-for="{ outcome } in primaryResults" :key="outcome.dimension"><template v-if="shownResults.length > 1">{{ outcome.label }} · </template>{{ scoreMethod(outcome) }}</p>
+        <p v-if="facetsByDimension.size">{{ t('assess.facetScoring') }}</p>
         <p v-if="scale.external" class="muted">{{ t('assess.diagnosis') }}</p>
         <p v-if="scale.external" class="citation">{{ bundle.definition.scale_info.citation }}</p>
         <ul class="source-list">
@@ -159,6 +195,7 @@ async function revise(clear: boolean) {
         <h1 ref="formHeading" class="page-title" tabindex="-1">{{ title }}</h1>
         <p class="muted">{{ formDetails }}</p>
       </header>
+      <p v-if="metadata.translationStatus === 'unvalidated'" class="muted">{{ t('assess.unvalidatedEdition') }}</p>
       <p class="privacy-note">{{ t('assess.privacy') }}</p>
       <p v-if="sharedHead" class="instructions" :lang="version.assessmentLocale">{{ sharedHead }}</p>
 
@@ -224,6 +261,15 @@ async function revise(clear: boolean) {
               :value="String(answers[item.id] ?? '')"
               @input="textAnswer(item.id, $event)"
             >
+            <button
+              v-if="item.required === false"
+              class="quiet-link"
+              type="button"
+              :disabled="answers[item.id] === undefined"
+              @click="answer(item.id, undefined)"
+            >
+              {{ t('assess.clearAnswer') }}
+            </button>
             <AssessmentSupport v-if="supportNeeded && metadata.supportItem === item.id" />
             <p v-if="showMissing && missingIds.has(item.id)" :id="'error-' + item.id" class="field-error">
               {{ t('assess.missing') }}

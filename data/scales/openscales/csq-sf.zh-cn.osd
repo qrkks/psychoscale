@@ -1,0 +1,889 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "认知风格问卷简表",
+      "code": "CSQ-SF",
+      "abbreviation": "CSQ-SF",
+      "citation": "Meins, E., McCarthy-Jones, S., Fernyhough, C., Lewis, G., Bentall, R. P., & Alloy, L. B. (2012). Assessing negative cognitive style: Development and validation of a short-form version of the Cognitive Style Questionnaire. Personality and Individual Differences, 52, 581-585.",
+      "license": "CC BY 3.0",
+      "license_explanation": "Published under Creative Commons Attribution license. Meins, E., McCarthy-Jones, S., Fernyhough, C., Lewis, G., Bentall, R. P., & Alloy, L. B. (2012). Assessing negative cognitive style: Development and validation of a short-form version of the Cognitive Style Questionnaire. Personality and Individual Differences, 52, 581-585. doi:10.1016/j.paid.2011.11.026",
+      "license_url": "https://doi.org/10.1016/j.paid.2011.11.026",
+      "version": "1.0",
+      "url": "https://arc.psych.wisc.edu/self-report/cognitive-style-questionnaire-short-form-csq-sf/",
+      "domain": "Mental Health"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 5,
+      "min": 1,
+      "max": 5,
+      "labels": [
+        "csq_r1",
+        "csq_r2",
+        "csq_r3",
+        "csq_r4",
+        "csq_r5"
+      ]
+    },
+    "dimensions": [
+      {
+        "id": "internality",
+        "name": "Internality",
+        "description": "Items 1 & 6 across all 8 scenarios (16 items, range 16-80)."
+      },
+      {
+        "id": "globality",
+        "name": "Globality",
+        "description": "Items 2 & 7 across all 8 scenarios (16 items, range 16-80)."
+      },
+      {
+        "id": "stability",
+        "name": "Stability",
+        "description": "Items 3 & 8 across all 8 scenarios (16 items, range 16-80)."
+      },
+      {
+        "id": "negative_consequences",
+        "name": "Negative Consequences",
+        "description": "Item 4 across all 8 scenarios (8 items, range 8-40)."
+      },
+      {
+        "id": "self_worth",
+        "name": "Self-Worth Implications",
+        "description": "Items 5 & 9 across all 8 scenarios (16 items, range 16-80)."
+      },
+      {
+        "id": "total",
+        "name": "Total",
+        "description": "Sum of all 72 items (range 72-360)."
+      }
+    ],
+    "items": [
+      {
+        "id": "csq_inst",
+        "text_key": "csq_inst",
+        "type": "inst"
+      },
+      {
+        "id": "csq_s1_head",
+        "text_key": "csq_s1_head",
+        "type": "inst"
+      },
+      {
+        "id": "csq_1_1",
+        "text_key": "csq_1_1",
+        "type": "likert",
+        "dimension": "internality"
+      },
+      {
+        "id": "csq_1_2",
+        "text_key": "csq_1_2",
+        "type": "likert",
+        "dimension": "globality"
+      },
+      {
+        "id": "csq_1_3",
+        "text_key": "csq_1_3",
+        "type": "likert",
+        "dimension": "stability"
+      },
+      {
+        "id": "csq_1_4",
+        "text_key": "csq_1_4",
+        "type": "likert",
+        "dimension": "negative_consequences"
+      },
+      {
+        "id": "csq_1_5",
+        "text_key": "csq_1_5",
+        "type": "likert",
+        "dimension": "self_worth"
+      },
+      {
+        "id": "csq_1_6",
+        "text_key": "csq_1_6",
+        "type": "likert",
+        "dimension": "internality"
+      },
+      {
+        "id": "csq_1_7",
+        "text_key": "csq_1_7",
+        "type": "likert",
+        "dimension": "globality"
+      },
+      {
+        "id": "csq_1_8",
+        "text_key": "csq_1_8",
+        "type": "likert",
+        "dimension": "stability"
+      },
+      {
+        "id": "csq_1_9",
+        "text_key": "csq_1_9",
+        "type": "likert",
+        "dimension": "self_worth"
+      },
+      {
+        "id": "csq_s2_head",
+        "text_key": "csq_s2_head",
+        "type": "inst"
+      },
+      {
+        "id": "csq_2_1",
+        "text_key": "csq_2_1",
+        "type": "likert",
+        "dimension": "internality"
+      },
+      {
+        "id": "csq_2_2",
+        "text_key": "csq_2_2",
+        "type": "likert",
+        "dimension": "globality"
+      },
+      {
+        "id": "csq_2_3",
+        "text_key": "csq_2_3",
+        "type": "likert",
+        "dimension": "stability"
+      },
+      {
+        "id": "csq_2_4",
+        "text_key": "csq_2_4",
+        "type": "likert",
+        "dimension": "negative_consequences"
+      },
+      {
+        "id": "csq_2_5",
+        "text_key": "csq_2_5",
+        "type": "likert",
+        "dimension": "self_worth"
+      },
+      {
+        "id": "csq_2_6",
+        "text_key": "csq_2_6",
+        "type": "likert",
+        "dimension": "internality"
+      },
+      {
+        "id": "csq_2_7",
+        "text_key": "csq_2_7",
+        "type": "likert",
+        "dimension": "globality"
+      },
+      {
+        "id": "csq_2_8",
+        "text_key": "csq_2_8",
+        "type": "likert",
+        "dimension": "stability"
+      },
+      {
+        "id": "csq_2_9",
+        "text_key": "csq_2_9",
+        "type": "likert",
+        "dimension": "self_worth"
+      },
+      {
+        "id": "csq_s3_head",
+        "text_key": "csq_s3_head",
+        "type": "inst"
+      },
+      {
+        "id": "csq_3_1",
+        "text_key": "csq_3_1",
+        "type": "likert",
+        "dimension": "internality"
+      },
+      {
+        "id": "csq_3_2",
+        "text_key": "csq_3_2",
+        "type": "likert",
+        "dimension": "globality"
+      },
+      {
+        "id": "csq_3_3",
+        "text_key": "csq_3_3",
+        "type": "likert",
+        "dimension": "stability"
+      },
+      {
+        "id": "csq_3_4",
+        "text_key": "csq_3_4",
+        "type": "likert",
+        "dimension": "negative_consequences"
+      },
+      {
+        "id": "csq_3_5",
+        "text_key": "csq_3_5",
+        "type": "likert",
+        "dimension": "self_worth"
+      },
+      {
+        "id": "csq_3_6",
+        "text_key": "csq_3_6",
+        "type": "likert",
+        "dimension": "internality"
+      },
+      {
+        "id": "csq_3_7",
+        "text_key": "csq_3_7",
+        "type": "likert",
+        "dimension": "globality"
+      },
+      {
+        "id": "csq_3_8",
+        "text_key": "csq_3_8",
+        "type": "likert",
+        "dimension": "stability"
+      },
+      {
+        "id": "csq_3_9",
+        "text_key": "csq_3_9",
+        "type": "likert",
+        "dimension": "self_worth"
+      },
+      {
+        "id": "csq_s4_head",
+        "text_key": "csq_s4_head",
+        "type": "inst"
+      },
+      {
+        "id": "csq_4_1",
+        "text_key": "csq_4_1",
+        "type": "likert",
+        "dimension": "internality"
+      },
+      {
+        "id": "csq_4_2",
+        "text_key": "csq_4_2",
+        "type": "likert",
+        "dimension": "globality"
+      },
+      {
+        "id": "csq_4_3",
+        "text_key": "csq_4_3",
+        "type": "likert",
+        "dimension": "stability"
+      },
+      {
+        "id": "csq_4_4",
+        "text_key": "csq_4_4",
+        "type": "likert",
+        "dimension": "negative_consequences"
+      },
+      {
+        "id": "csq_4_5",
+        "text_key": "csq_4_5",
+        "type": "likert",
+        "dimension": "self_worth"
+      },
+      {
+        "id": "csq_4_6",
+        "text_key": "csq_4_6",
+        "type": "likert",
+        "dimension": "internality"
+      },
+      {
+        "id": "csq_4_7",
+        "text_key": "csq_4_7",
+        "type": "likert",
+        "dimension": "globality"
+      },
+      {
+        "id": "csq_4_8",
+        "text_key": "csq_4_8",
+        "type": "likert",
+        "dimension": "stability"
+      },
+      {
+        "id": "csq_4_9",
+        "text_key": "csq_4_9",
+        "type": "likert",
+        "dimension": "self_worth"
+      },
+      {
+        "id": "csq_s5_head",
+        "text_key": "csq_s5_head",
+        "type": "inst"
+      },
+      {
+        "id": "csq_5_1",
+        "text_key": "csq_5_1",
+        "type": "likert",
+        "dimension": "internality"
+      },
+      {
+        "id": "csq_5_2",
+        "text_key": "csq_5_2",
+        "type": "likert",
+        "dimension": "globality"
+      },
+      {
+        "id": "csq_5_3",
+        "text_key": "csq_5_3",
+        "type": "likert",
+        "dimension": "stability"
+      },
+      {
+        "id": "csq_5_4",
+        "text_key": "csq_5_4",
+        "type": "likert",
+        "dimension": "negative_consequences"
+      },
+      {
+        "id": "csq_5_5",
+        "text_key": "csq_5_5",
+        "type": "likert",
+        "dimension": "self_worth"
+      },
+      {
+        "id": "csq_5_6",
+        "text_key": "csq_5_6",
+        "type": "likert",
+        "dimension": "internality"
+      },
+      {
+        "id": "csq_5_7",
+        "text_key": "csq_5_7",
+        "type": "likert",
+        "dimension": "globality"
+      },
+      {
+        "id": "csq_5_8",
+        "text_key": "csq_5_8",
+        "type": "likert",
+        "dimension": "stability"
+      },
+      {
+        "id": "csq_5_9",
+        "text_key": "csq_5_9",
+        "type": "likert",
+        "dimension": "self_worth"
+      },
+      {
+        "id": "csq_s6_head",
+        "text_key": "csq_s6_head",
+        "type": "inst"
+      },
+      {
+        "id": "csq_6_1",
+        "text_key": "csq_6_1",
+        "type": "likert",
+        "dimension": "internality"
+      },
+      {
+        "id": "csq_6_2",
+        "text_key": "csq_6_2",
+        "type": "likert",
+        "dimension": "globality"
+      },
+      {
+        "id": "csq_6_3",
+        "text_key": "csq_6_3",
+        "type": "likert",
+        "dimension": "stability"
+      },
+      {
+        "id": "csq_6_4",
+        "text_key": "csq_6_4",
+        "type": "likert",
+        "dimension": "negative_consequences"
+      },
+      {
+        "id": "csq_6_5",
+        "text_key": "csq_6_5",
+        "type": "likert",
+        "dimension": "self_worth"
+      },
+      {
+        "id": "csq_6_6",
+        "text_key": "csq_6_6",
+        "type": "likert",
+        "dimension": "internality"
+      },
+      {
+        "id": "csq_6_7",
+        "text_key": "csq_6_7",
+        "type": "likert",
+        "dimension": "globality"
+      },
+      {
+        "id": "csq_6_8",
+        "text_key": "csq_6_8",
+        "type": "likert",
+        "dimension": "stability"
+      },
+      {
+        "id": "csq_6_9",
+        "text_key": "csq_6_9",
+        "type": "likert",
+        "dimension": "self_worth"
+      },
+      {
+        "id": "csq_s7_head",
+        "text_key": "csq_s7_head",
+        "type": "inst"
+      },
+      {
+        "id": "csq_7_1",
+        "text_key": "csq_7_1",
+        "type": "likert",
+        "dimension": "internality"
+      },
+      {
+        "id": "csq_7_2",
+        "text_key": "csq_7_2",
+        "type": "likert",
+        "dimension": "globality"
+      },
+      {
+        "id": "csq_7_3",
+        "text_key": "csq_7_3",
+        "type": "likert",
+        "dimension": "stability"
+      },
+      {
+        "id": "csq_7_4",
+        "text_key": "csq_7_4",
+        "type": "likert",
+        "dimension": "negative_consequences"
+      },
+      {
+        "id": "csq_7_5",
+        "text_key": "csq_7_5",
+        "type": "likert",
+        "dimension": "self_worth"
+      },
+      {
+        "id": "csq_7_6",
+        "text_key": "csq_7_6",
+        "type": "likert",
+        "dimension": "internality"
+      },
+      {
+        "id": "csq_7_7",
+        "text_key": "csq_7_7",
+        "type": "likert",
+        "dimension": "globality"
+      },
+      {
+        "id": "csq_7_8",
+        "text_key": "csq_7_8",
+        "type": "likert",
+        "dimension": "stability"
+      },
+      {
+        "id": "csq_7_9",
+        "text_key": "csq_7_9",
+        "type": "likert",
+        "dimension": "self_worth"
+      },
+      {
+        "id": "csq_s8_head",
+        "text_key": "csq_s8_head",
+        "type": "inst"
+      },
+      {
+        "id": "csq_8_1",
+        "text_key": "csq_8_1",
+        "type": "likert",
+        "dimension": "internality"
+      },
+      {
+        "id": "csq_8_2",
+        "text_key": "csq_8_2",
+        "type": "likert",
+        "dimension": "globality"
+      },
+      {
+        "id": "csq_8_3",
+        "text_key": "csq_8_3",
+        "type": "likert",
+        "dimension": "stability"
+      },
+      {
+        "id": "csq_8_4",
+        "text_key": "csq_8_4",
+        "type": "likert",
+        "dimension": "negative_consequences"
+      },
+      {
+        "id": "csq_8_5",
+        "text_key": "csq_8_5",
+        "type": "likert",
+        "dimension": "self_worth"
+      },
+      {
+        "id": "csq_8_6",
+        "text_key": "csq_8_6",
+        "type": "likert",
+        "dimension": "internality"
+      },
+      {
+        "id": "csq_8_7",
+        "text_key": "csq_8_7",
+        "type": "likert",
+        "dimension": "globality"
+      },
+      {
+        "id": "csq_8_8",
+        "text_key": "csq_8_8",
+        "type": "likert",
+        "dimension": "stability"
+      },
+      {
+        "id": "csq_8_9",
+        "text_key": "csq_8_9",
+        "type": "likert",
+        "dimension": "self_worth"
+      }
+    ],
+    "scoring": {
+      "internality": {
+        "method": "sum_coded",
+        "items": {
+          "csq_1_1": -1,
+          "csq_1_6": 1,
+          "csq_2_1": -1,
+          "csq_2_6": 1,
+          "csq_3_1": 1,
+          "csq_3_6": 1,
+          "csq_4_1": -1,
+          "csq_4_6": 1,
+          "csq_5_1": -1,
+          "csq_5_6": 1,
+          "csq_6_1": -1,
+          "csq_6_6": -1,
+          "csq_7_1": -1,
+          "csq_7_6": 1,
+          "csq_8_1": -1,
+          "csq_8_6": 1
+        }
+      },
+      "globality": {
+        "method": "sum_coded",
+        "items": {
+          "csq_1_2": 1,
+          "csq_1_7": -1,
+          "csq_2_2": 1,
+          "csq_2_7": -1,
+          "csq_3_2": -1,
+          "csq_3_7": -1,
+          "csq_4_2": -1,
+          "csq_4_7": 1,
+          "csq_5_2": -1,
+          "csq_5_7": 1,
+          "csq_6_2": 1,
+          "csq_6_7": -1,
+          "csq_7_2": -1,
+          "csq_7_7": 1,
+          "csq_8_2": -1,
+          "csq_8_7": 1
+        }
+      },
+      "stability": {
+        "method": "sum_coded",
+        "items": {
+          "csq_1_3": -1,
+          "csq_1_8": 1,
+          "csq_2_3": 1,
+          "csq_2_8": -1,
+          "csq_3_3": 1,
+          "csq_3_8": -1,
+          "csq_4_3": -1,
+          "csq_4_8": 1,
+          "csq_5_3": -1,
+          "csq_5_8": 1,
+          "csq_6_3": 1,
+          "csq_6_8": -1,
+          "csq_7_3": 1,
+          "csq_7_8": -1,
+          "csq_8_3": 1,
+          "csq_8_8": -1
+        }
+      },
+      "negative_consequences": {
+        "method": "sum_coded",
+        "items": {
+          "csq_1_4": 1,
+          "csq_2_4": -1,
+          "csq_3_4": 1,
+          "csq_4_4": -1,
+          "csq_5_4": 1,
+          "csq_6_4": -1,
+          "csq_7_4": 1,
+          "csq_8_4": -1
+        }
+      },
+      "self_worth": {
+        "method": "sum_coded",
+        "items": {
+          "csq_1_5": 1,
+          "csq_1_9": -1,
+          "csq_2_5": -1,
+          "csq_2_9": 1,
+          "csq_3_5": 1,
+          "csq_3_9": -1,
+          "csq_4_5": -1,
+          "csq_4_9": 1,
+          "csq_5_5": 1,
+          "csq_5_9": -1,
+          "csq_6_5": 1,
+          "csq_6_9": -1,
+          "csq_7_5": 1,
+          "csq_7_9": -1,
+          "csq_8_5": -1,
+          "csq_8_9": 1
+        }
+      },
+      "total": {
+        "method": "sum_coded",
+        "items": {
+          "csq_1_1": -1,
+          "csq_1_2": 1,
+          "csq_1_3": -1,
+          "csq_1_4": 1,
+          "csq_1_5": 1,
+          "csq_1_6": 1,
+          "csq_1_7": -1,
+          "csq_1_8": 1,
+          "csq_1_9": -1,
+          "csq_2_1": -1,
+          "csq_2_2": 1,
+          "csq_2_3": 1,
+          "csq_2_4": -1,
+          "csq_2_5": -1,
+          "csq_2_6": 1,
+          "csq_2_7": -1,
+          "csq_2_8": -1,
+          "csq_2_9": 1,
+          "csq_3_1": 1,
+          "csq_3_2": -1,
+          "csq_3_3": 1,
+          "csq_3_4": 1,
+          "csq_3_5": 1,
+          "csq_3_6": 1,
+          "csq_3_7": -1,
+          "csq_3_8": -1,
+          "csq_3_9": -1,
+          "csq_4_1": -1,
+          "csq_4_2": -1,
+          "csq_4_3": -1,
+          "csq_4_4": -1,
+          "csq_4_5": -1,
+          "csq_4_6": 1,
+          "csq_4_7": 1,
+          "csq_4_8": 1,
+          "csq_4_9": 1,
+          "csq_5_1": -1,
+          "csq_5_2": -1,
+          "csq_5_3": -1,
+          "csq_5_4": 1,
+          "csq_5_5": 1,
+          "csq_5_6": 1,
+          "csq_5_7": 1,
+          "csq_5_8": 1,
+          "csq_5_9": -1,
+          "csq_6_1": -1,
+          "csq_6_2": 1,
+          "csq_6_3": 1,
+          "csq_6_4": -1,
+          "csq_6_5": 1,
+          "csq_6_6": -1,
+          "csq_6_7": -1,
+          "csq_6_8": -1,
+          "csq_6_9": -1,
+          "csq_7_1": -1,
+          "csq_7_2": -1,
+          "csq_7_3": 1,
+          "csq_7_4": 1,
+          "csq_7_5": 1,
+          "csq_7_6": 1,
+          "csq_7_7": 1,
+          "csq_7_8": -1,
+          "csq_7_9": -1,
+          "csq_8_1": -1,
+          "csq_8_2": -1,
+          "csq_8_3": 1,
+          "csq_8_4": -1,
+          "csq_8_5": -1,
+          "csq_8_6": 1,
+          "csq_8_7": 1,
+          "csq_8_8": -1,
+          "csq_8_9": 1
+        }
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "csq_inst": "请尽量生动地想象自己身处下面的每个情境。尽可能清楚地想象，就好像这些事正在发生在您身上一样。请设身处地想一想，如果事情真的发生，您认为是什么导致了这种情况。\n\n请记住，答案没有对错。请按照这些情况在现实生活中发生时您会有的想法和感受作答。",
+      "csq_s1_head": "想象您和父母相处得不好。\n\n请仔细想一想您和父母相处不好的原因，然后回答以下问题。",
+      "csq_1_1": "我和父母相处得不好是由其他人或外部情况造成的",
+      "csq_1_2": "导致我和父母相处不好的原因给我生活的各个方面带来了问题",
+      "csq_1_3": "以后我和父母会重新开始，忘掉我们相处不好的原因",
+      "csq_1_4": "我和父母相处不好，会让我遇到其他不好的事情",
+      "csq_1_5": "我和父母相处不好，说明我这个人有问题",
+      "csq_1_6": "如果我和父母相处不好，那是我的错",
+      "csq_1_7": "导致我和父母相处不好的原因不会妨碍我享受其他事物",
+      "csq_1_8": "导致我们相处不好的原因，会妨碍我今后和父母相处融洽",
+      "csq_1_9": "与父母相处不好并不能说明我这个人怎么样",
+      "csq_s2_head": "想象您需要为一门课做一次重要的报告，而同学们对您的报告反应不佳。\n\n请仔细想一想同学们对您的报告反应不佳的原因，然后回答以下问题。",
+      "csq_2_1": "大家反应不佳不是我的错",
+      "csq_2_2": "导致大家对我的报告反应不佳的原因，会让我在生活的各个方面遭遇失败",
+      "csq_2_3": "导致大家对这次报告反应不佳的原因，也会让别人对我今后的报告反应不佳",
+      "csq_2_4": "大家对我的报告反应不佳，不会让我遇到其他不好的事情",
+      "csq_2_5": "大家对这次报告的反应不佳，并不能说明我这个人怎么样",
+      "csq_2_6": "大家反应不佳并不是由其他人或外部情况造成的",
+      "csq_2_7": "导致大家反应不佳的原因只与这次报告有关",
+      "csq_2_8": "导致大家对这次报告反应不佳的原因，不会影响我将来做的报告",
+      "csq_2_9": "大家对这次报告反应不佳，这在很大程度上反映了我是个什么样的人",
+      "csq_s3_head": "想象您从事自己选择的职业，在第一年里得到了一次负面的工作表现评价。\n\n请仔细想一想您得到负面评价的原因，然后回答以下问题。",
+      "csq_3_1": "我得到负面评价并不是由其他人或外部情况造成的",
+      "csq_3_2": "导致我得到负面评价的原因只与这次工作表现评价有关",
+      "csq_3_3": "我今后的工作评价会受到这次得到负面评价的同一原因影响",
+      "csq_3_4": "这次负面评价会让我遇到其他不好的事情",
+      "csq_3_5": "这次负面评价说明我这个人有问题",
+      "csq_3_6": "我得到这次负面评价是我的错",
+      "csq_3_7": "导致我得到这次负面评价的原因，不会让我在生活的各个方面遭遇失败",
+      "csq_3_8": "导致这次负面评价的原因不会影响我今后的工作评价",
+      "csq_3_9": "得到负面评价并不能说明我这个人怎么样",
+      "csq_s4_head": "想象您参加了一次聚会，大家对您不感兴趣。\n\n请仔细想一想大家对您不感兴趣的原因，然后回答以下问题。",
+      "csq_4_1": "大家对我不感兴趣不是我的错",
+      "csq_4_2": "导致大家对我不感兴趣的原因只和这次聚会有关",
+      "csq_4_3": "如果以后再参加类似的聚会，情况会不一样，大家会对我感兴趣",
+      "csq_4_4": "这次聚会上大家对我不感兴趣，不会让我遇到其他不好的事情",
+      "csq_4_5": "这次聚会上大家对我不感兴趣，并不说明我这个人有问题",
+      "csq_4_6": "大家对我不感兴趣并不是由聚会上的其他人或事情造成的",
+      "csq_4_7": "导致这次聚会上大家对我不感兴趣的原因，会给我生活的各个方面带来问题",
+      "csq_4_8": "导致这次聚会上大家对我不感兴趣的原因，也会让将来聚会上的人对我不感兴趣",
+      "csq_4_9": "这次聚会上大家对我不感兴趣，这在很大程度上反映了我是个什么样的人",
+      "csq_s5_head": "想象您很想谈一段亲密的恋爱，但您现在没有这样的关系。\n\n请仔细想一想您没有处于这类关系的原因，然后回答以下问题。",
+      "csq_5_1": "是其他人或外部情况造成我没能谈一段亲密的恋爱",
+      "csq_5_2": "导致我没有谈恋爱的原因只和亲密的恋爱关系有关",
+      "csq_5_3": "导致我没有谈恋爱的原因不会影响我今后的感情关系",
+      "csq_5_4": "没有处于亲密的恋爱关系，会让我遇到其他不好的事情",
+      "csq_5_5": "没有处于亲密的恋爱关系，说明我这个人有问题",
+      "csq_5_6": "如果我没有处于亲密的恋爱关系，那是我的错",
+      "csq_5_7": "导致我没有谈恋爱的原因给我生活的各个方面带来了问题",
+      "csq_5_8": "导致我没有谈恋爱的原因，会让我将来也无法建立亲密的恋爱关系",
+      "csq_5_9": "没有处于亲密的恋爱关系并不能说明我这个人怎么样",
+      "csq_s6_head": "想象在一门重要的课上，您无法完成老师要求的全部任务。\n\n请仔细想一想您没能完成任务的原因，然后回答以下问题。",
+      "csq_6_1": "没能完成任务不是我的错",
+      "csq_6_2": "导致我没有完成任务的原因会给我生活的各个方面带来问题",
+      "csq_6_3": "导致我没能完成任务的原因，也会让我在以后的课程中同样无法完成任务",
+      "csq_6_4": "没能完成任务不会让我遇到其他不好的事情",
+      "csq_6_5": "没能完成这项任务，在很大程度上反映了我是个什么样的人",
+      "csq_6_6": "是其他人或其他事情造成我没有完成任务",
+      "csq_6_7": "导致我没能完成任务的原因只和这门课有关",
+      "csq_6_8": "导致我没能完成这项任务的原因，不会影响我能否完成以后课程中的任务",
+      "csq_6_9": "没有完成这项任务并不能说明我这个人怎么样",
+      "csq_s7_head": "想象您很想和某个人成为亲密的朋友，但对方不想和您做朋友。\n\n请仔细想一想对方不愿和您做朋友的原因，然后回答以下问题。",
+      "csq_7_1": "是其他人或外部情况造成这个人不想和我做朋友",
+      "csq_7_2": "导致这个人不想和我做朋友的原因只和这段友谊有关",
+      "csq_7_3": "导致这个人不想和我做朋友的原因，会一直妨碍这个人成为我的朋友",
+      "csq_7_4": "这个人不想和我做朋友，会让我遇到其他不好的事情",
+      "csq_7_5": "这个人不想和我做朋友，说明我这个人有问题",
+      "csq_7_6": "这个人不想和我做朋友，是我的错",
+      "csq_7_7": "导致这个人不想和我做朋友的原因给我生活的各个方面带来了问题",
+      "csq_7_8": "将来，这个人可能会对当初不想和我做朋友的原因有不同的看法，进而成为我的朋友",
+      "csq_7_9": "这个人不想和我做朋友，并不能说明我这个人怎么样",
+      "csq_s8_head": "想象您不开心。\n\n请仔细想一想您不开心的原因，然后回答以下问题。",
+      "csq_8_1": "我的不开心是由其他人或外部情况造成的",
+      "csq_8_2": "让我不开心的原因只影响我的心情",
+      "csq_8_3": "让我不开心的原因会一直使我不开心",
+      "csq_8_4": "不开心不会让我遇到其他不好的事情",
+      "csq_8_5": "不开心并不说明我这个人有问题",
+      "csq_8_6": "我不开心是我的错",
+      "csq_8_7": "让我不开心的原因给我生活的各个方面带来了问题",
+      "csq_8_8": "让我不开心的原因会消失，将来也不会再让我不开心",
+      "csq_8_9": "不开心这件事在很大程度上反映了我是个什么样的人",
+      "csq_r1": "非常同意",
+      "csq_r2": "同意",
+      "csq_r3": "不确定",
+      "csq_r4": "不同意",
+      "csq_r5": "非常不同意"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "csq-sf",
+    "versionId": "csq-sf-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=CSQ-SF&repo=open"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://doi.org/10.1016/j.paid.2011.11.026"
+      }
+    ],
+    "outcome": {
+      "dimension": "internality",
+      "label": "归因内在性",
+      "maximum": 80,
+      "method": "依原量表规则计算 16 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 16
+    },
+    "additionalOutcomes": [
+      {
+        "dimension": "globality",
+        "label": "归因普遍性",
+        "maximum": 80,
+        "method": "依原量表规则计算 16 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 16
+      },
+      {
+        "dimension": "stability",
+        "label": "归因稳定性",
+        "maximum": 80,
+        "method": "依原量表规则计算 16 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 16
+      },
+      {
+        "dimension": "negative_consequences",
+        "label": "负面后果推断",
+        "maximum": 40,
+        "method": "依原量表规则计算 8 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 8
+      },
+      {
+        "dimension": "self_worth",
+        "label": "自我价值推断",
+        "maximum": 80,
+        "method": "依原量表规则计算 16 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 16
+      },
+      {
+        "dimension": "total",
+        "label": "总分",
+        "maximum": 360,
+        "method": "依原量表规则计算 72 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 72
+      }
+    ],
+    "translationStatus": "unvalidated"
+  }
+}

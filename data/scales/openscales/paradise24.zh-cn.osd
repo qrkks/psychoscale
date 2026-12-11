@@ -1,0 +1,268 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "脑部疾病相关心理社会困难量表（24 项）",
+      "code": "PARADISE24",
+      "abbreviation": "PARADISE 24",
+      "citation": "Cieza, A., Sabariego, C., Anczewska, M., Ballert, C., Bickenbach, J., Cabello, M., … PARADISE Consortium (2015). PARADISE 24: A measure to assess the impact of brain disorders on people’s lives. PLoS ONE, 10(7), e0132410. https://doi.org/10.1371/journal.pone.0132410",
+      "license": "CC BY",
+      "license_explanation": "CamCOPS IP notes: Copyright © 2015 Cieza et al. | This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are properly credited. | The original open-acc",
+      "version": "1.0",
+      "url": "https://doi.org/10.1371/journal.pone.0132410",
+      "domain": "Mental Health"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 3,
+      "min": 0,
+      "max": 2,
+      "labels": [
+        "r0",
+        "r1",
+        "r2"
+      ],
+      "question_head": "question_head"
+    },
+    "dimensions": [
+      {
+        "id": "total",
+        "name": "Total",
+        "description": "Sum of all 24 items."
+      }
+    ],
+    "items": [
+      {
+        "id": "paradise_inst",
+        "text_key": "paradise_inst",
+        "type": "inst"
+      },
+      {
+        "id": "q1",
+        "text_key": "q1",
+        "type": "likert"
+      },
+      {
+        "id": "q2",
+        "text_key": "q2",
+        "type": "likert"
+      },
+      {
+        "id": "q3",
+        "text_key": "q3",
+        "type": "likert"
+      },
+      {
+        "id": "q4",
+        "text_key": "q4",
+        "type": "likert"
+      },
+      {
+        "id": "q5",
+        "text_key": "q5",
+        "type": "likert"
+      },
+      {
+        "id": "q6",
+        "text_key": "q6",
+        "type": "likert"
+      },
+      {
+        "id": "q7",
+        "text_key": "q7",
+        "type": "likert"
+      },
+      {
+        "id": "q8",
+        "text_key": "q8",
+        "type": "likert"
+      },
+      {
+        "id": "q9",
+        "text_key": "q9",
+        "type": "likert"
+      },
+      {
+        "id": "q10",
+        "text_key": "q10",
+        "type": "likert"
+      },
+      {
+        "id": "q11",
+        "text_key": "q11",
+        "type": "likert"
+      },
+      {
+        "id": "q12",
+        "text_key": "q12",
+        "type": "likert"
+      },
+      {
+        "id": "q13",
+        "text_key": "q13",
+        "type": "likert"
+      },
+      {
+        "id": "q14",
+        "text_key": "q14",
+        "type": "likert"
+      },
+      {
+        "id": "q15",
+        "text_key": "q15",
+        "type": "likert"
+      },
+      {
+        "id": "q16",
+        "text_key": "q16",
+        "type": "likert"
+      },
+      {
+        "id": "q17",
+        "text_key": "q17",
+        "type": "likert"
+      },
+      {
+        "id": "q18",
+        "text_key": "q18",
+        "type": "likert"
+      },
+      {
+        "id": "q19",
+        "text_key": "q19",
+        "type": "likert"
+      },
+      {
+        "id": "q20",
+        "text_key": "q20",
+        "type": "likert"
+      },
+      {
+        "id": "q21",
+        "text_key": "q21",
+        "type": "likert"
+      },
+      {
+        "id": "q22",
+        "text_key": "q22",
+        "type": "likert"
+      },
+      {
+        "id": "q23",
+        "text_key": "q23",
+        "type": "likert"
+      },
+      {
+        "id": "q24",
+        "text_key": "q24",
+        "type": "likert"
+      }
+    ],
+    "scoring": {
+      "total": {
+        "method": "sum_coded",
+        "items": [
+          "q1",
+          "q2",
+          "q3",
+          "q4",
+          "q5",
+          "q6",
+          "q7",
+          "q8",
+          "q9",
+          "q10",
+          "q11",
+          "q12",
+          "q13",
+          "q14",
+          "q15",
+          "q16",
+          "q17",
+          "q18",
+          "q19",
+          "q20",
+          "q21",
+          "q22",
+          "q23",
+          "q24"
+        ]
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "paradise_inst": "以下问题涉及身体各项功能和生活各个方面可能遇到的问题和困难。请回想过去 30 天，把状态好和状态差的日子都考虑在内。",
+      "q1": "白天觉得没休息好、没精神（例如疲倦或缺乏精力），给您造成多大困扰？",
+      "q2": "丧失兴趣给您造成多大困扰？",
+      "q3": "食欲方面的问题给您造成多大困扰？",
+      "q4": "入睡困难、夜间频繁醒来或清晨醒得太早等睡眠问题，给您造成多大困扰？",
+      "q5": "烦躁到与人争吵、大喊大叫甚至动手打人，给您造成多大困扰？",
+      "q6": "觉得自己变慢了，或觉得周围事物变化得太快，给您造成多大困扰？",
+      "q7": "感到悲伤、情绪低落或抑郁，给您造成多大困扰？",
+      "q8": "担忧或焦虑给您造成多大困扰？",
+      "q9": "无法应付所有必须做的事，给您造成多大困扰？",
+      "q10": "您有多严重的身体酸痛或疼痛？",
+      "q11": "集中注意力做一件事达十分钟，对您有多难？",
+      "q12": "记得去做重要的事，对您有多难？",
+      "q13": "作决定对您有多难？",
+      "q14": "开始并维持一场谈话，对您有多难？",
+      "q15": "步行较长距离，比如一公里，对您有多难？",
+      "q16": "梳洗、穿衣、如厕或进食，对您有多难？",
+      "q17": "进行性活动，对您有多难？",
+      "q18": "独自生活几天，对您有多难？",
+      "q19": "照顾好自己的健康，例如好好吃饭、运动和按时服药，对您有多难？",
+      "q20": "建立并维持友谊，对您有多难？",
+      "q21": "与亲近的人相处，对您有多难？",
+      "q22": "平常上班或上学，对您有多难？",
+      "q23": "管理自己的钱财，对您有多难？",
+      "q24": "像其他人一样参加社区活动（例如节庆、宗教活动等），对您有多难？",
+      "question_head": "PARADISE 24 问卷",
+      "r0": "没有",
+      "r1": "有一些",
+      "r2": "很多"
+    }
+  },
+  "_camcops_conversion": {
+    "source": "CamCOPS (https://github.com/ucam-department-of-psychiatry/camcops)",
+    "status": "auto-converted — requires manual review",
+    "reverse_scored_items": [],
+    "n_questions": 24,
+    "response_range": [
+      0,
+      2
+    ]
+  },
+  "x-psychoscale": {
+    "scaleId": "paradise24",
+    "versionId": "paradise24-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=PARADISE24&repo=open"
+      }
+    ],
+    "outcome": {
+      "dimension": "total",
+      "label": "总分",
+      "maximum": 48,
+      "method": "依原量表规则计算 24 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 0
+    },
+    "additionalOutcomes": [],
+    "translationStatus": "unvalidated"
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "囤积接纳与行动问卷",
+      "code": "AAQH",
+      "version": "1.0",
+      "citation": "Krafft, J., Ong, C. W., Twohig, M. P., & Levin, M. E. (2019). Assessing psychological inflexibility in hoarding: The Acceptance and Action Questionnaire for Hoarding (AAQH). Journal of Contextual Behavioral Science, 12, 234–242. https://doi.org/10.1016/j.jcbs.2018.08.003",
+      "license": "CC BY 4.0",
+      "abbreviation": "AAQH",
+      "domain": "Self & Coping",
+      "url": "https://www.utahact.com/measures-we-developed.html",
+      "license_explanation": "CC BY 4.0 license granted by Mike Levin (personal communication).",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. Replaced the upstream citation with the validation study. The total is the sum of both subscales. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 7,
+      "min": 1,
+      "max": 7,
+      "labels": [
+        "lk_1",
+        "lk_2",
+        "lk_3",
+        "lk_4",
+        "lk_5",
+        "lk_6",
+        "lk_7"
+      ],
+      "question_head": "question_head"
+    },
+    "dimensions": [
+      {
+        "id": "aaqh_saving",
+        "name": "AAQH-Saving"
+      },
+      {
+        "id": "aaqh_acquisition",
+        "name": "AAQH-Acquisition"
+      },
+      {
+        "id": "total",
+        "name": "Total"
+      }
+    ],
+    "items": [
+      {
+        "id": "aaqh_1",
+        "text_key": "aaqh_1",
+        "type": "likert"
+      },
+      {
+        "id": "aaqh_2",
+        "text_key": "aaqh_2",
+        "type": "likert"
+      },
+      {
+        "id": "aaqh_3",
+        "text_key": "aaqh_3",
+        "type": "likert"
+      },
+      {
+        "id": "aaqh_4",
+        "text_key": "aaqh_4",
+        "type": "likert"
+      },
+      {
+        "id": "aaqh_5",
+        "text_key": "aaqh_5",
+        "type": "likert"
+      },
+      {
+        "id": "aaqh_6",
+        "text_key": "aaqh_6",
+        "type": "likert"
+      },
+      {
+        "id": "aaqh_7",
+        "text_key": "aaqh_7",
+        "type": "likert"
+      },
+      {
+        "id": "aaqh_8",
+        "text_key": "aaqh_8",
+        "type": "likert"
+      },
+      {
+        "id": "aaqh_9",
+        "text_key": "aaqh_9",
+        "type": "likert"
+      },
+      {
+        "id": "aaqh_10",
+        "text_key": "aaqh_10",
+        "type": "likert"
+      },
+      {
+        "id": "aaqh_11",
+        "text_key": "aaqh_11",
+        "type": "likert"
+      },
+      {
+        "id": "aaqh_12",
+        "text_key": "aaqh_12",
+        "type": "likert"
+      },
+      {
+        "id": "aaqh_13",
+        "text_key": "aaqh_13",
+        "type": "likert"
+      },
+      {
+        "id": "aaqh_14",
+        "text_key": "aaqh_14",
+        "type": "likert"
+      }
+    ],
+    "scoring": {
+      "aaqh_saving": {
+        "method": "sum_coded",
+        "items": [
+          "aaqh_1",
+          "aaqh_3",
+          "aaqh_5",
+          "aaqh_7",
+          "aaqh_9",
+          "aaqh_11",
+          "aaqh_13"
+        ]
+      },
+      "aaqh_acquisition": {
+        "method": "sum_coded",
+        "items": [
+          "aaqh_2",
+          "aaqh_4",
+          "aaqh_6",
+          "aaqh_8",
+          "aaqh_10",
+          "aaqh_12",
+          "aaqh_14"
+        ]
+      },
+      "total": {
+        "method": "sum_coded",
+        "items": [
+          "aaqh_1",
+          "aaqh_3",
+          "aaqh_5",
+          "aaqh_7",
+          "aaqh_9",
+          "aaqh_11",
+          "aaqh_13",
+          "aaqh_2",
+          "aaqh_4",
+          "aaqh_6",
+          "aaqh_8",
+          "aaqh_10",
+          "aaqh_12",
+          "aaqh_14"
+        ]
+      }
+    },
+    "_manual_notes": "The AAQH-Saving subscale comprises odd-numbered items (1,3,5,7,9,11,13) and the AAQH-Acquisition subscale comprises even-numbered items (2,4,6,8,10,12,14). All items are forward-scored. The total score is the sum of both subscales."
+  },
+  "translations": {
+    "zh-cn": {
+      "aaqh_1": "我得摆脱对自己物品的依恋。",
+      "aaqh_2": "我会沉浸在想要购买或找到某件很想要的东西的念头里。",
+      "aaqh_3": "一想到丢掉某样东西可能是个错误，我就受不了。",
+      "aaqh_4": "我对自己物品的想法或感受支配着我的行为。",
+      "aaqh_5": "即使知道自己应该舍弃一些东西，我也很难做到。",
+      "aaqh_6": "我的物品对「我是谁」来说至关重要。",
+      "aaqh_7": "我的想法或感受让我很难舍弃自己的东西。",
+      "aaqh_8": "我得摆脱想获取新东西的冲动。",
+      "aaqh_9": "舍弃对我来说重要的物品时，我很挣扎。",
+      "aaqh_10": "我总是在想我的东西。",
+      "aaqh_11": "如果我担心以后可能需要某样东西，我就把它留着。",
+      "aaqh_12": "即使收集物品给我带来了麻烦，我还是会继续收集。",
+      "aaqh_13": "我把自己的东西留着，因为我依恋它们。",
+      "aaqh_14": "感到困扰时，我会收集或购买物品。",
+      "question_head": "以下陈述涉及您对自己所拥有物品的感受。请根据过去一周的情况，选择每条陈述符合您的程度。",
+      "lk_1": "从不符合",
+      "lk_2": "极少符合",
+      "lk_3": "很少符合",
+      "lk_4": "有时符合",
+      "lk_5": "经常符合",
+      "lk_6": "几乎总是符合",
+      "lk_7": "总是符合"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "aaqh",
+    "versionId": "aaqh-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=AAQH&repo=open"
+      },
+      {
+        "label": "AAQH 原始论文",
+        "url": "https://doi.org/10.1016/j.jcbs.2018.08.003"
+      },
+      {
+        "label": "作者团队提供的题本与分量表键",
+        "url": "https://www.utahact.com/measures-we-developed.html"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "outcome": {
+      "dimension": "aaqh_saving",
+      "label": "保留物品",
+      "maximum": 49,
+      "method": "依原量表规则计算 7 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 7
+    },
+    "additionalOutcomes": [
+      {
+        "dimension": "aaqh_acquisition",
+        "label": "获取物品",
+        "maximum": 49,
+        "method": "依原量表规则计算 7 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 7
+      },
+      {
+        "dimension": "total",
+        "label": "总分",
+        "maximum": 98,
+        "method": "依原量表规则计算 14 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 14
+      }
+    ],
+    "translationStatus": "unvalidated"
+  }
+}

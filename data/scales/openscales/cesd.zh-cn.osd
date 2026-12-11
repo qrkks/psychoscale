@@ -1,0 +1,230 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "流行病学研究中心抑郁量表",
+      "code": "CESD",
+      "abbreviation": "CES-D",
+      "citation": "Radloff, L. S. (1977). The CES-D scale: A self-report depression scale for research in the general population. Applied Psychological Measurement, 1(3), 385-401.",
+      "license": "Public Domain",
+      "license_explanation": "The CES-D is in the public domain and free to use without permission. See https://cesd-r.com/",
+      "license_url": "https://cesd-r.com/",
+      "version": "1.0",
+      "url": "https://doi.org/10.1177/014662167700100306",
+      "domain": "Mental Health"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 4,
+      "min": 0,
+      "max": 3,
+      "labels": [
+        "likert_1",
+        "likert_2",
+        "likert_3",
+        "likert_4"
+      ],
+      "question_head": "question_head"
+    },
+    "dimensions": [
+      {
+        "id": "depression",
+        "name": "Depression"
+      }
+    ],
+    "items": [
+      {
+        "id": "cesd1",
+        "text_key": "cesd1",
+        "type": "likert"
+      },
+      {
+        "id": "cesd2",
+        "text_key": "cesd2",
+        "type": "likert"
+      },
+      {
+        "id": "cesd3",
+        "text_key": "cesd3",
+        "type": "likert"
+      },
+      {
+        "id": "cesd4",
+        "text_key": "cesd4",
+        "type": "likert"
+      },
+      {
+        "id": "cesd5",
+        "text_key": "cesd5",
+        "type": "likert"
+      },
+      {
+        "id": "cesd6",
+        "text_key": "cesd6",
+        "type": "likert"
+      },
+      {
+        "id": "cesd7",
+        "text_key": "cesd7",
+        "type": "likert"
+      },
+      {
+        "id": "cesd8",
+        "text_key": "cesd8",
+        "type": "likert"
+      },
+      {
+        "id": "cesd9",
+        "text_key": "cesd9",
+        "type": "likert"
+      },
+      {
+        "id": "cesd10",
+        "text_key": "cesd10",
+        "type": "likert"
+      },
+      {
+        "id": "cesd11",
+        "text_key": "cesd11",
+        "type": "likert"
+      },
+      {
+        "id": "cesd12",
+        "text_key": "cesd12",
+        "type": "likert"
+      },
+      {
+        "id": "cesd13",
+        "text_key": "cesd13",
+        "type": "likert"
+      },
+      {
+        "id": "cesd14",
+        "text_key": "cesd14",
+        "type": "likert"
+      },
+      {
+        "id": "cesd15",
+        "text_key": "cesd15",
+        "type": "likert"
+      },
+      {
+        "id": "cesd16",
+        "text_key": "cesd16",
+        "type": "likert"
+      },
+      {
+        "id": "cesd17",
+        "text_key": "cesd17",
+        "type": "likert"
+      },
+      {
+        "id": "cesd18",
+        "text_key": "cesd18",
+        "type": "likert"
+      },
+      {
+        "id": "cesd19",
+        "text_key": "cesd19",
+        "type": "likert"
+      },
+      {
+        "id": "cesd20",
+        "text_key": "cesd20",
+        "type": "likert"
+      }
+    ],
+    "scoring": {
+      "depression": {
+        "method": "sum_coded",
+        "items": {
+          "cesd1": 1,
+          "cesd2": 1,
+          "cesd3": 1,
+          "cesd4": -1,
+          "cesd5": 1,
+          "cesd6": 1,
+          "cesd7": 1,
+          "cesd8": -1,
+          "cesd9": 1,
+          "cesd10": 1,
+          "cesd11": 1,
+          "cesd12": -1,
+          "cesd13": 1,
+          "cesd14": 1,
+          "cesd15": 1,
+          "cesd16": -1,
+          "cesd17": 1,
+          "cesd18": 1,
+          "cesd19": 1,
+          "cesd20": 1
+        }
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "cesd1": "平常不困扰我的事也让我觉得心烦。",
+      "cesd2": "我不想吃东西，胃口不好。",
+      "cesd3": "即使家人或朋友来帮助我，我也摆脱不了低落的心情。",
+      "cesd4": "我觉得自己和别人一样好。",
+      "cesd5": "我很难把注意力集中在正在做的事上。",
+      "cesd6": "我感到情绪低落。",
+      "cesd7": "我觉得做什么都很费力。",
+      "cesd8": "我对未来抱有希望。",
+      "cesd9": "我觉得自己的人生是失败的。",
+      "cesd10": "我感到害怕。",
+      "cesd11": "我睡得不安稳。",
+      "cesd12": "我感到快乐。",
+      "cesd13": "我比平时话少。",
+      "cesd14": "我感到孤独。",
+      "cesd15": "别人对我不友善。",
+      "cesd16": "我享受生活。",
+      "cesd17": "我有过突然哭起来的时候。",
+      "cesd18": "我感到悲伤。",
+      "cesd19": "我觉得别人不喜欢我。",
+      "cesd20": "我提不起劲来做事。",
+      "question_head": "以下是您可能有过的感受或行为。请回想过去一周，选择每种情况出现的频率。",
+      "likert_1": "很少或从未（少于 1 天）",
+      "likert_2": "有时或偶尔（1–2 天）",
+      "likert_3": "相当一部分时间（3–4 天）",
+      "likert_4": "大部分时间或一直如此（5–7 天）"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "cesd",
+    "versionId": "cesd-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=CESD&repo=open"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://cesd-r.com/"
+      }
+    ],
+    "outcome": {
+      "dimension": "depression",
+      "label": "抑郁症状总分",
+      "maximum": 60,
+      "method": "依原量表规则计算 20 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 0
+    },
+    "additionalOutcomes": [],
+    "translationStatus": "unvalidated"
+  }
+}

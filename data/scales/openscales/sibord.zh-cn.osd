@@ -1,0 +1,125 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "边缘型人格障碍筛查量表",
+      "code": "SIBord",
+      "abbreviation": "SI-Bord",
+      "citation": "Jucktrakul, K., Wongpakaran, T., Wongpakaran, N., et al. (2020). Development and validation of a screening instrument for borderline personality disorder (SI-Bord) for use among university students. BMC Psychiatry, 20, 479. https://doi.org/10.1186/s12888-020-02807-6",
+      "license": "CC BY 4.0",
+      "license_explanation": "Published in BMC Psychiatry under CC BY 4.0.",
+      "license_url": "https://doi.org/10.1186/s12888-020-02807-6",
+      "version": "1.0",
+      "url": "https://doi.org/10.1186/s12888-020-02807-6",
+      "domain": "Mental Health"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 4,
+      "min": 0,
+      "max": 3,
+      "labels": [
+        "sib_r0",
+        "sib_r1",
+        "sib_r2",
+        "sib_r3"
+      ]
+    },
+    "dimensions": [
+      {
+        "id": "bpd_screen",
+        "name": "BPD Screen",
+        "description": "Sum of 5 items (range 0–15). Cutoff >9 for possible BPD."
+      }
+    ],
+    "items": [
+      {
+        "id": "sib1",
+        "text_key": "sib1",
+        "type": "likert"
+      },
+      {
+        "id": "sib2",
+        "text_key": "sib2",
+        "type": "likert"
+      },
+      {
+        "id": "sib3",
+        "text_key": "sib3",
+        "type": "likert"
+      },
+      {
+        "id": "sib4",
+        "text_key": "sib4",
+        "type": "likert"
+      },
+      {
+        "id": "sib5",
+        "text_key": "sib5",
+        "type": "likert"
+      }
+    ],
+    "scoring": {
+      "bpd_screen": {
+        "method": "sum_coded",
+        "items": [
+          "sib1",
+          "sib2",
+          "sib3",
+          "sib4",
+          "sib5"
+        ]
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "sib1": "与我关系密切的人离开我时，我觉得自己几乎活不下去。",
+      "sib2": "我与亲近的人之间的关系起伏很大，好时特别好，坏时特别坏。",
+      "sib3": "我的感受会突然变化，例如「我不知道自己是谁」「我不知道自己要走向哪里」，或「我很孤独」「我没有目标」。",
+      "sib4": "我威胁过要伤害自己，或试过伤害自己，或曾企图自杀。",
+      "sib5": "我的情绪会突然变化，例如从平常状态突然变得易怒、情绪低落或焦虑。",
+      "sib_r0": "完全不符合",
+      "sib_r1": "有一点符合",
+      "sib_r2": "有些符合",
+      "sib_r3": "很符合"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "sibord",
+    "versionId": "sibord-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=SIBord&repo=open"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://doi.org/10.1186/s12888-020-02807-6"
+      }
+    ],
+    "outcome": {
+      "dimension": "bpd_screen",
+      "label": "SI-Bord 筛查总分",
+      "maximum": 15,
+      "method": "依原量表规则计算 5 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 0
+    },
+    "additionalOutcomes": [],
+    "supportItem": "sib4",
+    "translationStatus": "unvalidated"
+  }
+}

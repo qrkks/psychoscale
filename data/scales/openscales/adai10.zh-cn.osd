@@ -1,0 +1,166 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "code": "ADAI10",
+      "name": "抗抑郁药态度问卷（10 项）",
+      "abbreviation": "ADAI-10",
+      "citation": "Abdallat, M., Murshidi, R., Taha, H., Jaber, D. Z., Hammouri, M., Al-Huneidy, L., Aljayeh, M., Ghanem, H. H., Bedros, A. W., Al-Omairi, J., Abbas, R., Abu-usba, M. I., Alkayed, Z., Banimustafa, R., & Al-Ani, A. (2023). An investigation of knowledge and attitudes towards antidepressants: A cross-sectional survey of Jordan's six medical schools. BMC Psychiatry, 23(1). https://doi.org/10.1186/s12888-023-05037-8",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1186/s12888-023-05037-8",
+      "version": "1.0",
+      "domain": "Clinical"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-06-10",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 2,
+      "min": 0,
+      "max": 1,
+      "labels": [
+        "ADAI10_r0",
+        "ADAI10_r1"
+      ],
+      "question_head": "ADAI10_head"
+    },
+    "dimensions": [
+      {
+        "id": "total",
+        "name": "Total Attitude Score",
+        "description": "Sum of all coded items; positive score indicates favorable attitudes toward antidepressants"
+      }
+    ],
+    "items": [
+      {
+        "id": "ADAI10001",
+        "type": "likert",
+        "text_key": "ADAI10001",
+        "dimension": "total"
+      },
+      {
+        "id": "ADAI10002",
+        "type": "likert",
+        "text_key": "ADAI10002",
+        "dimension": "total"
+      },
+      {
+        "id": "ADAI10003",
+        "type": "likert",
+        "text_key": "ADAI10003",
+        "dimension": "total"
+      },
+      {
+        "id": "ADAI10004",
+        "type": "likert",
+        "text_key": "ADAI10004",
+        "dimension": "total"
+      },
+      {
+        "id": "ADAI10005",
+        "type": "likert",
+        "text_key": "ADAI10005",
+        "dimension": "total"
+      },
+      {
+        "id": "ADAI10006",
+        "type": "likert",
+        "text_key": "ADAI10006",
+        "dimension": "total"
+      },
+      {
+        "id": "ADAI10007",
+        "type": "likert",
+        "text_key": "ADAI10007",
+        "dimension": "total"
+      },
+      {
+        "id": "ADAI10008",
+        "type": "likert",
+        "text_key": "ADAI10008",
+        "dimension": "total"
+      },
+      {
+        "id": "ADAI10009",
+        "type": "likert",
+        "text_key": "ADAI10009",
+        "dimension": "total"
+      },
+      {
+        "id": "ADAI10010",
+        "type": "likert",
+        "text_key": "ADAI10010",
+        "dimension": "total"
+      }
+    ],
+    "scoring": {
+      "total": {
+        "method": "sum_coded",
+        "items": {
+          "ADAI10001": 1,
+          "ADAI10002": -1,
+          "ADAI10003": 1,
+          "ADAI10004": 1,
+          "ADAI10005": -1,
+          "ADAI10006": -1,
+          "ADAI10007": 1,
+          "ADAI10008": -1,
+          "ADAI10009": 1,
+          "ADAI10010": 1
+        }
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "ADAI10001": "我认为使用抗抑郁药的好处超过坏处。",
+      "ADAI10002": "如果一个人必须用抗抑郁药，服药后会觉得不对劲，像是被药物弄得昏沉。",
+      "ADAI10003": "如果我需要服用抗抑郁药，我会自愿服用。",
+      "ADAI10004": "如果一个人必须服用抗抑郁药，药物会让他感到更放松。",
+      "ADAI10005": "如果一个人必须用抗抑郁药，药物会让他觉得疲惫、迟钝。",
+      "ADAI10006": "如果你必须服用抗抑郁药，你只会在觉得自己生病时才服用。",
+      "ADAI10007": "如果一个人必须服用抗抑郁药，服药后会觉得自己更正常。",
+      "ADAI10008": "我认为一个人的身心被抗抑郁药控制是不自然的。",
+      "ADAI10009": "我认为服用抗抑郁药的人服药后思路更清晰。",
+      "ADAI10010": "我认为抗抑郁药可以防止服药者出现精神崩溃。",
+      "ADAI10_head": "请判断每条陈述是否符合您的看法。",
+      "ADAI10_r0": "否",
+      "ADAI10_r1": "是"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "adai10",
+    "versionId": "adai10-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=ADAI10&repo=open"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "outcome": {
+      "dimension": "total",
+      "label": "抗抑郁药态度总分",
+      "maximum": 10,
+      "method": "依原量表规则计算 10 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 0
+    },
+    "additionalOutcomes": [],
+    "translationStatus": "unvalidated"
+  }
+}

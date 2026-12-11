@@ -1,0 +1,1123 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "IPIP-NEO-120 五大人格量表",
+      "code": "IPIP-NEO-120",
+      "version": "1.0",
+      "license": "Public domain (IPIP)",
+      "license_url": "https://ipip.ori.org/newPermission.htm",
+      "url": "https://ipip.ori.org/Mandarin%20translation%20of%20IPIP-NEO-120.htm",
+      "citation": "Johnson, J. A. (2014). Measuring thirty facets of the Five Factor Model with a 120-item public domain inventory: Development of the IPIP-NEO-120. Journal of Research in Personality, 51, 78–89. https://doi.org/10.1016/j.jrp.2014.05.003 Mandarin translation: Zhongyang Xu, Jing Qian, Kunning Chen, Lianxin Zhu, and Jianlong Ao."
+    },
+    "implementation": {
+      "author": "PsychoScale",
+      "notes": "Uses the published Mandarin form order and Johnson’s official 30-facet key. Results use raw domain and facet sums. The source page has an apparent duplicated negation in response option 2. PsychoScale uses 比较不准确 to match the 2/5 response anchor. No demographics are collected."
+    },
+    "likert_options": {
+      "points": 5,
+      "min": 1,
+      "max": 5,
+      "labels": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5"
+      ]
+    },
+    "dimensions": [
+      {"id": "neuroticism", "name": "神经质"},
+      {"id": "extraversion", "name": "外向性"},
+      {"id": "openness", "name": "开放性"},
+      {"id": "agreeableness", "name": "宜人性"},
+      {"id": "conscientiousness", "name": "尽责性"},
+      {"id": "n1", "name": "焦虑"},
+      {"id": "n2", "name": "愤怒"},
+      {"id": "n3", "name": "抑郁"},
+      {"id": "n4", "name": "自我意识"},
+      {"id": "n5", "name": "放纵"},
+      {"id": "n6", "name": "脆弱性"},
+      {"id": "e1", "name": "友好"},
+      {"id": "e2", "name": "合群性"},
+      {"id": "e3", "name": "自信"},
+      {"id": "e4", "name": "活跃度"},
+      {"id": "e5", "name": "寻求刺激"},
+      {"id": "e6", "name": "愉快"},
+      {"id": "o1", "name": "想象力"},
+      {"id": "o2", "name": "艺术兴趣"},
+      {"id": "o3", "name": "情感丰富"},
+      {"id": "o4", "name": "爱冒险"},
+      {"id": "o5", "name": "智力"},
+      {"id": "o6", "name": "自由主义"},
+      {"id": "a1", "name": "信任"},
+      {"id": "a2", "name": "道德感"},
+      {"id": "a3", "name": "利他性"},
+      {"id": "a4", "name": "合作性"},
+      {"id": "a5", "name": "谦逊"},
+      {"id": "a6", "name": "同情心"},
+      {"id": "c1", "name": "自我效能"},
+      {"id": "c2", "name": "有序性"},
+      {"id": "c3", "name": "尽责"},
+      {"id": "c4", "name": "成就追求"},
+      {"id": "c5", "name": "自律"},
+      {"id": "c6", "name": "谨慎"}
+    ],
+    "items": [
+      {"id": "instructions", "type": "inst", "text_key": "instructions"},
+      {"id": "neo1", "type": "likert", "dimension": "n1", "text_key": "neo1"},
+      {"id": "neo2", "type": "likert", "dimension": "e1", "text_key": "neo2"},
+      {"id": "neo3", "type": "likert", "dimension": "o1", "text_key": "neo3"},
+      {"id": "neo4", "type": "likert", "dimension": "a1", "text_key": "neo4"},
+      {"id": "neo5", "type": "likert", "dimension": "c1", "text_key": "neo5"},
+      {"id": "neo6", "type": "likert", "dimension": "n2", "text_key": "neo6"},
+      {"id": "neo7", "type": "likert", "dimension": "e2", "text_key": "neo7"},
+      {"id": "neo8", "type": "likert", "dimension": "o2", "text_key": "neo8"},
+      {"id": "neo9", "type": "likert", "dimension": "a2", "text_key": "neo9"},
+      {"id": "neo10", "type": "likert", "dimension": "c2", "text_key": "neo10"},
+      {"id": "neo11", "type": "likert", "dimension": "n3", "text_key": "neo11"},
+      {"id": "neo12", "type": "likert", "dimension": "e3", "text_key": "neo12"},
+      {"id": "neo13", "type": "likert", "dimension": "o3", "text_key": "neo13"},
+      {"id": "neo14", "type": "likert", "dimension": "a3", "text_key": "neo14"},
+      {"id": "neo15", "type": "likert", "dimension": "c3", "text_key": "neo15"},
+      {"id": "neo16", "type": "likert", "dimension": "n4", "text_key": "neo16"},
+      {"id": "neo17", "type": "likert", "dimension": "e4", "text_key": "neo17"},
+      {"id": "neo18", "type": "likert", "dimension": "o4", "text_key": "neo18"},
+      {"id": "neo19", "type": "likert", "dimension": "a4", "text_key": "neo19"},
+      {"id": "neo20", "type": "likert", "dimension": "c4", "text_key": "neo20"},
+      {"id": "neo21", "type": "likert", "dimension": "n5", "text_key": "neo21"},
+      {"id": "neo22", "type": "likert", "dimension": "e5", "text_key": "neo22"},
+      {"id": "neo23", "type": "likert", "dimension": "o5", "text_key": "neo23"},
+      {"id": "neo24", "type": "likert", "dimension": "a5", "text_key": "neo24"},
+      {"id": "neo25", "type": "likert", "dimension": "c5", "text_key": "neo25"},
+      {"id": "neo26", "type": "likert", "dimension": "n6", "text_key": "neo26"},
+      {"id": "neo27", "type": "likert", "dimension": "e6", "text_key": "neo27"},
+      {"id": "neo28", "type": "likert", "dimension": "o6", "text_key": "neo28"},
+      {"id": "neo29", "type": "likert", "dimension": "a6", "text_key": "neo29"},
+      {"id": "neo30", "type": "likert", "dimension": "c6", "text_key": "neo30"},
+      {"id": "neo31", "type": "likert", "dimension": "n1", "text_key": "neo31"},
+      {"id": "neo32", "type": "likert", "dimension": "e1", "text_key": "neo32"},
+      {"id": "neo33", "type": "likert", "dimension": "o1", "text_key": "neo33"},
+      {"id": "neo34", "type": "likert", "dimension": "a1", "text_key": "neo34"},
+      {"id": "neo35", "type": "likert", "dimension": "c1", "text_key": "neo35"},
+      {"id": "neo36", "type": "likert", "dimension": "n2", "text_key": "neo36"},
+      {"id": "neo37", "type": "likert", "dimension": "e2", "text_key": "neo37"},
+      {"id": "neo38", "type": "likert", "dimension": "o2", "text_key": "neo38"},
+      {"id": "neo39", "type": "likert", "dimension": "a2", "text_key": "neo39"},
+      {"id": "neo40", "type": "likert", "dimension": "c2", "text_key": "neo40"},
+      {"id": "neo41", "type": "likert", "dimension": "n3", "text_key": "neo41"},
+      {"id": "neo42", "type": "likert", "dimension": "e3", "text_key": "neo42"},
+      {"id": "neo43", "type": "likert", "dimension": "o3", "text_key": "neo43"},
+      {"id": "neo44", "type": "likert", "dimension": "a3", "text_key": "neo44"},
+      {"id": "neo45", "type": "likert", "dimension": "c3", "text_key": "neo45"},
+      {"id": "neo46", "type": "likert", "dimension": "n4", "text_key": "neo46"},
+      {"id": "neo47", "type": "likert", "dimension": "e4", "text_key": "neo47"},
+      {"id": "neo48", "type": "likert", "dimension": "o4", "text_key": "neo48"},
+      {"id": "neo49", "type": "likert", "dimension": "a4", "text_key": "neo49"},
+      {"id": "neo50", "type": "likert", "dimension": "c4", "text_key": "neo50"},
+      {"id": "neo51", "type": "likert", "dimension": "n5", "text_key": "neo51"},
+      {"id": "neo52", "type": "likert", "dimension": "e5", "text_key": "neo52"},
+      {"id": "neo53", "type": "likert", "dimension": "o5", "text_key": "neo53"},
+      {"id": "neo54", "type": "likert", "dimension": "a5", "text_key": "neo54"},
+      {"id": "neo55", "type": "likert", "dimension": "c5", "text_key": "neo55"},
+      {"id": "neo56", "type": "likert", "dimension": "n6", "text_key": "neo56"},
+      {"id": "neo57", "type": "likert", "dimension": "e6", "text_key": "neo57"},
+      {"id": "neo58", "type": "likert", "dimension": "o6", "text_key": "neo58"},
+      {"id": "neo59", "type": "likert", "dimension": "a6", "text_key": "neo59"},
+      {"id": "neo60", "type": "likert", "dimension": "c6", "text_key": "neo60"},
+      {"id": "neo61", "type": "likert", "dimension": "n1", "text_key": "neo61"},
+      {"id": "neo62", "type": "likert", "dimension": "e1", "text_key": "neo62"},
+      {"id": "neo63", "type": "likert", "dimension": "o1", "text_key": "neo63"},
+      {"id": "neo64", "type": "likert", "dimension": "a1", "text_key": "neo64"},
+      {"id": "neo65", "type": "likert", "dimension": "c1", "text_key": "neo65"},
+      {"id": "neo66", "type": "likert", "dimension": "n2", "text_key": "neo66"},
+      {"id": "neo67", "type": "likert", "dimension": "e2", "text_key": "neo67"},
+      {"id": "neo68", "type": "likert", "dimension": "o2", "text_key": "neo68"},
+      {"id": "neo69", "type": "likert", "dimension": "a2", "text_key": "neo69"},
+      {"id": "neo70", "type": "likert", "dimension": "c2", "text_key": "neo70"},
+      {"id": "neo71", "type": "likert", "dimension": "n3", "text_key": "neo71"},
+      {"id": "neo72", "type": "likert", "dimension": "e3", "text_key": "neo72"},
+      {"id": "neo73", "type": "likert", "dimension": "o3", "text_key": "neo73"},
+      {"id": "neo74", "type": "likert", "dimension": "a3", "text_key": "neo74"},
+      {"id": "neo75", "type": "likert", "dimension": "c3", "text_key": "neo75"},
+      {"id": "neo76", "type": "likert", "dimension": "n4", "text_key": "neo76"},
+      {"id": "neo77", "type": "likert", "dimension": "e4", "text_key": "neo77"},
+      {"id": "neo78", "type": "likert", "dimension": "o4", "text_key": "neo78"},
+      {"id": "neo79", "type": "likert", "dimension": "a4", "text_key": "neo79"},
+      {"id": "neo80", "type": "likert", "dimension": "c4", "text_key": "neo80"},
+      {"id": "neo81", "type": "likert", "dimension": "n5", "text_key": "neo81"},
+      {"id": "neo82", "type": "likert", "dimension": "e5", "text_key": "neo82"},
+      {"id": "neo83", "type": "likert", "dimension": "o5", "text_key": "neo83"},
+      {"id": "neo84", "type": "likert", "dimension": "a5", "text_key": "neo84"},
+      {"id": "neo85", "type": "likert", "dimension": "c5", "text_key": "neo85"},
+      {"id": "neo86", "type": "likert", "dimension": "n6", "text_key": "neo86"},
+      {"id": "neo87", "type": "likert", "dimension": "e6", "text_key": "neo87"},
+      {"id": "neo88", "type": "likert", "dimension": "o6", "text_key": "neo88"},
+      {"id": "neo89", "type": "likert", "dimension": "a6", "text_key": "neo89"},
+      {"id": "neo90", "type": "likert", "dimension": "c6", "text_key": "neo90"},
+      {"id": "neo91", "type": "likert", "dimension": "n1", "text_key": "neo91"},
+      {"id": "neo92", "type": "likert", "dimension": "e1", "text_key": "neo92"},
+      {"id": "neo93", "type": "likert", "dimension": "o1", "text_key": "neo93"},
+      {"id": "neo94", "type": "likert", "dimension": "a1", "text_key": "neo94"},
+      {"id": "neo95", "type": "likert", "dimension": "c1", "text_key": "neo95"},
+      {"id": "neo96", "type": "likert", "dimension": "n2", "text_key": "neo96"},
+      {"id": "neo97", "type": "likert", "dimension": "e2", "text_key": "neo97"},
+      {"id": "neo98", "type": "likert", "dimension": "o2", "text_key": "neo98"},
+      {"id": "neo99", "type": "likert", "dimension": "a2", "text_key": "neo99"},
+      {"id": "neo100", "type": "likert", "dimension": "c2", "text_key": "neo100"},
+      {"id": "neo101", "type": "likert", "dimension": "n3", "text_key": "neo101"},
+      {"id": "neo102", "type": "likert", "dimension": "e3", "text_key": "neo102"},
+      {"id": "neo103", "type": "likert", "dimension": "o3", "text_key": "neo103"},
+      {"id": "neo104", "type": "likert", "dimension": "a3", "text_key": "neo104"},
+      {"id": "neo105", "type": "likert", "dimension": "c3", "text_key": "neo105"},
+      {"id": "neo106", "type": "likert", "dimension": "n4", "text_key": "neo106"},
+      {"id": "neo107", "type": "likert", "dimension": "e4", "text_key": "neo107"},
+      {"id": "neo108", "type": "likert", "dimension": "o4", "text_key": "neo108"},
+      {"id": "neo109", "type": "likert", "dimension": "a4", "text_key": "neo109"},
+      {"id": "neo110", "type": "likert", "dimension": "c4", "text_key": "neo110"},
+      {"id": "neo111", "type": "likert", "dimension": "n5", "text_key": "neo111"},
+      {"id": "neo112", "type": "likert", "dimension": "e5", "text_key": "neo112"},
+      {"id": "neo113", "type": "likert", "dimension": "o5", "text_key": "neo113"},
+      {"id": "neo114", "type": "likert", "dimension": "a5", "text_key": "neo114"},
+      {"id": "neo115", "type": "likert", "dimension": "c5", "text_key": "neo115"},
+      {"id": "neo116", "type": "likert", "dimension": "n6", "text_key": "neo116"},
+      {"id": "neo117", "type": "likert", "dimension": "e6", "text_key": "neo117"},
+      {"id": "neo118", "type": "likert", "dimension": "o6", "text_key": "neo118"},
+      {"id": "neo119", "type": "likert", "dimension": "a6", "text_key": "neo119"},
+      {"id": "neo120", "type": "likert", "dimension": "c6", "text_key": "neo120"}
+    ],
+    "scoring": {
+      "neuroticism": {
+        "method": "sum_coded",
+        "items": {
+          "neo1": 1,
+          "neo6": 1,
+          "neo11": 1,
+          "neo16": 1,
+          "neo21": 1,
+          "neo26": 1,
+          "neo31": 1,
+          "neo36": 1,
+          "neo41": 1,
+          "neo46": 1,
+          "neo51": -1,
+          "neo56": 1,
+          "neo61": 1,
+          "neo66": 1,
+          "neo71": 1,
+          "neo76": 1,
+          "neo81": -1,
+          "neo86": 1,
+          "neo91": 1,
+          "neo96": -1,
+          "neo101": -1,
+          "neo106": -1,
+          "neo111": -1,
+          "neo116": -1
+        }
+      },
+      "extraversion": {
+        "method": "sum_coded",
+        "items": {
+          "neo2": 1,
+          "neo7": 1,
+          "neo12": 1,
+          "neo17": 1,
+          "neo22": 1,
+          "neo27": 1,
+          "neo32": 1,
+          "neo37": 1,
+          "neo42": 1,
+          "neo47": 1,
+          "neo52": 1,
+          "neo57": 1,
+          "neo62": -1,
+          "neo67": -1,
+          "neo72": 1,
+          "neo77": 1,
+          "neo82": 1,
+          "neo87": 1,
+          "neo92": -1,
+          "neo97": -1,
+          "neo102": -1,
+          "neo107": -1,
+          "neo112": 1,
+          "neo117": 1
+        }
+      },
+      "openness": {
+        "method": "sum_coded",
+        "items": {
+          "neo3": 1,
+          "neo8": 1,
+          "neo13": 1,
+          "neo18": 1,
+          "neo23": 1,
+          "neo28": 1,
+          "neo33": 1,
+          "neo38": 1,
+          "neo43": 1,
+          "neo48": -1,
+          "neo53": -1,
+          "neo58": 1,
+          "neo63": 1,
+          "neo68": -1,
+          "neo73": -1,
+          "neo78": -1,
+          "neo83": -1,
+          "neo88": -1,
+          "neo93": 1,
+          "neo98": -1,
+          "neo103": -1,
+          "neo108": -1,
+          "neo113": -1,
+          "neo118": -1
+        }
+      },
+      "agreeableness": {
+        "method": "sum_coded",
+        "items": {
+          "neo4": 1,
+          "neo9": -1,
+          "neo14": 1,
+          "neo19": -1,
+          "neo24": -1,
+          "neo29": 1,
+          "neo34": 1,
+          "neo39": -1,
+          "neo44": 1,
+          "neo49": -1,
+          "neo54": -1,
+          "neo59": 1,
+          "neo64": 1,
+          "neo69": -1,
+          "neo74": -1,
+          "neo79": -1,
+          "neo84": -1,
+          "neo89": -1,
+          "neo94": -1,
+          "neo99": -1,
+          "neo104": -1,
+          "neo109": -1,
+          "neo114": -1,
+          "neo119": -1
+        }
+      },
+      "conscientiousness": {
+        "method": "sum_coded",
+        "items": {
+          "neo5": 1,
+          "neo10": 1,
+          "neo15": 1,
+          "neo20": 1,
+          "neo25": 1,
+          "neo30": -1,
+          "neo35": 1,
+          "neo40": -1,
+          "neo45": 1,
+          "neo50": 1,
+          "neo55": 1,
+          "neo60": -1,
+          "neo65": 1,
+          "neo70": -1,
+          "neo75": -1,
+          "neo80": -1,
+          "neo85": -1,
+          "neo90": -1,
+          "neo95": 1,
+          "neo100": -1,
+          "neo105": -1,
+          "neo110": -1,
+          "neo115": -1,
+          "neo120": -1
+        }
+      },
+      "n1": {
+        "method": "sum_coded",
+        "items": {
+          "neo1": 1,
+          "neo31": 1,
+          "neo61": 1,
+          "neo91": 1
+        }
+      },
+      "n2": {
+        "method": "sum_coded",
+        "items": {
+          "neo6": 1,
+          "neo36": 1,
+          "neo66": 1,
+          "neo96": -1
+        }
+      },
+      "n3": {
+        "method": "sum_coded",
+        "items": {
+          "neo11": 1,
+          "neo41": 1,
+          "neo71": 1,
+          "neo101": -1
+        }
+      },
+      "n4": {
+        "method": "sum_coded",
+        "items": {
+          "neo16": 1,
+          "neo46": 1,
+          "neo76": 1,
+          "neo106": -1
+        }
+      },
+      "n5": {
+        "method": "sum_coded",
+        "items": {
+          "neo21": 1,
+          "neo51": -1,
+          "neo81": -1,
+          "neo111": -1
+        }
+      },
+      "n6": {
+        "method": "sum_coded",
+        "items": {
+          "neo26": 1,
+          "neo56": 1,
+          "neo86": 1,
+          "neo116": -1
+        }
+      },
+      "e1": {
+        "method": "sum_coded",
+        "items": {
+          "neo2": 1,
+          "neo32": 1,
+          "neo62": -1,
+          "neo92": -1
+        }
+      },
+      "e2": {
+        "method": "sum_coded",
+        "items": {
+          "neo7": 1,
+          "neo37": 1,
+          "neo67": -1,
+          "neo97": -1
+        }
+      },
+      "e3": {
+        "method": "sum_coded",
+        "items": {
+          "neo12": 1,
+          "neo42": 1,
+          "neo72": 1,
+          "neo102": -1
+        }
+      },
+      "e4": {
+        "method": "sum_coded",
+        "items": {
+          "neo17": 1,
+          "neo47": 1,
+          "neo77": 1,
+          "neo107": -1
+        }
+      },
+      "e5": {
+        "method": "sum_coded",
+        "items": {
+          "neo22": 1,
+          "neo52": 1,
+          "neo82": 1,
+          "neo112": 1
+        }
+      },
+      "e6": {
+        "method": "sum_coded",
+        "items": {
+          "neo27": 1,
+          "neo57": 1,
+          "neo87": 1,
+          "neo117": 1
+        }
+      },
+      "o1": {
+        "method": "sum_coded",
+        "items": {
+          "neo3": 1,
+          "neo33": 1,
+          "neo63": 1,
+          "neo93": 1
+        }
+      },
+      "o2": {
+        "method": "sum_coded",
+        "items": {
+          "neo8": 1,
+          "neo38": 1,
+          "neo68": -1,
+          "neo98": -1
+        }
+      },
+      "o3": {
+        "method": "sum_coded",
+        "items": {
+          "neo13": 1,
+          "neo43": 1,
+          "neo73": -1,
+          "neo103": -1
+        }
+      },
+      "o4": {
+        "method": "sum_coded",
+        "items": {
+          "neo18": 1,
+          "neo48": -1,
+          "neo78": -1,
+          "neo108": -1
+        }
+      },
+      "o5": {
+        "method": "sum_coded",
+        "items": {
+          "neo23": 1,
+          "neo53": -1,
+          "neo83": -1,
+          "neo113": -1
+        }
+      },
+      "o6": {
+        "method": "sum_coded",
+        "items": {
+          "neo28": 1,
+          "neo58": 1,
+          "neo88": -1,
+          "neo118": -1
+        }
+      },
+      "a1": {
+        "method": "sum_coded",
+        "items": {
+          "neo4": 1,
+          "neo34": 1,
+          "neo64": 1,
+          "neo94": -1
+        }
+      },
+      "a2": {
+        "method": "sum_coded",
+        "items": {
+          "neo9": -1,
+          "neo39": -1,
+          "neo69": -1,
+          "neo99": -1
+        }
+      },
+      "a3": {
+        "method": "sum_coded",
+        "items": {
+          "neo14": 1,
+          "neo44": 1,
+          "neo74": -1,
+          "neo104": -1
+        }
+      },
+      "a4": {
+        "method": "sum_coded",
+        "items": {
+          "neo19": -1,
+          "neo49": -1,
+          "neo79": -1,
+          "neo109": -1
+        }
+      },
+      "a5": {
+        "method": "sum_coded",
+        "items": {
+          "neo24": -1,
+          "neo54": -1,
+          "neo84": -1,
+          "neo114": -1
+        }
+      },
+      "a6": {
+        "method": "sum_coded",
+        "items": {
+          "neo29": 1,
+          "neo59": 1,
+          "neo89": -1,
+          "neo119": -1
+        }
+      },
+      "c1": {
+        "method": "sum_coded",
+        "items": {
+          "neo5": 1,
+          "neo35": 1,
+          "neo65": 1,
+          "neo95": 1
+        }
+      },
+      "c2": {
+        "method": "sum_coded",
+        "items": {
+          "neo10": 1,
+          "neo40": -1,
+          "neo70": -1,
+          "neo100": -1
+        }
+      },
+      "c3": {
+        "method": "sum_coded",
+        "items": {
+          "neo15": 1,
+          "neo45": 1,
+          "neo75": -1,
+          "neo105": -1
+        }
+      },
+      "c4": {
+        "method": "sum_coded",
+        "items": {
+          "neo20": 1,
+          "neo50": 1,
+          "neo80": -1,
+          "neo110": -1
+        }
+      },
+      "c5": {
+        "method": "sum_coded",
+        "items": {
+          "neo25": 1,
+          "neo55": 1,
+          "neo85": -1,
+          "neo115": -1
+        }
+      },
+      "c6": {
+        "method": "sum_coded",
+        "items": {
+          "neo30": -1,
+          "neo60": -1,
+          "neo90": -1,
+          "neo120": -1
+        }
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "instructions": "请根据自己目前的一般情况作答。可以参考你认识的年龄相近、性别相同的人，选择每句话描述你的准确程度。请完成全部题目。",
+      "r1": "非常不准确",
+      "r2": "比较不准确",
+      "r3": "适中",
+      "r4": "比较准确",
+      "r5": "非常准确",
+      "neo1": "为很多事情感到担心",
+      "neo2": "很容易交到朋友",
+      "neo3": "有丰富的想象力",
+      "neo4": "信任其他人",
+      "neo5": "能成功完成任务",
+      "neo6": "很容易生气",
+      "neo7": "喜欢参加大型聚会",
+      "neo8": "认为艺术是很重要的",
+      "neo9": "会利用他人来达成自己的目的",
+      "neo10": "喜欢整洁",
+      "neo11": "时常感到忧郁",
+      "neo12": "承担责任",
+      "neo13": "能强烈感受到自己的情绪",
+      "neo14": "乐于帮助他人",
+      "neo15": "信守承诺",
+      "neo16": "感觉自己很难接近别人",
+      "neo17": "总是很忙碌",
+      "neo18": "相比墨守成规，我更喜欢有变化。",
+      "neo19": "喜欢和别人比试",
+      "neo20": "工作努力",
+      "neo21": "大吃大喝寻欢作乐",
+      "neo22": "喜欢追求刺激",
+      "neo23": "喜欢阅读有挑战性的材料",
+      "neo24": "相信自己比别人更好",
+      "neo25": "我总是有所准备",
+      "neo26": "容易慌张",
+      "neo27": "我的快乐会感染周围的人",
+      "neo28": "认为自己在政治方面非常自由开放",
+      "neo29": "同情流浪汉",
+      "neo30": "会不经过思考就开始行动",
+      "neo31": "担心会发生最糟糕的情况",
+      "neo32": "和其他人待在一起时，我觉得很自在",
+      "neo33": "喜欢天马行空地幻想",
+      "neo34": "相信他人的出发点是好的",
+      "neo35": "在自己所从事的领域出类拔萃",
+      "neo36": "容易被激怒",
+      "neo37": "在聚会上，我会和很多不同的人交谈",
+      "neo38": "我能发现别人看不到的美",
+      "neo39": "为了领先别人，我会采用作弊的方式",
+      "neo40": "经常忘记把东西放回原处",
+      "neo41": "不喜欢自己",
+      "neo42": "我会尝试去领导他人",
+      "neo43": "能感受到他人的情绪",
+      "neo44": "关心他人",
+      "neo45": "我会实话实说",
+      "neo46": "害怕引起他人的注意",
+      "neo47": "总是在奔波",
+      "neo48": "我更喜欢做自己熟悉的事情",
+      "neo49": "会冲人大喊大叫",
+      "neo50": "我会超出预期地完成任务或工作",
+      "neo51": "很少过度放纵自己",
+      "neo52": "喜欢冒险",
+      "neo53": "会避免参与关于哲学的讨论",
+      "neo54": "觉得自己很了不起",
+      "neo55": "能执行自己制定的计划",
+      "neo56": "感到被各种事情压得喘不过气来",
+      "neo57": "我的生活很快乐",
+      "neo58": "相信没有绝对的对错之分",
+      "neo59": "我同情那些处境不如自己的人",
+      "neo60": "会做出草率的决定",
+      "neo61": "对很多事情感到害怕",
+      "neo62": "避免和他人接触",
+      "neo63": "喜欢做白日梦",
+      "neo64": "相信他人说的话",
+      "neo65": "能轻松完成任务",
+      "neo66": "发脾气",
+      "neo67": "更喜欢一个人独处",
+      "neo68": "不喜欢诗歌",
+      "neo69": "占别人的便宜",
+      "neo70": "我的房间很乱",
+      "neo71": "经常情绪低落",
+      "neo72": "掌控局面",
+      "neo73": "很少察觉到自己的情绪反应",
+      "neo74": "对他人的感受漠不关心",
+      "neo75": "破坏规则",
+      "neo76": "只有和朋友在一起的时候我才会感到自在",
+      "neo77": "我的闲暇时间非常充实",
+      "neo78": "不喜欢改变",
+      "neo79": "侮辱他人",
+      "neo80": "在工作或学习上，我不会多做，过得去就行",
+      "neo81": "能轻松抵御诱惑",
+      "neo82": "喜欢不计后果地行事",
+      "neo83": "理解抽象概念对我来说有些困难",
+      "neo84": "对自己的评价很高",
+      "neo85": "浪费时间",
+      "neo86": "感觉自己处理事情力不从心",
+      "neo87": "热爱生活",
+      "neo88": "我在政治上比较保守",
+      "neo89": "对别人遇到的麻烦事不感兴趣",
+      "neo90": "仓促行事",
+      "neo91": "我很容易觉得压力大",
+      "neo92": "和他人保持距离",
+      "neo93": "喜欢陷入沉思",
+      "neo94": "不相信别人",
+      "neo95": "知道如何完成任务",
+      "neo96": "不会轻易被惹恼",
+      "neo97": "避开人多的地方",
+      "neo98": "不喜欢去美术馆",
+      "neo99": "给别人使坏",
+      "neo100": "我的东西放得到处都是",
+      "neo101": "对自己感到满意",
+      "neo102": "等着别人来带头",
+      "neo103": "不理解那些情绪化的人",
+      "neo104": "不愿为他人花费时间",
+      "neo105": "违背自己的承诺",
+      "neo106": "不会被复杂的社交情境所困扰",
+      "neo107": "喜欢慢慢来",
+      "neo108": "我喜欢传统的方式",
+      "neo109": "报复别人",
+      "neo110": "对工作或学业不怎么投入时间和精力",
+      "neo111": "可以控制自己的欲望",
+      "neo112": "我的行为狂放不羁",
+      "neo113": "对理论性的讨论不感兴趣",
+      "neo114": "吹嘘自己的美德",
+      "neo115": "拖很久才开始做一件事",
+      "neo116": "在压力下能保持冷静",
+      "neo117": "看到生活中好的一面",
+      "neo118": "认为我们应该严惩犯罪",
+      "neo119": "我尽量不去想那些需要帮助的人",
+      "neo120": "做事不经过思考"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "ipip-neo-120",
+    "versionId": "ipip-neo-120-zh-cn",
+    "locale": "zh-cn",
+    "edition": "IPIP 收录的简体中文版",
+    "rights": "IPIP 题项与量表属公有领域。采用 IPIP 收录的简体中文译本。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "IPIP official scoring key",
+        "url": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm"
+      },
+      {
+        "label": "Johnson (2014) development study",
+        "url": "https://doi.org/10.1016/j.jrp.2014.05.003"
+      },
+      {
+        "label": "IPIP 简体中文版",
+        "url": "https://ipip.ori.org/Mandarin%20translation%20of%20IPIP-NEO-120.htm"
+      },
+      {
+        "label": "中文版信度与效度资料",
+        "url": "https://ipip.ori.org/ChineseIPIP-120reliability.htm"
+      },
+      {
+        "label": "IPIP scoring instructions",
+        "url": "https://ipip.ori.org/newScoringInstructions.htm"
+      },
+      {
+        "label": "IPIP public-domain terms",
+        "url": "https://ipip.ori.org/newPermission.htm"
+      }
+    ],
+    "outcome": {
+      "dimension": "neuroticism",
+      "label": "神经质",
+      "minimum": 24,
+      "maximum": 120,
+      "method": "将 24 题的分数相加，其中 7 题反向计分。",
+      "showBands": false,
+      "interpretations": {},
+      "direction": "分数越高，代表你越常体验担忧、紧张等负面情绪。"
+    },
+    "additionalOutcomes": [
+      {
+        "dimension": "extraversion",
+        "label": "外向性",
+        "minimum": 24,
+        "maximum": 120,
+        "method": "将 24 题的分数相加，其中 6 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "direction": "分数越高，代表你越倾向参加社交活动，主动与他人互动。"
+      },
+      {
+        "dimension": "openness",
+        "label": "开放性",
+        "minimum": 24,
+        "maximum": 120,
+        "method": "将 24 题的分数相加，其中 12 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "direction": "分数越高，代表你越倾向探索新的体验、想法和感受。"
+      },
+      {
+        "dimension": "agreeableness",
+        "label": "宜人性",
+        "minimum": 24,
+        "maximum": 120,
+        "method": "将 24 题的分数相加，其中 17 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "direction": "分数越高，代表你越倾向信任他人、关心他人的处境并与人合作。"
+      },
+      {
+        "dimension": "conscientiousness",
+        "label": "尽责性",
+        "minimum": 24,
+        "maximum": 120,
+        "method": "将 24 题的分数相加，其中 13 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "direction": "分数越高，代表你越倾向按计划做事并坚持完成任务。"
+      },
+      {
+        "dimension": "n1",
+        "label": "焦虑",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "neuroticism"
+      },
+      {
+        "dimension": "n2",
+        "label": "愤怒",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加，其中 1 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "neuroticism"
+      },
+      {
+        "dimension": "n3",
+        "label": "抑郁",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加，其中 1 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "neuroticism"
+      },
+      {
+        "dimension": "n4",
+        "label": "自我意识",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加，其中 1 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "neuroticism"
+      },
+      {
+        "dimension": "n5",
+        "label": "放纵",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加，其中 3 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "neuroticism"
+      },
+      {
+        "dimension": "n6",
+        "label": "脆弱性",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加，其中 1 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "neuroticism"
+      },
+      {
+        "dimension": "e1",
+        "label": "友好",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加，其中 2 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "extraversion"
+      },
+      {
+        "dimension": "e2",
+        "label": "合群性",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加，其中 2 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "extraversion"
+      },
+      {
+        "dimension": "e3",
+        "label": "自信",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加，其中 1 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "extraversion"
+      },
+      {
+        "dimension": "e4",
+        "label": "活跃度",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加，其中 1 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "extraversion"
+      },
+      {
+        "dimension": "e5",
+        "label": "寻求刺激",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "extraversion"
+      },
+      {
+        "dimension": "e6",
+        "label": "愉快",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "extraversion"
+      },
+      {
+        "dimension": "o1",
+        "label": "想象力",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "openness"
+      },
+      {
+        "dimension": "o2",
+        "label": "艺术兴趣",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加，其中 2 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "openness"
+      },
+      {
+        "dimension": "o3",
+        "label": "情感丰富",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加，其中 2 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "openness"
+      },
+      {
+        "dimension": "o4",
+        "label": "爱冒险",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加，其中 3 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "openness"
+      },
+      {
+        "dimension": "o5",
+        "label": "智力",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加，其中 3 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "openness"
+      },
+      {
+        "dimension": "o6",
+        "label": "自由主义",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加，其中 2 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "openness"
+      },
+      {
+        "dimension": "a1",
+        "label": "信任",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加，其中 1 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "agreeableness"
+      },
+      {
+        "dimension": "a2",
+        "label": "道德感",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加，其中 4 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "agreeableness"
+      },
+      {
+        "dimension": "a3",
+        "label": "利他性",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加，其中 2 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "agreeableness"
+      },
+      {
+        "dimension": "a4",
+        "label": "合作性",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加，其中 4 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "agreeableness"
+      },
+      {
+        "dimension": "a5",
+        "label": "谦逊",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加，其中 4 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "agreeableness"
+      },
+      {
+        "dimension": "a6",
+        "label": "同情心",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加，其中 2 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "agreeableness"
+      },
+      {
+        "dimension": "c1",
+        "label": "自我效能",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "conscientiousness"
+      },
+      {
+        "dimension": "c2",
+        "label": "有序性",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加，其中 3 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "conscientiousness"
+      },
+      {
+        "dimension": "c3",
+        "label": "尽责",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加，其中 2 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "conscientiousness"
+      },
+      {
+        "dimension": "c4",
+        "label": "成就追求",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加，其中 2 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "conscientiousness"
+      },
+      {
+        "dimension": "c5",
+        "label": "自律",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加，其中 2 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "conscientiousness"
+      },
+      {
+        "dimension": "c6",
+        "label": "谨慎",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "将 4 题的分数相加，其中 4 题反向计分。",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "conscientiousness"
+      }
+    ]
+  }
+}

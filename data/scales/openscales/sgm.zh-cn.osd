@@ -1,0 +1,131 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "压力相关成长量表",
+      "code": "SGM",
+      "abbreviation": "SGM",
+      "citation": "Yildirim, M., & Arslan, G. (2021). Frontiers in Psychology. [APA PsycTests: https://doi.org/10.1037/t86073-000]",
+      "license": "CC BY 4.0",
+      "license_url": "https://doi.org/10.3389/fpsyg.2021.648236",
+      "version": "1.0",
+      "url": "https://doi.org/10.3389/fpsyg.2021.648236",
+      "domain": "Self & Coping"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-02",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 5,
+      "min": 1,
+      "max": 5,
+      "labels": [
+        "likert_1",
+        "likert_2",
+        "likert_3",
+        "likert_4",
+        "likert_5"
+      ],
+      "question_head": "question_head"
+    },
+    "dimensions": [
+      {
+        "id": "total",
+        "name": "Stress-Related Growth"
+      }
+    ],
+    "items": [
+      {
+        "id": "srgm1",
+        "text_key": "srgm1",
+        "type": "likert",
+        "dimension": "total"
+      },
+      {
+        "id": "srgm2",
+        "text_key": "srgm2",
+        "type": "likert",
+        "dimension": "total"
+      },
+      {
+        "id": "srgm3",
+        "text_key": "srgm3",
+        "type": "likert",
+        "dimension": "total"
+      },
+      {
+        "id": "srgm4",
+        "text_key": "srgm4",
+        "type": "likert",
+        "dimension": "total"
+      },
+      {
+        "id": "srgm5",
+        "text_key": "srgm5",
+        "type": "likert",
+        "dimension": "total"
+      }
+    ],
+    "scoring": {
+      "total": {
+        "method": "sum_coded",
+        "items": [
+          "srgm1",
+          "srgm2",
+          "srgm3",
+          "srgm4",
+          "srgm5"
+        ]
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "srgm1": "我留意当下的处境，并专注于自己应当如何行动。",
+      "srgm2": "我体谅他人的感受，并寻找帮助他们的办法。",
+      "srgm3": "我活在当下，也关注未来。",
+      "srgm4": "我寻找别的办法来适应新的变化。",
+      "srgm5": "我努力保持平静、耐心，并与他人保持联系。",
+      "question_head": "请想一想您现在或过去的负面经历（如新冠疫情或创伤事件）。请选择每条陈述有多符合您在这种处境下的反应。",
+      "likert_1": "不符合",
+      "likert_2": "略微符合",
+      "likert_3": "有些符合",
+      "likert_4": "符合",
+      "likert_5": "非常符合"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "sgm",
+    "versionId": "sgm-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=SGM&repo=open"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://doi.org/10.3389/fpsyg.2021.648236"
+      }
+    ],
+    "outcome": {
+      "dimension": "total",
+      "label": "压力相关成长",
+      "maximum": 25,
+      "method": "依原量表规则计算 5 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 5
+    },
+    "additionalOutcomes": [],
+    "translationStatus": "unvalidated"
+  }
+}

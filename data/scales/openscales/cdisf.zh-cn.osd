@@ -1,0 +1,653 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "心脏病相关心理困扰量表简表",
+      "code": "CDISF",
+      "abbreviation": "CDI-SF",
+      "citation": "Le Grande, M. R., Murphy, B. M., Rogerson, M. C., Ski, C. F., Amerena, J., Smith, J. A., Hoover, V., Alvarenga, M. E., Higgins, R. O., Thompson, D. R., & Jackson, A. C. (2023). Development of a short form of the Cardiac Distress Inventory. BMC Cardiovascular Disorders, 23, 408. https://doi.org/10.1186/s12872-023-03439-w",
+      "license": "CC BY 4.0",
+      "version": "1.0",
+      "url": "https://doi.org/10.1186/s12872-023-03439-w",
+      "domain": "Mental Health"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. The instrument has 12 paired items. A rating is requested only if the issue was experienced. Otherwise it contributes zero. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "dimensions": [
+      {
+        "id": "cardiac_distress",
+        "name": "Cardiac Distress"
+      }
+    ],
+    "items": [
+      {
+        "id": "cdisf1_yn",
+        "text_key": "cdisf1",
+        "type": "multi",
+        "question_head": "yn_head",
+        "options": [
+          {
+            "value": 1,
+            "text_key": "yn_yes"
+          },
+          {
+            "value": 0,
+            "text_key": "yn_no"
+          }
+        ]
+      },
+      {
+        "id": "cdisf1_d",
+        "text_key": "cdisf1",
+        "type": "multi",
+        "question_head": "distress_head",
+        "options": [
+          {
+            "value": 0,
+            "text_key": "d0"
+          },
+          {
+            "value": 1,
+            "text_key": "d1"
+          },
+          {
+            "value": 2,
+            "text_key": "d2"
+          },
+          {
+            "value": 3,
+            "text_key": "d3"
+          }
+        ],
+        "visible_when": {
+          "item": "cdisf1_yn",
+          "operator": "equals",
+          "value": 1
+        }
+      },
+      {
+        "id": "cdisf2_yn",
+        "text_key": "cdisf2",
+        "type": "multi",
+        "question_head": "yn_head",
+        "options": [
+          {
+            "value": 1,
+            "text_key": "yn_yes"
+          },
+          {
+            "value": 0,
+            "text_key": "yn_no"
+          }
+        ]
+      },
+      {
+        "id": "cdisf2_d",
+        "text_key": "cdisf2",
+        "type": "multi",
+        "question_head": "distress_head",
+        "options": [
+          {
+            "value": 0,
+            "text_key": "d0"
+          },
+          {
+            "value": 1,
+            "text_key": "d1"
+          },
+          {
+            "value": 2,
+            "text_key": "d2"
+          },
+          {
+            "value": 3,
+            "text_key": "d3"
+          }
+        ],
+        "visible_when": {
+          "item": "cdisf2_yn",
+          "operator": "equals",
+          "value": 1
+        }
+      },
+      {
+        "id": "cdisf3_yn",
+        "text_key": "cdisf3",
+        "type": "multi",
+        "question_head": "yn_head",
+        "options": [
+          {
+            "value": 1,
+            "text_key": "yn_yes"
+          },
+          {
+            "value": 0,
+            "text_key": "yn_no"
+          }
+        ]
+      },
+      {
+        "id": "cdisf3_d",
+        "text_key": "cdisf3",
+        "type": "multi",
+        "question_head": "distress_head",
+        "options": [
+          {
+            "value": 0,
+            "text_key": "d0"
+          },
+          {
+            "value": 1,
+            "text_key": "d1"
+          },
+          {
+            "value": 2,
+            "text_key": "d2"
+          },
+          {
+            "value": 3,
+            "text_key": "d3"
+          }
+        ],
+        "visible_when": {
+          "item": "cdisf3_yn",
+          "operator": "equals",
+          "value": 1
+        }
+      },
+      {
+        "id": "cdisf4_yn",
+        "text_key": "cdisf4",
+        "type": "multi",
+        "question_head": "yn_head",
+        "options": [
+          {
+            "value": 1,
+            "text_key": "yn_yes"
+          },
+          {
+            "value": 0,
+            "text_key": "yn_no"
+          }
+        ]
+      },
+      {
+        "id": "cdisf4_d",
+        "text_key": "cdisf4",
+        "type": "multi",
+        "question_head": "distress_head",
+        "options": [
+          {
+            "value": 0,
+            "text_key": "d0"
+          },
+          {
+            "value": 1,
+            "text_key": "d1"
+          },
+          {
+            "value": 2,
+            "text_key": "d2"
+          },
+          {
+            "value": 3,
+            "text_key": "d3"
+          }
+        ],
+        "visible_when": {
+          "item": "cdisf4_yn",
+          "operator": "equals",
+          "value": 1
+        }
+      },
+      {
+        "id": "cdisf5_yn",
+        "text_key": "cdisf5",
+        "type": "multi",
+        "question_head": "yn_head",
+        "options": [
+          {
+            "value": 1,
+            "text_key": "yn_yes"
+          },
+          {
+            "value": 0,
+            "text_key": "yn_no"
+          }
+        ]
+      },
+      {
+        "id": "cdisf5_d",
+        "text_key": "cdisf5",
+        "type": "multi",
+        "question_head": "distress_head",
+        "options": [
+          {
+            "value": 0,
+            "text_key": "d0"
+          },
+          {
+            "value": 1,
+            "text_key": "d1"
+          },
+          {
+            "value": 2,
+            "text_key": "d2"
+          },
+          {
+            "value": 3,
+            "text_key": "d3"
+          }
+        ],
+        "visible_when": {
+          "item": "cdisf5_yn",
+          "operator": "equals",
+          "value": 1
+        }
+      },
+      {
+        "id": "cdisf6_yn",
+        "text_key": "cdisf6",
+        "type": "multi",
+        "question_head": "yn_head",
+        "options": [
+          {
+            "value": 1,
+            "text_key": "yn_yes"
+          },
+          {
+            "value": 0,
+            "text_key": "yn_no"
+          }
+        ]
+      },
+      {
+        "id": "cdisf6_d",
+        "text_key": "cdisf6",
+        "type": "multi",
+        "question_head": "distress_head",
+        "options": [
+          {
+            "value": 0,
+            "text_key": "d0"
+          },
+          {
+            "value": 1,
+            "text_key": "d1"
+          },
+          {
+            "value": 2,
+            "text_key": "d2"
+          },
+          {
+            "value": 3,
+            "text_key": "d3"
+          }
+        ],
+        "visible_when": {
+          "item": "cdisf6_yn",
+          "operator": "equals",
+          "value": 1
+        }
+      },
+      {
+        "id": "cdisf7_yn",
+        "text_key": "cdisf7",
+        "type": "multi",
+        "question_head": "yn_head",
+        "options": [
+          {
+            "value": 1,
+            "text_key": "yn_yes"
+          },
+          {
+            "value": 0,
+            "text_key": "yn_no"
+          }
+        ]
+      },
+      {
+        "id": "cdisf7_d",
+        "text_key": "cdisf7",
+        "type": "multi",
+        "question_head": "distress_head",
+        "options": [
+          {
+            "value": 0,
+            "text_key": "d0"
+          },
+          {
+            "value": 1,
+            "text_key": "d1"
+          },
+          {
+            "value": 2,
+            "text_key": "d2"
+          },
+          {
+            "value": 3,
+            "text_key": "d3"
+          }
+        ],
+        "visible_when": {
+          "item": "cdisf7_yn",
+          "operator": "equals",
+          "value": 1
+        }
+      },
+      {
+        "id": "cdisf8_yn",
+        "text_key": "cdisf8",
+        "type": "multi",
+        "question_head": "yn_head",
+        "options": [
+          {
+            "value": 1,
+            "text_key": "yn_yes"
+          },
+          {
+            "value": 0,
+            "text_key": "yn_no"
+          }
+        ]
+      },
+      {
+        "id": "cdisf8_d",
+        "text_key": "cdisf8",
+        "type": "multi",
+        "question_head": "distress_head",
+        "options": [
+          {
+            "value": 0,
+            "text_key": "d0"
+          },
+          {
+            "value": 1,
+            "text_key": "d1"
+          },
+          {
+            "value": 2,
+            "text_key": "d2"
+          },
+          {
+            "value": 3,
+            "text_key": "d3"
+          }
+        ],
+        "visible_when": {
+          "item": "cdisf8_yn",
+          "operator": "equals",
+          "value": 1
+        }
+      },
+      {
+        "id": "cdisf9_yn",
+        "text_key": "cdisf9",
+        "type": "multi",
+        "question_head": "yn_head",
+        "options": [
+          {
+            "value": 1,
+            "text_key": "yn_yes"
+          },
+          {
+            "value": 0,
+            "text_key": "yn_no"
+          }
+        ]
+      },
+      {
+        "id": "cdisf9_d",
+        "text_key": "cdisf9",
+        "type": "multi",
+        "question_head": "distress_head",
+        "options": [
+          {
+            "value": 0,
+            "text_key": "d0"
+          },
+          {
+            "value": 1,
+            "text_key": "d1"
+          },
+          {
+            "value": 2,
+            "text_key": "d2"
+          },
+          {
+            "value": 3,
+            "text_key": "d3"
+          }
+        ],
+        "visible_when": {
+          "item": "cdisf9_yn",
+          "operator": "equals",
+          "value": 1
+        }
+      },
+      {
+        "id": "cdisf10_yn",
+        "text_key": "cdisf10",
+        "type": "multi",
+        "question_head": "yn_head",
+        "options": [
+          {
+            "value": 1,
+            "text_key": "yn_yes"
+          },
+          {
+            "value": 0,
+            "text_key": "yn_no"
+          }
+        ]
+      },
+      {
+        "id": "cdisf10_d",
+        "text_key": "cdisf10",
+        "type": "multi",
+        "question_head": "distress_head",
+        "options": [
+          {
+            "value": 0,
+            "text_key": "d0"
+          },
+          {
+            "value": 1,
+            "text_key": "d1"
+          },
+          {
+            "value": 2,
+            "text_key": "d2"
+          },
+          {
+            "value": 3,
+            "text_key": "d3"
+          }
+        ],
+        "visible_when": {
+          "item": "cdisf10_yn",
+          "operator": "equals",
+          "value": 1
+        }
+      },
+      {
+        "id": "cdisf11_yn",
+        "text_key": "cdisf11",
+        "type": "multi",
+        "question_head": "yn_head",
+        "options": [
+          {
+            "value": 1,
+            "text_key": "yn_yes"
+          },
+          {
+            "value": 0,
+            "text_key": "yn_no"
+          }
+        ]
+      },
+      {
+        "id": "cdisf11_d",
+        "text_key": "cdisf11",
+        "type": "multi",
+        "question_head": "distress_head",
+        "options": [
+          {
+            "value": 0,
+            "text_key": "d0"
+          },
+          {
+            "value": 1,
+            "text_key": "d1"
+          },
+          {
+            "value": 2,
+            "text_key": "d2"
+          },
+          {
+            "value": 3,
+            "text_key": "d3"
+          }
+        ],
+        "visible_when": {
+          "item": "cdisf11_yn",
+          "operator": "equals",
+          "value": 1
+        }
+      },
+      {
+        "id": "cdisf12_yn",
+        "text_key": "cdisf12",
+        "type": "multi",
+        "question_head": "yn_head",
+        "options": [
+          {
+            "value": 1,
+            "text_key": "yn_yes"
+          },
+          {
+            "value": 0,
+            "text_key": "yn_no"
+          }
+        ]
+      },
+      {
+        "id": "cdisf12_d",
+        "text_key": "cdisf12",
+        "type": "multi",
+        "question_head": "distress_head",
+        "options": [
+          {
+            "value": 0,
+            "text_key": "d0"
+          },
+          {
+            "value": 1,
+            "text_key": "d1"
+          },
+          {
+            "value": 2,
+            "text_key": "d2"
+          },
+          {
+            "value": 3,
+            "text_key": "d3"
+          }
+        ],
+        "visible_when": {
+          "item": "cdisf12_yn",
+          "operator": "equals",
+          "value": 1
+        }
+      }
+    ],
+    "scoring": {
+      "cardiac_distress": {
+        "name": "Cardiac distress",
+        "method": "sum_coded",
+        "items": [
+          "cdisf1_d",
+          "cdisf2_d",
+          "cdisf3_d",
+          "cdisf4_d",
+          "cdisf5_d",
+          "cdisf6_d",
+          "cdisf7_d",
+          "cdisf8_d",
+          "cdisf9_d",
+          "cdisf10_d",
+          "cdisf11_d",
+          "cdisf12_d"
+        ]
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "cdisf1": "觉得自己再也回不到从前",
+      "yn_head": "请选择「是」或「否」，说明您在过去 4 周里是否经历过这件事。",
+      "yn_yes": "是",
+      "yn_no": "否",
+      "distress_head": "过去 4 周里，这件事让您感到多大程度的困扰？",
+      "d0": "没有困扰",
+      "d1": "轻微困扰",
+      "d2": "中度困扰",
+      "d3": "严重困扰",
+      "cdisf2": "不知道自己将来会怎样",
+      "cdisf3": "感到孤独",
+      "cdisf4": "疏远他人",
+      "cdisf5": "平常承担的角色发生变化",
+      "cdisf6": "觉得生活缺乏目标或意义",
+      "cdisf7": "无法应对压力",
+      "cdisf8": "感到情绪疲惫",
+      "cdisf9": "难以集中注意力",
+      "cdisf10": "身体活动受到限制",
+      "cdisf11": "医务人员没有明确告诉我如何管理自己的心脏病",
+      "cdisf12": "想到死亡"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "cdisf",
+    "versionId": "cdisf-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=CDISF&repo=open"
+      },
+      {
+        "label": "CDI-SF 论文及正式表单",
+        "url": "https://doi.org/10.1186/s12872-023-03439-w"
+      },
+      {
+        "label": "澳大利亚心脏健康中心的施测版",
+        "url": "https://www.australianhearthealth.org.au/cdi-sf"
+      },
+      {
+        "label": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "outcome": {
+      "dimension": "cardiac_distress",
+      "label": "心脏病相关心理困扰",
+      "maximum": 36,
+      "method": "依原量表规则计算 12 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "scoreEmptyAsZero": true,
+      "minimum": 0
+    },
+    "additionalOutcomes": [],
+    "translationStatus": "unvalidated"
+  }
+}

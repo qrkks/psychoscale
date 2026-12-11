@@ -1,0 +1,114 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "冒名顶替现象简表",
+      "code": "IPSS3",
+      "abbreviation": "IPSS-3",
+      "citation": "Jansen, M. P. (2024). Impostor phenomenon short scale (IPSS-3): A novel measure to capture impostor feelings in large-scale and longitudinal surveys. Frontiers in Psychology, 15, 1358279. https://doi.org/10.3389/fpsyg.2024.1358279",
+      "license": "CC BY 4.0",
+      "license_explanation": "Published in Frontiers in Psychology under CC BY 4.0.",
+      "license_url": "https://doi.org/10.3389/fpsyg.2024.1358279",
+      "version": "1.0",
+      "url": "https://doi.org/10.3389/fpsyg.2024.1358279",
+      "domain": "Self & Coping"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 6,
+      "min": 1,
+      "max": 6,
+      "labels": [
+        "ipss_r1",
+        "ipss_r2",
+        "ipss_r3",
+        "ipss_r4",
+        "ipss_r5",
+        "ipss_r6"
+      ]
+    },
+    "dimensions": [
+      {
+        "id": "impostor",
+        "name": "Impostor Feelings",
+        "description": "Sum of 3 items (range 3–18). Higher = stronger impostor feelings."
+      }
+    ],
+    "items": [
+      {
+        "id": "ipss1",
+        "text_key": "ipss1",
+        "type": "likert"
+      },
+      {
+        "id": "ipss2",
+        "text_key": "ipss2",
+        "type": "likert"
+      },
+      {
+        "id": "ipss3",
+        "text_key": "ipss3",
+        "type": "likert"
+      }
+    ],
+    "scoring": {
+      "impostor": {
+        "method": "sum_coded",
+        "items": [
+          "ipss1",
+          "ipss2",
+          "ipss3"
+        ]
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "ipss1": "虽然我经常取得成功，但每次有人向我提出要求，我还是会怕自己再次失败。",
+      "ipss2": "有时我担心别人会发现我实际上缺少多少知识和技能。",
+      "ipss3": "尽管我已经取得不少成就，我还是常担心自己无法达到别人的期望。",
+      "ipss_r1": "完全不符合",
+      "ipss_r2": "大多不符合",
+      "ipss_r3": "不太符合",
+      "ipss_r4": "有点符合",
+      "ipss_r5": "大多符合",
+      "ipss_r6": "完全符合"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "ipss3",
+    "versionId": "ipss3-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=IPSS3&repo=open"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://doi.org/10.3389/fpsyg.2024.1358279"
+      }
+    ],
+    "outcome": {
+      "dimension": "impostor",
+      "label": "冒名顶替感",
+      "maximum": 18,
+      "method": "依原量表规则计算 3 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 3
+    },
+    "additionalOutcomes": [],
+    "translationStatus": "unvalidated"
+  }
+}

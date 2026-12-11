@@ -1,0 +1,491 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "code": "MAIA",
+      "name": "多維度內在感受覺察量表",
+      "abbreviation": "MAIA",
+      "citation": "Mehling, W. E., Price, C., Daubenmier, J. J., Acree, M., Bartmess, E., & Stewart, A. (2012). The Multidimensional Assessment of Interoceptive Awareness (MAIA). PLoS ONE, 7(11). https://doi.org/10.1371/journal.pone.0048230",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.1371/journal.pone.0048230",
+      "version": "1.0",
+      "domain": "Health"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-06-09",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. Traditional Chinese MAIA, translated by Mei-Ling Yeh and published by the UCSF Osher Center. The response instructions have been formatted for the web."
+    },
+    "likert_options": {
+      "points": 6,
+      "min": 0,
+      "max": 5,
+      "labels": [
+        "MAIA_r0",
+        null,
+        null,
+        null,
+        null,
+        "MAIA_r5"
+      ],
+      "question_head": "MAIA_head"
+    },
+    "dimensions": [
+      {
+        "id": "noticing",
+        "name": "Noticing",
+        "description": "Awareness of uncomfortable, comfortable, and neutral body sensations"
+      },
+      {
+        "id": "not_distracting",
+        "name": "Not-Distracting",
+        "description": "Tendency not to ignore or distract oneself from sensations of pain or discomfort"
+      },
+      {
+        "id": "not_worrying",
+        "name": "Not-Worrying",
+        "description": "Tendency not to worry or experience emotional distress with sensations of pain or discomfort"
+      },
+      {
+        "id": "attention_regulation",
+        "name": "Attention Regulation",
+        "description": "Ability to sustain and control attention to body sensations"
+      },
+      {
+        "id": "emotional_awareness",
+        "name": "Emotional Awareness",
+        "description": "Awareness of the connection between body sensations and emotional states"
+      },
+      {
+        "id": "self_regulation",
+        "name": "Self-Regulation",
+        "description": "Ability to regulate distress by attention to body sensations"
+      },
+      {
+        "id": "body_listening",
+        "name": "Body Listening",
+        "description": "Active listening to the body for insight"
+      },
+      {
+        "id": "trusting",
+        "name": "Trusting",
+        "description": "Experience of one's body as safe and trustworthy"
+      }
+    ],
+    "items": [
+      {
+        "id": "MAIA001",
+        "type": "likert",
+        "text_key": "MAIA001",
+        "dimension": "noticing"
+      },
+      {
+        "id": "MAIA002",
+        "type": "likert",
+        "text_key": "MAIA002",
+        "dimension": "noticing"
+      },
+      {
+        "id": "MAIA003",
+        "type": "likert",
+        "text_key": "MAIA003",
+        "dimension": "noticing"
+      },
+      {
+        "id": "MAIA004",
+        "type": "likert",
+        "text_key": "MAIA004",
+        "dimension": "noticing"
+      },
+      {
+        "id": "MAIA005",
+        "type": "likert",
+        "text_key": "MAIA005",
+        "dimension": "not_distracting"
+      },
+      {
+        "id": "MAIA006",
+        "type": "likert",
+        "text_key": "MAIA006",
+        "dimension": "not_distracting"
+      },
+      {
+        "id": "MAIA007",
+        "type": "likert",
+        "text_key": "MAIA007",
+        "dimension": "not_distracting"
+      },
+      {
+        "id": "MAIA008",
+        "type": "likert",
+        "text_key": "MAIA008",
+        "dimension": "not_worrying"
+      },
+      {
+        "id": "MAIA009",
+        "type": "likert",
+        "text_key": "MAIA009",
+        "dimension": "not_worrying"
+      },
+      {
+        "id": "MAIA010",
+        "type": "likert",
+        "text_key": "MAIA010",
+        "dimension": "not_worrying"
+      },
+      {
+        "id": "MAIA011",
+        "type": "likert",
+        "text_key": "MAIA011",
+        "dimension": "attention_regulation"
+      },
+      {
+        "id": "MAIA012",
+        "type": "likert",
+        "text_key": "MAIA012",
+        "dimension": "attention_regulation"
+      },
+      {
+        "id": "MAIA013",
+        "type": "likert",
+        "text_key": "MAIA013",
+        "dimension": "attention_regulation"
+      },
+      {
+        "id": "MAIA014",
+        "type": "likert",
+        "text_key": "MAIA014",
+        "dimension": "attention_regulation"
+      },
+      {
+        "id": "MAIA015",
+        "type": "likert",
+        "text_key": "MAIA015",
+        "dimension": "attention_regulation"
+      },
+      {
+        "id": "MAIA016",
+        "type": "likert",
+        "text_key": "MAIA016",
+        "dimension": "attention_regulation"
+      },
+      {
+        "id": "MAIA017",
+        "type": "likert",
+        "text_key": "MAIA017",
+        "dimension": "attention_regulation"
+      },
+      {
+        "id": "MAIA018",
+        "type": "likert",
+        "text_key": "MAIA018",
+        "dimension": "emotional_awareness"
+      },
+      {
+        "id": "MAIA019",
+        "type": "likert",
+        "text_key": "MAIA019",
+        "dimension": "emotional_awareness"
+      },
+      {
+        "id": "MAIA020",
+        "type": "likert",
+        "text_key": "MAIA020",
+        "dimension": "emotional_awareness"
+      },
+      {
+        "id": "MAIA021",
+        "type": "likert",
+        "text_key": "MAIA021",
+        "dimension": "emotional_awareness"
+      },
+      {
+        "id": "MAIA022",
+        "type": "likert",
+        "text_key": "MAIA022",
+        "dimension": "emotional_awareness"
+      },
+      {
+        "id": "MAIA023",
+        "type": "likert",
+        "text_key": "MAIA023",
+        "dimension": "self_regulation"
+      },
+      {
+        "id": "MAIA024",
+        "type": "likert",
+        "text_key": "MAIA024",
+        "dimension": "self_regulation"
+      },
+      {
+        "id": "MAIA025",
+        "type": "likert",
+        "text_key": "MAIA025",
+        "dimension": "self_regulation"
+      },
+      {
+        "id": "MAIA026",
+        "type": "likert",
+        "text_key": "MAIA026",
+        "dimension": "self_regulation"
+      },
+      {
+        "id": "MAIA027",
+        "type": "likert",
+        "text_key": "MAIA027",
+        "dimension": "body_listening"
+      },
+      {
+        "id": "MAIA028",
+        "type": "likert",
+        "text_key": "MAIA028",
+        "dimension": "body_listening"
+      },
+      {
+        "id": "MAIA029",
+        "type": "likert",
+        "text_key": "MAIA029",
+        "dimension": "body_listening"
+      },
+      {
+        "id": "MAIA030",
+        "type": "likert",
+        "text_key": "MAIA030",
+        "dimension": "trusting"
+      },
+      {
+        "id": "MAIA031",
+        "type": "likert",
+        "text_key": "MAIA031",
+        "dimension": "trusting"
+      },
+      {
+        "id": "MAIA032",
+        "type": "likert",
+        "text_key": "MAIA032",
+        "dimension": "trusting"
+      }
+    ],
+    "scoring": {
+      "noticing": {
+        "method": "mean_coded",
+        "items": {
+          "MAIA001": 1,
+          "MAIA002": 1,
+          "MAIA003": 1,
+          "MAIA004": 1
+        }
+      },
+      "not_distracting": {
+        "method": "mean_coded",
+        "items": {
+          "MAIA005": -1,
+          "MAIA006": -1,
+          "MAIA007": -1
+        }
+      },
+      "not_worrying": {
+        "method": "mean_coded",
+        "items": {
+          "MAIA008": -1,
+          "MAIA009": -1,
+          "MAIA010": 1
+        }
+      },
+      "attention_regulation": {
+        "method": "mean_coded",
+        "items": {
+          "MAIA011": 1,
+          "MAIA012": 1,
+          "MAIA013": 1,
+          "MAIA014": 1,
+          "MAIA015": 1,
+          "MAIA016": 1,
+          "MAIA017": 1
+        }
+      },
+      "emotional_awareness": {
+        "method": "mean_coded",
+        "items": {
+          "MAIA018": 1,
+          "MAIA019": 1,
+          "MAIA020": 1,
+          "MAIA021": 1,
+          "MAIA022": 1
+        }
+      },
+      "self_regulation": {
+        "method": "mean_coded",
+        "items": {
+          "MAIA023": 1,
+          "MAIA024": 1,
+          "MAIA025": 1,
+          "MAIA026": 1
+        }
+      },
+      "body_listening": {
+        "method": "mean_coded",
+        "items": {
+          "MAIA027": 1,
+          "MAIA028": 1,
+          "MAIA029": 1
+        }
+      },
+      "trusting": {
+        "method": "mean_coded",
+        "items": {
+          "MAIA030": 1,
+          "MAIA031": 1,
+          "MAIA032": 1
+        }
+      }
+    }
+  },
+  "translations": {
+    "zh-hant": {
+      "MAIA001": "當我緊張時，我注意到身體緊繃之處",
+      "MAIA002": "當我身體不舒服時，我注意到這個不舒服",
+      "MAIA003": "我會注意到身體舒服之處",
+      "MAIA004": "我會注意到自己呼吸的變化，例如變慢或變快",
+      "MAIA005": "直到嚴重了，我才會注意到身體的緊繃或不舒服",
+      "MAIA006": "我做其它的事來轉移不舒服的感覺",
+      "MAIA007": "當我感到疼痛或不舒服時，我試著去克服它",
+      "MAIA008": "當我感到身體疼痛時，我變得心煩意亂",
+      "MAIA009": "當我感到不舒服時，我便開始擔心有事情不對勁了",
+      "MAIA010": "我可以注意到身體不舒服的感覺，但不會擔心",
+      "MAIA011": "我可以專注於自己的呼吸，不因周遭發生的事情而分心",
+      "MAIA012": "即使身邊發生很多事，我也可以維持身體內在感受的覺察",
+      "MAIA013": "當我與人交談時，我可以注意到自己的姿勢",
+      "MAIA014": "即使我分心了，我還可以回復對自己身體的覺察",
+      "MAIA015": "我可以透過觀想自己身體，而重新凝聚注意力",
+      "MAIA016": "即使身體某部位疼痛或不舒服，我還可以維持對自己整體的覺察",
+      "MAIA017": "我能有意識地關注自己全部的身體",
+      "MAIA018": "當我生氣時，我注意到自己身體的變化",
+      "MAIA019": "當我生活出差錯時，我的身體可以感受得到",
+      "MAIA020": "經過平靜後，我注意到自己身體的感覺不一樣了",
+      "MAIA021": "當我覺得舒服時，我注意到自己的呼吸變得輕鬆平順",
+      "MAIA022": "當我覺得快樂或愉悅時，我注意到自己身體的變化",
+      "MAIA023": "當我覺得透不過氣時，我可以在心中找到寧靜",
+      "MAIA024": "當我在覺察自己身體時，我感到寧靜",
+      "MAIA025": "我可以用自己的呼吸來降低緊張",
+      "MAIA026": "當我陷入思緒之中，我可以透過關注身體或呼吸來冷靜自己的心智",
+      "MAIA027": "我傾聽來自身體有關自己情緒的訊息",
+      "MAIA028": "當心煩意亂時，我會花時間去探索自己身體的感受",
+      "MAIA029": "我傾聽自己身體告訴我該怎麼做",
+      "MAIA030": "我在自己身體裡感到自在",
+      "MAIA031": "我感覺自己身體是個安全的地方",
+      "MAIA032": "我相信自己身體的感覺",
+      "MAIA_head": "以下是有關內在感受覺察的問題，每個問題的選項為 0～5。請選擇最符合您感受的數字。",
+      "MAIA_r0": "從來沒有",
+      "MAIA_r5": "總是如此"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "maia",
+    "versionId": "maia-yeh-zh-hant",
+    "locale": "zh-hant",
+    "edition": "葉美玲繁體中文版（32 項）",
+    "rights": "采用 UCSF Osher Center 发布的 32 项繁体译本。原量表由 UCSF 开放使用。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "UCSF 繁体中文题本与计分",
+        "url": "https://osher.ucsf.edu/sites/osher.ucsf.edu/files/inline-files/MAIA_Chinese.pdf"
+      },
+      {
+        "label": "中文版验证研究",
+        "url": "https://osher.ucsf.edu/sites/osher.ucsf.edu/files/inline-files/MAIA_Chinese_Validation.pdf"
+      },
+      {
+        "label": "UCSF 量表使用条件",
+        "url": "https://osher.ucsf.edu/research/maia"
+      },
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=MAIA&repo=open"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "outcome": {
+      "dimension": "noticing",
+      "label": "注意力",
+      "maximum": 5,
+      "method": "依原量表规则计算 4 项的平均分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 0
+    },
+    "additionalOutcomes": [
+      {
+        "dimension": "not_distracting",
+        "label": "不分心",
+        "maximum": 5,
+        "method": "依原量表规则计算 3 项的平均分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      },
+      {
+        "dimension": "not_worrying",
+        "label": "不擔心",
+        "maximum": 5,
+        "method": "依原量表规则计算 3 项的平均分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      },
+      {
+        "dimension": "attention_regulation",
+        "label": "專注力調適",
+        "maximum": 5,
+        "method": "依原量表规则计算 7 项的平均分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      },
+      {
+        "dimension": "emotional_awareness",
+        "label": "情緒覺察",
+        "maximum": 5,
+        "method": "依原量表规则计算 5 项的平均分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      },
+      {
+        "dimension": "self_regulation",
+        "label": "自我調適",
+        "maximum": 5,
+        "method": "依原量表规则计算 4 项的平均分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      },
+      {
+        "dimension": "body_listening",
+        "label": "身體傾聽",
+        "maximum": 5,
+        "method": "依原量表规则计算 3 项的平均分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      },
+      {
+        "dimension": "trusting",
+        "label": "信任",
+        "maximum": 5,
+        "method": "依原量表规则计算 3 项的平均分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      }
+    ]
+  }
+}

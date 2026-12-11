@@ -1,0 +1,377 @@
+{
+  "definition": {
+    "dimensions": [
+      {
+        "abbreviation": "",
+        "description": "",
+        "enabled_param": null,
+        "id": "externalising",
+        "name": "Externalising Appraisals"
+      },
+      {
+        "abbreviation": "",
+        "description": "",
+        "enabled_param": null,
+        "id": "internalising",
+        "name": "Internalising Appraisals"
+      },
+      {
+        "abbreviation": "",
+        "description": "",
+        "enabled_param": null,
+        "id": "perceived_threat",
+        "name": "Perceived Threat"
+      },
+      {
+        "abbreviation": "",
+        "description": "",
+        "enabled_param": null,
+        "id": "outbursts",
+        "name": "Outbursts"
+      },
+      {
+        "abbreviation": "",
+        "description": "",
+        "enabled_param": null,
+        "id": "impact",
+        "name": "Impact on Functioning"
+      }
+    ],
+    "items": [
+      {
+        "dimension": "impact",
+        "id": "sfive1",
+        "text_key": "sfive1",
+        "type": "likert"
+      },
+      {
+        "dimension": "perceived_threat",
+        "id": "sfive2",
+        "text_key": "sfive2",
+        "type": "likert"
+      },
+      {
+        "dimension": "perceived_threat",
+        "id": "sfive3",
+        "text_key": "sfive3",
+        "type": "likert"
+      },
+      {
+        "dimension": "outbursts",
+        "id": "sfive4",
+        "text_key": "sfive4",
+        "type": "likert"
+      },
+      {
+        "dimension": "internalising",
+        "id": "sfive5",
+        "text_key": "sfive5",
+        "type": "likert"
+      },
+      {
+        "dimension": "externalising",
+        "id": "sfive6",
+        "text_key": "sfive6",
+        "type": "likert"
+      },
+      {
+        "dimension": "perceived_threat",
+        "id": "sfive7",
+        "text_key": "sfive7",
+        "type": "likert"
+      },
+      {
+        "dimension": "internalising",
+        "id": "sfive8",
+        "text_key": "sfive8",
+        "type": "likert"
+      },
+      {
+        "dimension": "impact",
+        "id": "sfive9",
+        "text_key": "sfive9",
+        "type": "likert"
+      },
+      {
+        "dimension": "perceived_threat",
+        "id": "sfive10",
+        "text_key": "sfive10",
+        "type": "likert"
+      },
+      {
+        "dimension": "perceived_threat",
+        "id": "sfive11",
+        "text_key": "sfive11",
+        "type": "likert"
+      },
+      {
+        "dimension": "internalising",
+        "id": "sfive12",
+        "text_key": "sfive12",
+        "type": "likert"
+      },
+      {
+        "dimension": "externalising",
+        "id": "sfive13",
+        "text_key": "sfive13",
+        "type": "likert"
+      },
+      {
+        "dimension": "impact",
+        "id": "sfive14",
+        "text_key": "sfive14",
+        "type": "likert"
+      },
+      {
+        "dimension": "impact",
+        "id": "sfive15",
+        "text_key": "sfive15",
+        "type": "likert"
+      },
+      {
+        "dimension": "externalising",
+        "id": "sfive16",
+        "text_key": "sfive16",
+        "type": "likert"
+      },
+      {
+        "dimension": "outbursts",
+        "id": "sfive17",
+        "text_key": "sfive17",
+        "type": "likert"
+      },
+      {
+        "dimension": "internalising",
+        "id": "sfive18",
+        "text_key": "sfive18",
+        "type": "likert"
+      },
+      {
+        "dimension": "internalising",
+        "id": "sfive19",
+        "text_key": "sfive19",
+        "type": "likert"
+      },
+      {
+        "dimension": "impact",
+        "id": "sfive20",
+        "text_key": "sfive20",
+        "type": "likert"
+      },
+      {
+        "dimension": "externalising",
+        "id": "sfive21",
+        "text_key": "sfive21",
+        "type": "likert"
+      },
+      {
+        "dimension": "outbursts",
+        "id": "sfive22",
+        "text_key": "sfive22",
+        "type": "likert"
+      },
+      {
+        "dimension": "outbursts",
+        "id": "sfive23",
+        "text_key": "sfive23",
+        "type": "likert"
+      },
+      {
+        "dimension": "outbursts",
+        "id": "sfive24",
+        "text_key": "sfive24",
+        "type": "likert"
+      },
+      {
+        "dimension": "externalising",
+        "id": "sfive25",
+        "text_key": "sfive25",
+        "type": "likert"
+      }
+    ],
+    "likert_options": {
+      "labels": [
+        "sfive_l0",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "sfive_l10"
+      ],
+      "max": 10,
+      "min": 0,
+      "points": 11,
+      "question_head": "sfive_head"
+    },
+    "scale_info": {
+      "abbreviation": "S-Five",
+      "citation": "Vitoratou, S., Uglik-Marucha, N., Hayes, C., & Sandhu, G. (2021). Listening to people with misophonia: Exploring the multiple dimensions of sound intolerance using a new psychometric tool, the S-Five, in a large sample of individuals identifying with the condition. Psych, 3(4), 664–678. https://doi.org/10.3390/psych3040041",
+      "code": "SFIVE",
+      "license": "CC BY 4.0",
+      "name": "S-Five 厌声量表",
+      "url": "https://doi.org/10.3390/psych3040041",
+      "version": "1.0",
+      "domain": "Mental Health"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "scoring": {
+      "externalising": {
+        "method": "sum_coded",
+        "items": [
+          "sfive13",
+          "sfive16",
+          "sfive21",
+          "sfive25",
+          "sfive6"
+        ]
+      },
+      "impact": {
+        "method": "sum_coded",
+        "items": [
+          "sfive1",
+          "sfive14",
+          "sfive15",
+          "sfive20",
+          "sfive9"
+        ]
+      },
+      "internalising": {
+        "method": "sum_coded",
+        "items": [
+          "sfive12",
+          "sfive18",
+          "sfive19",
+          "sfive5",
+          "sfive8"
+        ]
+      },
+      "outbursts": {
+        "method": "sum_coded",
+        "items": [
+          "sfive17",
+          "sfive22",
+          "sfive23",
+          "sfive24",
+          "sfive4"
+        ]
+      },
+      "perceived_threat": {
+        "method": "sum_coded",
+        "items": [
+          "sfive10",
+          "sfive11",
+          "sfive2",
+          "sfive3",
+          "sfive7"
+        ]
+      }
+    }
+  },
+  "osd_version": "1.0",
+  "translations": {
+    "zh-cn": {
+      "sfive1": "因为朋友发出的声音，我没有按自己希望的频率与他们见面。",
+      "sfive2": "如果无法避开某些声音，我害怕自己可能会慌乱，或感觉快要爆发。",
+      "sfive3": "如果无法避开某些声音，我会感到无助。",
+      "sfive4": "如果别人发出了我无法忍受的声音，我会用言语攻击对方。",
+      "sfive5": "因为自己对某些声音的反应，我看不起自己。",
+      "sfive6": "人应该尽力避免发出可能打扰别人的声音。",
+      "sfive7": "如果无法避免听到某些声音，我会感到焦虑。",
+      "sfive8": "我对某些声音的反应让我觉得，自己内心深处可能是个不讨人喜欢的人。",
+      "sfive9": "我对某些声音的感受或反应，最终会让我孤立，无法做日常的事。",
+      "sfive10": "有些声音会让我感到困扰。",
+      "sfive11": "如果无法远离某些声音，我会觉得自己被困住了。",
+      "sfive12": "因为自己对某些声音的反应，我觉得自己内心一定是个很愤怒的人。",
+      "sfive13": "即使不知道别人对声音敏感，人们也不该发出某些声音。",
+      "sfive14": "有些地方我想去却没有去，因为太担心那里的声音会怎样影响我。",
+      "sfive15": "我能想象，将来我会因为自己对声音的反应而无法做日常的事。",
+      "sfive16": "我对某些声音反应强烈，因为我受不了有些人如此自私、不体谅人或没礼貌。",
+      "sfive17": "某些声音会让我非常愤怒，以至于我会对人动手，让对方停下来。",
+      "sfive18": "我对某些声音的反应让我怀疑，自己内心深处是不是个坏人。",
+      "sfive19": "在对声音产生反应的那一刻，我不喜欢自己。",
+      "sfive20": "我对某些声音的反应限制了我的就业机会。",
+      "sfive21": "发出某些声音本身就是没礼貌，为此非常生气并不奇怪。",
+      "sfive22": "有时声音让我困扰到会动用暴力，试图让它停下来。",
+      "sfive23": "有些声音实在难以忍受，我会对人喊叫，让对方停下来。",
+      "sfive24": "因为忍受不了别人发出的声音，我害怕自己会做出攻击性或暴力的行为。",
+      "sfive25": "我会因为别人发出声音时不顾及他人而生气。",
+      "sfive_head": "请仔细阅读每条陈述，根据自己目前的想法、经历和反应，选择其符合程度。",
+      "sfive_l0": "完全不符合",
+      "sfive_l10": "完全符合"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "sfive",
+    "versionId": "sfive-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=SFIVE&repo=open"
+      }
+    ],
+    "outcome": {
+      "dimension": "externalising",
+      "label": "外归因评价",
+      "maximum": 50,
+      "method": "依原量表规则计算 5 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 0
+    },
+    "additionalOutcomes": [
+      {
+        "dimension": "impact",
+        "label": "功能影响",
+        "maximum": 50,
+        "method": "依原量表规则计算 5 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      },
+      {
+        "dimension": "internalising",
+        "label": "内归因评价",
+        "maximum": 50,
+        "method": "依原量表规则计算 5 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      },
+      {
+        "dimension": "outbursts",
+        "label": "情绪或行为爆发",
+        "maximum": 50,
+        "method": "依原量表规则计算 5 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      },
+      {
+        "dimension": "perceived_threat",
+        "label": "威胁感",
+        "maximum": 50,
+        "method": "依原量表规则计算 5 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      }
+    ],
+    "translationStatus": "unvalidated"
+  }
+}

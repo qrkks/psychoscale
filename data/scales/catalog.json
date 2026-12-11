@@ -119,6 +119,60 @@
     ]
   },
   {
+    "id": "ipip-50",
+    "code": "IPIP-50",
+    "versionId": "ipip-50-zh-hant",
+    "assessmentFile": "IPIP-50.osd",
+    "assessmentLocale": "zh-hant",
+    "name": "IPIP 大五人格量表（50 题）",
+    "instrumentTitle": "IPIP-50 大五人格自评",
+    "topic": "人格特质",
+    "description": "了解外向性、宜人性、尽责性、情绪稳定性和才智与想象力五项特质，分别查看各维度原始分。",
+    "population": "成人",
+    "itemCount": 50,
+    "status": "available",
+    "aliases": ["大五人格", "五大人格", "人格", "人格测试", "性格", "性格测试", "IPIP", "Big Five", "OCEAN"],
+    "sources": [
+      { "label": "IPIP 50 题正式题本", "url": "https://ipip.ori.org/new_ipip-50-item-scale.htm" },
+      { "label": "IPIP 繁体中文译本", "url": "https://ipip.ori.org/ChineseAB5CFactorMarkers.htm" }
+    ],
+    "evidence": [
+      {
+        "title": "IPIP 对繁体中文译本及验证工作的说明",
+        "citation": "Sih-Ci Jhu · International Personality Item Pool",
+        "description": "IPIP 收录了该译本，记录了正反向翻译流程和在台湾样本中的信效度检验。",
+        "url": "https://ipip.ori.org/newItemTranslations.htm"
+      }
+    ]
+  },
+  {
+    "id": "ipip-neo-120",
+    "code": "IPIP-NEO-120",
+    "versionId": "ipip-neo-120-zh-cn",
+    "assessmentFile": "IPIP-NEO-120.osd",
+    "assessmentLocale": "zh-cn",
+    "name": "IPIP-NEO 大五人格量表（120 题）",
+    "instrumentTitle": "IPIP-NEO-120 大五人格自评",
+    "topic": "人格特质",
+    "description": "了解神经质、外向性、开放性、宜人性和尽责性五个维度，并查看每个维度下的六个分面原始分。",
+    "population": "成人",
+    "itemCount": 120,
+    "status": "available",
+    "aliases": ["大五人格", "五大人格", "人格", "人格测试", "性格", "性格测试", "人格分面", "IPIP", "Big Five", "OCEAN"],
+    "sources": [
+      { "label": "原始量表论文", "url": "https://doi.org/10.1016/j.jrp.2014.05.003" },
+      { "label": "IPIP 简体中文译本", "url": "https://ipip.ori.org/Mandarin%20translation%20of%20IPIP-NEO-120.htm" }
+    ],
+    "evidence": [
+      {
+        "title": "简体中文版的信度与效度资料",
+        "citation": "Xu 等 · International Personality Item Pool",
+        "description": "IPIP 公布了五个维度的内部一致性和与另一份大五人格量表的相关。部分四题分面的内部一致性偏低。",
+        "url": "https://ipip.ori.org/ChineseIPIP-120reliability.htm"
+      }
+    ]
+  },
+  {
     "id": "sci-sc",
     "code": "SCI-SC",
     "versionId": "sci-sc-8-zh-cn",

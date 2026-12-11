@@ -1,0 +1,339 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "老年抑郁量表简表",
+      "code": "GDS15",
+      "abbreviation": "GDS-15",
+      "citation": "Yesavage, J. A., Brink, T. L., Rose, T. L., Lum, O., Huang, V., Adey, M., & Leirer, V. O. (1982). Development and validation of a geriatric depression screening scale: A preliminary report. Journal of Psychiatric Research, 17(1), 37-49. https://doi.org/10.1016/0022-3956(82)90033-4 / Sheikh, J. I., & Yesavage, J. A. (1986). Geriatric Depression Scale (GDS): Recent evidence and development of a shorter version. Clinical Gerontologist, 5(1-2), 165-173. https://doi.org/10.1300/J018v05n01_09",
+      "license": "Public Domain",
+      "license_explanation": "The official GDS page at Stanford (maintained by Dr. Yesavage) states: 'The original scale is in the public domain due to it being partly the result of Federal support.' Development was supported by the U.S. Department of Veterans Affairs / VA Palo Alto Health Care System.",
+      "license_url": "https://web.stanford.edu/~yesavage/GDS.html",
+      "version": "1.0",
+      "url": "https://web.stanford.edu/~yesavage/GDS.html",
+      "domain": "Mental Health"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. Uses the standard Australian Chinese GDS-15 from the National Ageing Research Institute, as listed by Yesavage. The online form displays a raw score."
+    },
+    "dimensions": [
+      {
+        "id": "depression",
+        "name": "Depression"
+      }
+    ],
+    "items": [
+      {
+        "id": "week_instructions",
+        "type": "inst",
+        "text_key": "week_inst"
+      },
+      {
+        "id": "gds1",
+        "text_key": "gds1",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "yes",
+            "value": 0
+          },
+          {
+            "text_key": "no",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "gds2",
+        "text_key": "gds2",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "yes",
+            "value": 1
+          },
+          {
+            "text_key": "no",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "id": "gds3",
+        "text_key": "gds3",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "yes",
+            "value": 1
+          },
+          {
+            "text_key": "no",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "id": "gds4",
+        "text_key": "gds4",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "yes",
+            "value": 1
+          },
+          {
+            "text_key": "no",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "id": "gds5",
+        "text_key": "gds5",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "yes",
+            "value": 0
+          },
+          {
+            "text_key": "no",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "gds6",
+        "text_key": "gds6",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "yes",
+            "value": 1
+          },
+          {
+            "text_key": "no",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "id": "gds7",
+        "text_key": "gds7",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "yes",
+            "value": 0
+          },
+          {
+            "text_key": "no",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "gds8",
+        "text_key": "gds8",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "yes",
+            "value": 1
+          },
+          {
+            "text_key": "no",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "id": "gds9",
+        "text_key": "gds9",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "yes",
+            "value": 1
+          },
+          {
+            "text_key": "no",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "id": "gds10",
+        "text_key": "gds10",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "yes",
+            "value": 1
+          },
+          {
+            "text_key": "no",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "id": "gds11",
+        "text_key": "gds11",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "yes",
+            "value": 0
+          },
+          {
+            "text_key": "no",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "gds12",
+        "text_key": "gds12",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "yes",
+            "value": 1
+          },
+          {
+            "text_key": "no",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "id": "gds13",
+        "text_key": "gds13",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "yes",
+            "value": 0
+          },
+          {
+            "text_key": "no",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "gds14",
+        "text_key": "gds14",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "yes",
+            "value": 1
+          },
+          {
+            "text_key": "no",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "id": "gds15",
+        "text_key": "gds15",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "yes",
+            "value": 1
+          },
+          {
+            "text_key": "no",
+            "value": 0
+          }
+        ]
+      }
+    ],
+    "scoring": {
+      "depression": {
+        "method": "sum_coded",
+        "items": [
+          "gds1",
+          "gds2",
+          "gds3",
+          "gds4",
+          "gds5",
+          "gds6",
+          "gds7",
+          "gds8",
+          "gds9",
+          "gds10",
+          "gds11",
+          "gds12",
+          "gds13",
+          "gds14",
+          "gds15"
+        ]
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "week_inst": "请根据您过去一周的感受作答。",
+      "gds1": "你对自己的生活基本上满意吗？",
+      "yes": "是",
+      "no": "否",
+      "gds2": "你是否已放弃了自己的很多活动和兴趣？",
+      "gds3": "你是否觉得生活空虚？",
+      "gds4": "你是否常常感到无聊？",
+      "gds5": "你是否常常感到精神不错，精神还可以？",
+      "gds6": "你是否害怕会有不好的事情发生在你身上呢？",
+      "gds7": "你大部分时间心情还可以吗？",
+      "gds8": "你是否经常觉得无助？",
+      "gds9": "你是否宁愿留在家里，而不外出并做些新的事呢？",
+      "gds10": "你是否觉得你的记忆力比多数人差？",
+      "gds11": "你是否觉得活着真好，活着还不错？",
+      "gds12": "你是否觉得自己现在很没用呢？",
+      "gds13": "你是否感到精力充足，精力足够应付日常的生活？",
+      "gds14": "你是否觉得自己的处境没有希望？",
+      "gds15": "你是否觉得多数人都比你活得好吗？"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "gds15",
+    "versionId": "gds15-nari-zh-cn",
+    "locale": "zh-cn",
+    "edition": "NARI 标准 GDS-15 简体中文版",
+    "rights": "采用斯坦福 GDS 资料页刊载的 NARI 标准 15 项译本，保留来源及译本署名。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "NARI 标准 GDS-15 中文题本",
+        "url": "https://web.stanford.edu/~yesavage/Australian%20Chinese.pdf"
+      },
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=GDS15&repo=open"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://web.stanford.edu/~yesavage/GDS.html"
+      }
+    ],
+    "outcome": {
+      "dimension": "depression",
+      "label": "老年抑郁量表总分",
+      "maximum": 15,
+      "method": "依原量表规则计算 15 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 0
+    },
+    "additionalOutcomes": []
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "CAGE 饮酒问题筛查问卷",
+      "code": "CAGE",
+      "abbreviation": "CAGE",
+      "citation": "Ewing, J. A. (1984). Detecting alcoholism: The CAGE questionnaire. JAMA, 252(14), 1905–1907. https://doi.org/10.1001/jama.1984.03350140051025",
+      "license": "Public Domain",
+      "license_explanation": "Believed to be in the public domain. Ewing (1984), the original author, encourages widespread use. See also: https://camcops.readthedocs.io/en/latest/tasks/cage.html",
+      "license_url": "https://camcops.readthedocs.io/en/latest/tasks/cage.html",
+      "version": "1.0",
+      "url": "https://doi.org/10.1001/jama.1984.03350140051025",
+      "domain": "Substance Use"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. Licence verified against Iowa HHS screening resources. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "dimensions": [
+      {
+        "id": "total",
+        "name": "CAGE Total",
+        "description": "Sum of 4 yes/no items (0–4). Score ≥2 suggests problem drinking."
+      }
+    ],
+    "items": [
+      {
+        "id": "cage_inst",
+        "text_key": "cage_inst",
+        "type": "inst"
+      },
+      {
+        "id": "cage1",
+        "text_key": "cage1",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "yes",
+            "value": 1
+          },
+          {
+            "text_key": "no",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "id": "cage2",
+        "text_key": "cage2",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "yes",
+            "value": 1
+          },
+          {
+            "text_key": "no",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "id": "cage3",
+        "text_key": "cage3",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "yes",
+            "value": 1
+          },
+          {
+            "text_key": "no",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "id": "cage4",
+        "text_key": "cage4",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "yes",
+            "value": 1
+          },
+          {
+            "text_key": "no",
+            "value": 0
+          }
+        ]
+      }
+    ],
+    "scoring": {
+      "total": {
+        "method": "sum_coded",
+        "items": [
+          "cage1",
+          "cage2",
+          "cage3",
+          "cage4"
+        ]
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "cage_inst": "请回答下面四个问题。",
+      "cage1": "您是否曾觉得自己应该少喝一点酒？",
+      "yes": "是",
+      "no": "否",
+      "cage2": "别人批评您喝酒时，您是否觉得恼火？",
+      "cage3": "您是否曾因喝酒而感到难受或内疚？",
+      "cage4": "您是否曾在早上起床后先喝酒，以缓解紧张或宿醉？"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "cage",
+    "versionId": "cage-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "Iowa HHS 许可说明",
+        "url": "https://hhs.iowa.gov/media/14859/download?inline=#page=20"
+      },
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=CAGE&repo=open"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://camcops.readthedocs.io/en/latest/tasks/cage.html"
+      }
+    ],
+    "outcome": {
+      "dimension": "total",
+      "label": "CAGE 总分",
+      "maximum": 4,
+      "method": "依原量表规则计算 4 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 0
+    },
+    "additionalOutcomes": [],
+    "translationStatus": "unvalidated"
+  }
+}

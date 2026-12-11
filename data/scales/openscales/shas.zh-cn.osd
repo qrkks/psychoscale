@@ -1,0 +1,147 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "code": "SHAS",
+      "name": "家园依恋简表",
+      "abbreviation": "SHAS",
+      "citation": "Nartova-Bochaver, S., Reznichenko, S., Bardadymov, V., Khachaturova, M., Yerofeyeva, V., Khachatryan, N., Kryazh, I., Kamble, S., & Zulkarnain, Z. (2022). Measurement invariance of the short home attachment scale: A cross-cultural study. Frontiers in Psychology, 13. https://doi.org/10.3389/fpsyg.2022.834421",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.3389/fpsyg.2022.834421",
+      "version": "1.0",
+      "domain": "Well-being"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-06-09",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 7,
+      "min": 1,
+      "max": 7,
+      "labels": [
+        "SHAS_r1",
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SHAS_r7"
+      ],
+      "question_head": "SHAS_head"
+    },
+    "dimensions": [
+      {
+        "id": "SHAS",
+        "name": "Home Attachment",
+        "description": "Overall emotional attachment to one's home"
+      }
+    ],
+    "items": [
+      {
+        "id": "SHAS001",
+        "type": "likert",
+        "text_key": "SHAS001",
+        "dimension": "SHAS"
+      },
+      {
+        "id": "SHAS002",
+        "type": "likert",
+        "text_key": "SHAS002",
+        "dimension": "SHAS"
+      },
+      {
+        "id": "SHAS003",
+        "type": "likert",
+        "text_key": "SHAS003",
+        "dimension": "SHAS"
+      },
+      {
+        "id": "SHAS004",
+        "type": "likert",
+        "text_key": "SHAS004",
+        "dimension": "SHAS"
+      },
+      {
+        "id": "SHAS005",
+        "type": "likert",
+        "text_key": "SHAS005",
+        "dimension": "SHAS"
+      },
+      {
+        "id": "SHAS006",
+        "type": "likert",
+        "text_key": "SHAS006",
+        "dimension": "SHAS"
+      },
+      {
+        "id": "SHAS007",
+        "type": "likert",
+        "text_key": "SHAS007",
+        "dimension": "SHAS"
+      }
+    ],
+    "scoring": {
+      "SHAS": {
+        "method": "mean_coded",
+        "items": {
+          "SHAS001": 1,
+          "SHAS002": 1,
+          "SHAS003": 1,
+          "SHAS004": 1,
+          "SHAS005": 1,
+          "SHAS006": 1,
+          "SHAS007": 1
+        }
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "SHAS001": "对我喜欢做的事情而言，家是最好的地方。",
+      "SHAS002": "家对我来说真的是个很特别的地方。",
+      "SHAS003": "没有别的地方能和我的家相比。",
+      "SHAS004": "我对自己的家有很强的认同感。",
+      "SHAS005": "待在家中比去任何其他地方都更让我满足。",
+      "SHAS006": "我非常依恋我的家。",
+      "SHAS007": "我愿意全心投入，把家经营好。",
+      "SHAS_head": "请根据自己的感受和经历，选择对每条陈述的同意程度。",
+      "SHAS_r1": "非常不同意",
+      "SHAS_r7": "非常同意"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "shas",
+    "versionId": "shas-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=SHAS&repo=open"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "outcome": {
+      "dimension": "SHAS",
+      "label": "家园依恋",
+      "maximum": 7,
+      "method": "依原量表规则计算 7 项的平均分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 1
+    },
+    "additionalOutcomes": [],
+    "translationStatus": "unvalidated"
+  }
+}

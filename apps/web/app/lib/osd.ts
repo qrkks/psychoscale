@@ -21,6 +21,7 @@ interface Item {
   id: string
   type: 'likert' | 'multi' | 'number' | 'short' | 'long' | 'inst' | 'section'
   text_key?: string
+  required?: boolean
   title_key?: string
   question_head?: string
   visible_when?: Condition
@@ -48,6 +49,9 @@ export interface Outcome {
   interpretations: Record<string, Interpretation>
   defaultInterpretation?: Interpretation
   showBands?: boolean
+  parentDimension?: string
+  scoreEmptyAsZero?: boolean
+  omitIfUnanswered?: boolean
 }
 
 interface Rule {
@@ -73,6 +77,7 @@ export interface OsdBundle {
     scaleId: string
     versionId: string
     locale: string
+    translationStatus?: 'unvalidated'
     edition: string
     rights: string
     allowRedistribution?: boolean
@@ -150,7 +155,14 @@ export function parseOsd(raw: string): OsdBundle {
   }
 
   const scored = new Map(definition.items.map(item => [item.id, item]))
-  if ([meta.outcome, ...(meta.additionalOutcomes ?? [])].some(outcome => !definition.scoring[outcome.dimension])) {
+  const outcomes = [meta.outcome, ...(meta.additionalOutcomes ?? [])]
+  const primaryDimensions = new Set(outcomes.filter(outcome => !outcome.parentDimension).map(outcome => outcome.dimension))
+  if (outcomes.some(outcome => {
+    const rule = definition.scoring[outcome.dimension]
+    return !rule || (outcome.scoreEmptyAsZero && rule.method !== 'sum_coded') ||
+      (outcome.omitIfUnanswered && rule.method !== 'mean_coded') ||
+      (outcome.parentDimension && !primaryDimensions.has(outcome.parentDimension))
+  })) {
     throw new Error('结果页引用的计分维度不存在')
   }
   for (const rule of Object.values(definition.scoring)) {
@@ -237,7 +249,8 @@ export function getPresentation(bundle: OsdBundle, answers: Answers) {
     }
   }
   const questions = visible.filter(item => item.type !== 'section' && item.type !== 'inst')
-  return { visible, questions, activeAnswers, missing: questions.filter(item => activeAnswers[item.id] === undefined) }
+  return { visible, questions, activeAnswers, missing: questions.filter(item =>
+    item.required !== false && !Object.hasOwn(activeAnswers, item.id)) }
 }
 
 function scoreOutcome(bundle: OsdBundle, activeAnswers: Answers, outcome: Outcome) {
@@ -255,7 +268,7 @@ function scoreOutcome(bundle: OsdBundle, activeAnswers: Answers, outcome: Outcom
       scores.push(value)
     }
   }
-  if (!scores.length) return null
+  if (!scores.length && !outcome.scoreEmptyAsZero) return null
 
   const sum = scores.reduce((total, value) => total + value, 0)
   const raw = rule.method === 'mean_coded' ? sum / scores.length : sum
@@ -279,6 +292,7 @@ export function getAssessmentResults(bundle: OsdBundle, answers: Answers) {
   const results = []
   for (const entry of [outcome, ...additionalOutcomes]) {
     const score = scoreOutcome(bundle, activeAnswers, entry)
+    if (!score && entry.omitIfUnanswered) continue
     if (!score) return null
     results.push({ outcome: entry, score })
   }

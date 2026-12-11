@@ -1,0 +1,171 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "快速饮酒问题筛查测验",
+      "code": "FAST",
+      "abbreviation": "FAST",
+      "citation": "Hodgson, R., Alwyn, T., John, B., Thom, B., & Smith, A. (2002). The FAST Alcohol Screening Test. Alcohol and Alcoholism, 37(1), 61–66. https://pubmed.ncbi.nlm.nih.gov/11825859/",
+      "license": "Open Government Licence v3.0",
+      "license_explanation": "Believed to be in the public domain. Made freely available with encouragement to copy by the UK NHS Health Development Agency, NICE, and Public Health England. See CamCOPS IP documentation: https://camcops.readthedocs.io/en/latest/tasks/fast.html",
+      "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "version": "1.0",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11825859/",
+      "domain": "Substance Use"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. Updated to the published UK two-stage form and its achievable score range (0–14). PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 5,
+      "min": 0,
+      "max": 4,
+      "labels": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ]
+    },
+    "dimensions": [
+      {
+        "id": "total",
+        "name": "Total",
+        "description": "Sum of all 4 items (0–16). FAST-positive if ≥3."
+      }
+    ],
+    "items": [
+      {
+        "id": "fast_inst",
+        "text_key": "fast_inst",
+        "type": "inst"
+      },
+      {
+        "id": "q1",
+        "text_key": "q1",
+        "type": "likert"
+      },
+      {
+        "id": "q3",
+        "text_key": "q3",
+        "type": "likert",
+        "visible_when": {
+          "item": "q1",
+          "operator": "in",
+          "value": [
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "id": "q2",
+        "text_key": "q2",
+        "type": "likert",
+        "visible_when": {
+          "item": "q1",
+          "operator": "in",
+          "value": [
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "id": "q4",
+        "text_key": "q4",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "q4_opt0",
+            "value": 0
+          },
+          {
+            "text_key": "q4_opt2",
+            "value": 2
+          },
+          {
+            "text_key": "q4_opt4",
+            "value": 4
+          }
+        ],
+        "visible_when": {
+          "item": "q1",
+          "operator": "in",
+          "value": [
+            1,
+            2
+          ]
+        }
+      }
+    ],
+    "scoring": {
+      "total": {
+        "name": "FAST score",
+        "method": "sum_coded",
+        "items": [
+          "q1",
+          "q3",
+          "q2",
+          "q4"
+        ]
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "fast_inst": "请按英国酒精单位作答。1 个英国酒精单位等于 10 毫升纯酒精。",
+      "q1": "过去一年里，您有多频繁在一次饮酒中喝了至少 6 个英国酒精单位（女性）或 8 个英国酒精单位（男性）？",
+      "q3": "过去一年里，您有多频繁因喝酒而没有完成平时应做的事？",
+      "q2": "过去一年里，您有多频繁因喝酒而记不起前一晚发生的事？",
+      "q4": "亲友、医生或其他医务人员是否曾担心您的饮酒情况，或建议您少喝一些？",
+      "q4_opt0": "没有",
+      "q4_opt2": "有，但不在过去一年内",
+      "q4_opt4": "有，在过去一年内",
+      "r0": "从未",
+      "r1": "不到每月一次",
+      "r2": "每月一次",
+      "r3": "每周一次",
+      "r4": "每天或几乎每天"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "fast",
+    "versionId": "fast-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=FAST&repo=open"
+      },
+      {
+        "label": "英国公共卫生部门 FAST 题本与跳题计分",
+        "url": "https://www.gov.uk/government/publications/alcohol-use-screening-tests"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+      }
+    ],
+    "outcome": {
+      "dimension": "total",
+      "label": "FAST 总分",
+      "maximum": 14,
+      "method": "依原量表规则计算 4 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 0
+    },
+    "additionalOutcomes": [],
+    "translationStatus": "unvalidated"
+  }
+}

@@ -1,0 +1,623 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "RAND 哮喘生活质量题库",
+      "code": "RAND-IAQL",
+      "abbreviation": "RAND-IAQL",
+      "citation": "Hays, R.D., Leake, B.D., Sherbourne, C.D., Coons, S.J., Spritzer, K.L., & Bjorner, J.B. (2012). Development of a measure of asthma-specific quality of life. Quality of Life Research, 21(7), 1103–1113.",
+      "license": "Public Domain",
+      "version": "1.0",
+      "url": "https://www.rand.org/health-care/surveys_tools/iaql.html",
+      "domain": "Health",
+      "license_explanation": "RAND Corporation places their health survey instruments in the public domain.",
+      "license_url": "https://www.rand.org/health-care/surveys_tools/iaql.html"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 5,
+      "min": 0,
+      "max": 4,
+      "labels": [
+        "iaql_r0",
+        "iaql_r1",
+        "iaql_r2",
+        "iaql_r3",
+        "iaql_r4"
+      ],
+      "question_head": "iaql_head_a"
+    },
+    "response_scales": {
+      "freq": {
+        "name": "Frequency (Never–Almost Always)",
+        "points": 5,
+        "min": 0,
+        "max": 4,
+        "labels": [
+          "iaql_f0",
+          "iaql_f1",
+          "iaql_f2",
+          "iaql_f3",
+          "iaql_f4"
+        ],
+        "question_head": "iaql_head_a"
+      }
+    },
+    "dimensions": [
+      {
+        "id": "asthma_qol",
+        "name": "Asthma Quality of Life",
+        "description": "Unidimensional measure of asthma-specific quality of life. Sum of all 65 items (range 0–260). IRT T-score conversion available from RAND."
+      }
+    ],
+    "items": [
+      {
+        "id": "iaql_inst",
+        "text_key": "iaql_inst",
+        "type": "inst"
+      },
+      {
+        "id": "iaql1",
+        "text_key": "iaql1",
+        "type": "likert"
+      },
+      {
+        "id": "iaql2",
+        "text_key": "iaql2",
+        "type": "likert"
+      },
+      {
+        "id": "iaql3",
+        "text_key": "iaql3",
+        "type": "likert"
+      },
+      {
+        "id": "iaql4",
+        "text_key": "iaql4",
+        "type": "likert"
+      },
+      {
+        "id": "iaql5",
+        "text_key": "iaql5",
+        "type": "likert"
+      },
+      {
+        "id": "iaql6",
+        "text_key": "iaql6",
+        "type": "likert"
+      },
+      {
+        "id": "iaql7",
+        "text_key": "iaql7",
+        "type": "likert"
+      },
+      {
+        "id": "iaql8",
+        "text_key": "iaql8",
+        "type": "likert"
+      },
+      {
+        "id": "iaql9",
+        "text_key": "iaql9",
+        "type": "likert"
+      },
+      {
+        "id": "iaql10",
+        "text_key": "iaql10",
+        "type": "likert"
+      },
+      {
+        "id": "iaql11",
+        "text_key": "iaql11",
+        "type": "likert"
+      },
+      {
+        "id": "iaql12",
+        "text_key": "iaql12",
+        "type": "likert"
+      },
+      {
+        "id": "iaql13",
+        "text_key": "iaql13",
+        "type": "likert"
+      },
+      {
+        "id": "iaql14",
+        "text_key": "iaql14",
+        "type": "likert"
+      },
+      {
+        "id": "iaql15",
+        "text_key": "iaql15",
+        "type": "likert"
+      },
+      {
+        "id": "iaql16",
+        "text_key": "iaql16",
+        "type": "likert"
+      },
+      {
+        "id": "iaql17",
+        "text_key": "iaql17",
+        "type": "likert"
+      },
+      {
+        "id": "iaql18",
+        "text_key": "iaql18",
+        "type": "likert"
+      },
+      {
+        "id": "iaql19",
+        "text_key": "iaql19",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql20",
+        "text_key": "iaql20",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql21",
+        "text_key": "iaql21",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql22",
+        "text_key": "iaql22",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql23",
+        "text_key": "iaql23",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql24",
+        "text_key": "iaql24",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql25",
+        "text_key": "iaql25",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql26",
+        "text_key": "iaql26",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql27",
+        "text_key": "iaql27",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql28",
+        "text_key": "iaql28",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql29",
+        "text_key": "iaql29",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql30",
+        "text_key": "iaql30",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql31",
+        "text_key": "iaql31",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql32",
+        "text_key": "iaql32",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql33",
+        "text_key": "iaql33",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql34",
+        "text_key": "iaql34",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql35",
+        "text_key": "iaql35",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql36",
+        "text_key": "iaql36",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql37",
+        "text_key": "iaql37",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql38",
+        "text_key": "iaql38",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql39",
+        "text_key": "iaql39",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql40",
+        "text_key": "iaql40",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql41",
+        "text_key": "iaql41",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql42",
+        "text_key": "iaql42",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql43",
+        "text_key": "iaql43",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql44",
+        "text_key": "iaql44",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql45",
+        "text_key": "iaql45",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql46",
+        "text_key": "iaql46",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql47",
+        "text_key": "iaql47",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql48",
+        "text_key": "iaql48",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql49",
+        "text_key": "iaql49",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql50",
+        "text_key": "iaql50",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql51",
+        "text_key": "iaql51",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql52",
+        "text_key": "iaql52",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql53",
+        "text_key": "iaql53",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql54",
+        "text_key": "iaql54",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql55",
+        "text_key": "iaql55",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql56",
+        "text_key": "iaql56",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql57",
+        "text_key": "iaql57",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql58",
+        "text_key": "iaql58",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql59",
+        "text_key": "iaql59",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql60",
+        "text_key": "iaql60",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql61",
+        "text_key": "iaql61",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql62",
+        "text_key": "iaql62",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql63",
+        "text_key": "iaql63",
+        "type": "likert",
+        "response_scale": "freq"
+      },
+      {
+        "id": "iaql64",
+        "text_key": "iaql64",
+        "type": "likert",
+        "response_scale": "freq"
+      },
+      {
+        "id": "iaql65",
+        "text_key": "iaql65",
+        "type": "likert",
+        "response_scale": "freq"
+      }
+    ],
+    "scoring": {
+      "asthma_qol": {
+        "method": "sum_coded",
+        "items": [
+          "iaql1",
+          "iaql2",
+          "iaql3",
+          "iaql4",
+          "iaql5",
+          "iaql6",
+          "iaql7",
+          "iaql8",
+          "iaql9",
+          "iaql10",
+          "iaql11",
+          "iaql12",
+          "iaql13",
+          "iaql14",
+          "iaql15",
+          "iaql16",
+          "iaql17",
+          "iaql18",
+          "iaql19",
+          "iaql20",
+          "iaql21",
+          "iaql22",
+          "iaql23",
+          "iaql24",
+          "iaql25",
+          "iaql26",
+          "iaql27",
+          "iaql28",
+          "iaql29",
+          "iaql30",
+          "iaql31",
+          "iaql32",
+          "iaql33",
+          "iaql34",
+          "iaql35",
+          "iaql36",
+          "iaql37",
+          "iaql38",
+          "iaql39",
+          "iaql40",
+          "iaql41",
+          "iaql42",
+          "iaql43",
+          "iaql44",
+          "iaql45",
+          "iaql46",
+          "iaql47",
+          "iaql48",
+          "iaql49",
+          "iaql50",
+          "iaql51",
+          "iaql52",
+          "iaql53",
+          "iaql54",
+          "iaql55",
+          "iaql56",
+          "iaql57",
+          "iaql58",
+          "iaql59",
+          "iaql60",
+          "iaql61",
+          "iaql62",
+          "iaql63",
+          "iaql64",
+          "iaql65"
+        ]
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "iaql_inst": "以下陈述涉及哮喘对您生活质量的影响。请为每条选择最符合哮喘实际影响的答案。",
+      "iaql1": "我觉得自己各方面都受到了限制。",
+      "iaql2": "能做的事受到限制，这让我困扰。",
+      "iaql3": "我不得不把做事的时间缩短，比我希望的短。",
+      "iaql4": "我没能做完自己想做的所有事情。",
+      "iaql5": "我因为不得不采用与没有哮喘的人不同的方式做事，而感到挫败。",
+      "iaql6": "我很难做自己喜欢做的事。",
+      "iaql7": "我担心到陌生地方时会哮喘发作。",
+      "iaql8": "不得不一直留意可能诱发哮喘的因素，让我困扰。",
+      "iaql9": "我没能做自己在工作、学校或家里需要做的事情。",
+      "iaql10": "我在工作、学校或家里都因此受到困扰。",
+      "iaql11": "我减少了自己喜欢的活动。",
+      "iaql12": "我得小心选择做什么。",
+      "iaql13": "我害怕进行身体活动。",
+      "iaql14": "连日常活动都让我觉得很吃力。",
+      "iaql15": "不得不避开某些场合或地点，让我觉得困扰。",
+      "iaql16": "我得作很多安排，确保吸入器一直放在随手可用的地方。",
+      "iaql17": "不得不提前安排让我感到困扰。",
+      "iaql18": "我觉得自己和别人不一样。",
+      "iaql19": "做任何事前都要先想它会不会影响哮喘，这让我困扰。",
+      "iaql_head_b": "在过去 4 周里……",
+      "iaql20": "哮喘给我与家人、朋友、伴侣或同事的关系带来了压力。",
+      "iaql21": "哮喘影响了我的恋爱关系。",
+      "iaql22": "因为哮喘，我与他人相处的快乐减少了。",
+      "iaql23": "当别人在做可能诱发我哮喘的事时，我很难开口提醒他们。",
+      "iaql24": "别人不理解我的哮喘，这让我挫败。",
+      "iaql25": "我觉得自己因为哮喘错过了和别人一起做事的机会。",
+      "iaql26": "我发现自己因哮喘而不得不向别人找借口。",
+      "iaql27": "我避开了可能因哮喘而尴尬的场合。",
+      "iaql28": "别人以为我的哮喘症状是感冒症状，这让我困扰。",
+      "iaql29": "哮喘发作时，我感到害怕。",
+      "iaql30": "我无法摆脱哮喘，也无法把它治好，这让我挫败。",
+      "iaql31": "我对每天要用哮喘药感到担忧。",
+      "iaql32": "不知道哮喘什么时候会加重，这让我困扰。",
+      "iaql33": "我不得不担心会诱发哮喘的因素。",
+      "iaql34": "我心里惦记着自己的哮喘。",
+      "iaql35": "我觉得哮喘在控制我的生活。",
+      "iaql36": "我担心用久了以后身体会对哮喘药产生耐受。",
+      "iaql37": "因为治疗哮喘的费用，我不得不作出一些妥协。",
+      "iaql38": "我为使用哮喘药的利弊而纠结。",
+      "iaql39": "我觉得自己因为哮喘无法享受生活。",
+      "iaql40": "我觉得哮喘妨碍我实现自己的人生目标。",
+      "iaql41": "因为亲友家里有可能诱发哮喘的因素，我不能去拜访他们，这让我困扰。",
+      "iaql42": "哮喘影响了我的社交生活。",
+      "iaql43": "我的哮喘让我的亲友感到困扰。",
+      "iaql44": "为了避开哮喘诱因，我与家人、朋友、伴侣或同事的关系出现了一些问题。",
+      "iaql45": "我担心在别人面前哮喘发作。",
+      "iaql46": "我担心因哮喘发作而死亡。",
+      "iaql47": "我担心哮喘对健康的长期影响。",
+      "iaql48": "哮喘对我生活的影响大于我愿意承认的程度。",
+      "iaql49": "因为哮喘，我不能提前作计划，这让我挫败。",
+      "iaql50": "我觉得自己控制不了哮喘。",
+      "iaql51": "管理哮喘花了我很多精力。",
+      "iaql52": "我控制不了身边会诱发哮喘的事物，这让我挫败。",
+      "iaql53": "我担心自己在有哮喘的情况下再患感冒。",
+      "iaql54": "我担心需要用吸入器时，吸入器不在身边。",
+      "iaql55": "我觉得随时带着吸入器很烦。",
+      "iaql56": "我担心哮喘药用得太多。",
+      "iaql57": "我觉得自己依赖哮喘药。",
+      "iaql58": "不得不确保手头有足够的哮喘药，让我觉得很烦。",
+      "iaql59": "我担心哮喘药将来会让我的健康变差。",
+      "iaql60": "使用哮喘药后身体的感受让我困扰。",
+      "iaql61": "因为哮喘，我很难睡个好觉。",
+      "iaql62": "哮喘让我不能拥有一些想要的东西（例如宠物、地毯、香水等）。",
+      "iaql63": "我感到焦虑。",
+      "iaql64": "我感到烦躁。",
+      "iaql65": "我感到无助。",
+      "iaql_head_a": "在过去 4 周里，因为我的哮喘……",
+      "iaql_r0": "完全没有",
+      "iaql_r1": "一点",
+      "iaql_r2": "有些",
+      "iaql_r3": "相当多",
+      "iaql_r4": "非常多",
+      "iaql_f0": "从不",
+      "iaql_f1": "几乎从不",
+      "iaql_f2": "有时",
+      "iaql_f3": "经常",
+      "iaql_f4": "几乎总是"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "rand-iaql",
+    "versionId": "rand-iaql-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=RAND-IAQL&repo=open"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://www.rand.org/health-care/surveys_tools/iaql.html"
+      }
+    ],
+    "outcome": {
+      "dimension": "asthma_qol",
+      "label": "哮喘相关生活质量分数",
+      "maximum": 260,
+      "method": "依原量表规则计算 65 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 0
+    },
+    "additionalOutcomes": [],
+    "translationStatus": "unvalidated"
+  }
+}

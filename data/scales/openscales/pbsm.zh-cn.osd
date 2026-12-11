@@ -1,0 +1,221 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "大麻使用保护性行为策略量表",
+      "code": "PBSM",
+      "abbreviation": "PBSM-17",
+      "citation": "Pedersen, E. R., Huang, W., Dvorak, R. D., Prince, M. A., Hummer, J. F., & (The Marijuana Outcomes Study Team). (2017). The Protective Behavioral Strategies for Marijuana Scale: Further examination using item response theory. Psychology of Addictive Behaviors, 31(5), 548–559. https://doi.org/10.1037/adb0000271",
+      "license": "Public Domain",
+      "version": "1.0",
+      "url": "https://www.rand.org/health/surveys/pbsm.html",
+      "domain": "Health",
+      "license_explanation": "RAND Corporation places their health survey instruments in the public domain. RAND explicitly states these instruments are available for use without permission or fee.",
+      "license_url": "https://www.rand.org/health-care/surveys_tools.html"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 6,
+      "min": 1,
+      "max": 6,
+      "labels": [
+        "pbsm_r1",
+        "pbsm_r2",
+        "pbsm_r3",
+        "pbsm_r4",
+        "pbsm_r5",
+        "pbsm_r6"
+      ],
+      "question_head": "pbsm_question_head"
+    },
+    "dimensions": [
+      {
+        "id": "total",
+        "name": "Total PBSM",
+        "abbreviation": "TOT",
+        "description": "Sum of all 17 items (range 17–102). Higher scores indicate more frequent use of protective behavioral strategies. Can be converted to IRT-scaled T-scores (M=50, SD=10) via the transform table."
+      }
+    ],
+    "items": [
+      {
+        "id": "pbsm_inst",
+        "text_key": "pbsm_inst",
+        "type": "inst"
+      },
+      {
+        "id": "pbsm1",
+        "text_key": "pbsm1",
+        "type": "likert"
+      },
+      {
+        "id": "pbsm2",
+        "text_key": "pbsm2",
+        "type": "likert"
+      },
+      {
+        "id": "pbsm3",
+        "text_key": "pbsm3",
+        "type": "likert"
+      },
+      {
+        "id": "pbsm4",
+        "text_key": "pbsm4",
+        "type": "likert"
+      },
+      {
+        "id": "pbsm5",
+        "text_key": "pbsm5",
+        "type": "likert"
+      },
+      {
+        "id": "pbsm6",
+        "text_key": "pbsm6",
+        "type": "likert"
+      },
+      {
+        "id": "pbsm7",
+        "text_key": "pbsm7",
+        "type": "likert"
+      },
+      {
+        "id": "pbsm8",
+        "text_key": "pbsm8",
+        "type": "likert"
+      },
+      {
+        "id": "pbsm9",
+        "text_key": "pbsm9",
+        "type": "likert"
+      },
+      {
+        "id": "pbsm10",
+        "text_key": "pbsm10",
+        "type": "likert"
+      },
+      {
+        "id": "pbsm11",
+        "text_key": "pbsm11",
+        "type": "likert"
+      },
+      {
+        "id": "pbsm12",
+        "text_key": "pbsm12",
+        "type": "likert"
+      },
+      {
+        "id": "pbsm13",
+        "text_key": "pbsm13",
+        "type": "likert"
+      },
+      {
+        "id": "pbsm14",
+        "text_key": "pbsm14",
+        "type": "likert"
+      },
+      {
+        "id": "pbsm15",
+        "text_key": "pbsm15",
+        "type": "likert"
+      },
+      {
+        "id": "pbsm16",
+        "text_key": "pbsm16",
+        "type": "likert"
+      },
+      {
+        "id": "pbsm17",
+        "text_key": "pbsm17",
+        "type": "likert"
+      }
+    ],
+    "scoring": {
+      "total": {
+        "method": "sum_coded",
+        "items": [
+          "pbsm1",
+          "pbsm2",
+          "pbsm3",
+          "pbsm4",
+          "pbsm5",
+          "pbsm6",
+          "pbsm7",
+          "pbsm8",
+          "pbsm9",
+          "pbsm10",
+          "pbsm11",
+          "pbsm12",
+          "pbsm13",
+          "pbsm14",
+          "pbsm15",
+          "pbsm16",
+          "pbsm17"
+        ]
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "pbsm_inst": "以下问题询问您使用大麻时可能采取的一些策略。请选择自己采取每种做法的频率。",
+      "pbsm1": "只在信任的同伴身边使用大麻",
+      "pbsm2": "与家人相处时避免使用大麻",
+      "pbsm3": "上班或上学之前避免使用大麻",
+      "pbsm4": "避免以使用大麻应对悲伤、抑郁之类的情绪",
+      "pbsm5": "只在周末使用",
+      "pbsm6": "只从自己信任的渠道购买大麻",
+      "pbsm7": "避免习惯性使用大麻（每天或每周多次）",
+      "pbsm8": "先用少量，等看看自己的感受再决定是否再用",
+      "pbsm9": "避免把大麻与其他药物或物质混用",
+      "pbsm10": "避免在公共场所使用大麻",
+      "pbsm11": "如果觉得用得太频繁，就隔一段时间暂停使用",
+      "pbsm12": "一次少买一些大麻，好让自己少吸一些",
+      "pbsm13": "为自己设定吸入次数的上限，例如共享一支时，达到限度后就传给别人",
+      "pbsm14": "避免让自己醉得比预想更厉害的使用方式（如大型水烟壶、Volcano 雾化器或含大麻的食品等）",
+      "pbsm15": "在一天或一个晚上只使用一次",
+      "pbsm16": "限制一次吸食的大麻用量",
+      "pbsm17": "锻炼、徒步等身体活动前避免使用大麻",
+      "pbsm_question_head": "请选择您使用大麻时采取以下做法的频率。",
+      "pbsm_r1": "从不",
+      "pbsm_r2": "很少",
+      "pbsm_r3": "偶尔",
+      "pbsm_r4": "有时",
+      "pbsm_r5": "通常",
+      "pbsm_r6": "总是"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "pbsm",
+    "versionId": "pbsm-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=PBSM&repo=open"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://www.rand.org/health-care/surveys_tools.html"
+      }
+    ],
+    "outcome": {
+      "dimension": "total",
+      "label": "保护性行为策略总分",
+      "maximum": 102,
+      "method": "依原量表规则计算 17 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 17
+    },
+    "additionalOutcomes": [],
+    "translationStatus": "unvalidated"
+  }
+}

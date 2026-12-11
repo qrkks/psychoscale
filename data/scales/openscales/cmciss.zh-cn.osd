@@ -1,0 +1,267 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "应对机制与压力情境应对问卷",
+      "code": "CMCISS",
+      "abbreviation": "CMCISS",
+      "citation": "Quansah, F., Ankomah, F., Hagan, J. E. Jr., Srem-Sai, M., Frimpong, J. B., Sambah, F., & Schack, T. (2022). Development and validation of an inventory for stressful situations in university students involving coping mechanisms: An interesting cultural mix in Ghana. Psych, 4(2), 173–186. https://doi.org/10.3390/psych4020015",
+      "license": "CC BY 4.0",
+      "version": "1.0",
+      "url": "https://doi.org/10.3390/psych4020015",
+      "domain": "Self & Coping"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 4,
+      "min": 1,
+      "max": 4,
+      "labels": [
+        "cmciss_l1",
+        "cmciss_l2",
+        "cmciss_l3",
+        "cmciss_l4"
+      ],
+      "question_head": "cmciss_head"
+    },
+    "dimensions": [
+      {
+        "id": "active_coping",
+        "name": "Active Coping"
+      },
+      {
+        "id": "religious_coping",
+        "name": "Religious Coping"
+      },
+      {
+        "id": "behaviour_disengagement",
+        "name": "Behaviour Disengagement"
+      },
+      {
+        "id": "emotional_support",
+        "name": "Emotional Support"
+      }
+    ],
+    "items": [
+      {
+        "id": "cmciss1",
+        "text_key": "cmciss1",
+        "type": "likert",
+        "dimension": "active_coping"
+      },
+      {
+        "id": "cmciss2",
+        "text_key": "cmciss2",
+        "type": "likert",
+        "dimension": "active_coping"
+      },
+      {
+        "id": "cmciss3",
+        "text_key": "cmciss3",
+        "type": "likert",
+        "dimension": "active_coping"
+      },
+      {
+        "id": "cmciss4",
+        "text_key": "cmciss4",
+        "type": "likert",
+        "dimension": "active_coping"
+      },
+      {
+        "id": "cmciss5",
+        "text_key": "cmciss5",
+        "type": "likert",
+        "dimension": "religious_coping"
+      },
+      {
+        "id": "cmciss6",
+        "text_key": "cmciss6",
+        "type": "likert",
+        "dimension": "religious_coping"
+      },
+      {
+        "id": "cmciss7",
+        "text_key": "cmciss7",
+        "type": "likert",
+        "dimension": "religious_coping"
+      },
+      {
+        "id": "cmciss8",
+        "text_key": "cmciss8",
+        "type": "likert",
+        "dimension": "religious_coping"
+      },
+      {
+        "id": "cmciss9",
+        "text_key": "cmciss9",
+        "type": "likert",
+        "dimension": "behaviour_disengagement"
+      },
+      {
+        "id": "cmciss10",
+        "text_key": "cmciss10",
+        "type": "likert",
+        "dimension": "behaviour_disengagement"
+      },
+      {
+        "id": "cmciss11",
+        "text_key": "cmciss11",
+        "type": "likert",
+        "dimension": "behaviour_disengagement"
+      },
+      {
+        "id": "cmciss12",
+        "text_key": "cmciss12",
+        "type": "likert",
+        "dimension": "behaviour_disengagement"
+      },
+      {
+        "id": "cmciss13",
+        "text_key": "cmciss13",
+        "type": "likert",
+        "dimension": "emotional_support"
+      },
+      {
+        "id": "cmciss14",
+        "text_key": "cmciss14",
+        "type": "likert",
+        "dimension": "emotional_support"
+      },
+      {
+        "id": "cmciss15",
+        "text_key": "cmciss15",
+        "type": "likert",
+        "dimension": "emotional_support"
+      },
+      {
+        "id": "cmciss16",
+        "text_key": "cmciss16",
+        "type": "likert",
+        "dimension": "emotional_support"
+      }
+    ],
+    "scoring": {
+      "active_coping": {
+        "method": "sum_coded",
+        "items": [
+          "cmciss1",
+          "cmciss2",
+          "cmciss3",
+          "cmciss4"
+        ]
+      },
+      "religious_coping": {
+        "method": "sum_coded",
+        "items": [
+          "cmciss5",
+          "cmciss6",
+          "cmciss7",
+          "cmciss8"
+        ]
+      },
+      "behaviour_disengagement": {
+        "method": "sum_coded",
+        "items": [
+          "cmciss9",
+          "cmciss10",
+          "cmciss11",
+          "cmciss12"
+        ]
+      },
+      "emotional_support": {
+        "method": "sum_coded",
+        "items": [
+          "cmciss13",
+          "cmciss14",
+          "cmciss15",
+          "cmciss16"
+        ]
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "cmciss1": "我集中精力做点什么来处理它。",
+      "cmciss2": "我采取额外行动，试图解决问题。",
+      "cmciss3": "我采取直接行动来绕开压力源。",
+      "cmciss4": "我一步一步去做必须做的事。",
+      "cmciss5": "我信赖自己的神明或信仰对象。",
+      "cmciss6": "我向自己的信仰对象寻求帮助。",
+      "cmciss7": "我试图从自己的信仰对象那里获得安慰。",
+      "cmciss8": "我比平时更常祈求神明保护自己。",
+      "cmciss9": "我承认自己无法处理压力源，于是停止尝试。",
+      "cmciss10": "由于这个压力源，我干脆不再努力达到原来的目标。",
+      "cmciss11": "我不再尝试处理这个压力源。",
+      "cmciss12": "我减少了解决这件事所投入的努力。",
+      "cmciss13": "我会和别人谈自己对这个压力源的感受。",
+      "cmciss14": "应对这个压力源时，我会试着从亲友那里得到情感支持。",
+      "cmciss15": "我从别人那里得到同情和理解，以减轻自己对压力源的恐惧。",
+      "cmciss16": "我学着与这个压力源共处。",
+      "cmciss_head": "在面对有压力的处境时，您在多大程度上采用以下应对办法？",
+      "cmciss_l1": "从未采用",
+      "cmciss_l2": "略微或中等程度采用",
+      "cmciss_l3": "较多采用",
+      "cmciss_l4": "很大程度上采用"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "cmciss",
+    "versionId": "cmciss-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=CMCISS&repo=open"
+      }
+    ],
+    "outcome": {
+      "dimension": "active_coping",
+      "label": "积极应对",
+      "maximum": 16,
+      "method": "依原量表规则计算 4 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 4
+    },
+    "additionalOutcomes": [
+      {
+        "dimension": "religious_coping",
+        "label": "宗教应对",
+        "maximum": 16,
+        "method": "依原量表规则计算 4 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 4
+      },
+      {
+        "dimension": "behaviour_disengagement",
+        "label": "行为脱离",
+        "maximum": 16,
+        "method": "依原量表规则计算 4 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 4
+      },
+      {
+        "dimension": "emotional_support",
+        "label": "情感支持",
+        "maximum": 16,
+        "method": "依原量表规则计算 4 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 4
+      }
+    ],
+    "translationStatus": "unvalidated"
+  }
+}

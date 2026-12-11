@@ -1,0 +1,280 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "code": "AppRoVE-Voices",
+      "name": "应对听到的声音的反应方式问卷",
+      "abbreviation": "AppRoVE-Voices",
+      "citation": "Hayward, M., Schlier, B., Strauss, C., Rammou, A., & Lincoln, T. (2026). AppRoVE. Assertive (vs. Passive or Provoking) Responding to Voice-hearing Experiences [Verfahrensdokumentation, Fragebogenversionen AppRoVE-Voices und AppRoVE-Social]. In Leibniz-Institut für Psychologie (ZPID) (Hrsg.), Open Test Archive. Trier: ZPID. https://doi.org/10.23668/psycharchives.22178",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "license_explanation": "Licensed CC BY-SA 4.0 via the ZPID Open Test Archive (Leibniz Institute for Psychology). Free to use, share, and adapt with attribution; derivatives must be shared alike. The authors request notification of use via the feedback form. Cite the documentation (https://doi.org/10.23668/psycharchives.22178).",
+      "url": "https://www.testarchiv.eu/en/test/9010007",
+      "version": "1.0",
+      "domain": "Mental Health"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-06-24",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "notes": "AppRoVE voices form (Hayward et al., 2026). 11-point Likert 0-10 (disagree completely 0 - agree completely 10) with an N/A option in the original (left blank / missing here). Three subscales scored as the MEAN of their items (per the documentation, psycharchives.22179): Assertive Relating = items 4,5,7,9,12; Aggressive Relating = items 1,3,6,8,11; Submissive/Passive Relating = items 2,10,13,14,15. No reverse coding (the three styles are distinct constructs). The companion form is the other AppRoVE scale (same 15 items, different referent). PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. The online form treats a skipped item as not applicable. Subscale means use available answers; an entirely skipped subscale has no score. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 11,
+      "min": 0,
+      "labels": [
+        "approve_voices_r0",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "approve_voices_r10"
+      ],
+      "question_head": "approve_voices_inst"
+    },
+    "dimensions": [
+      {
+        "id": "assertive",
+        "name": "Assertive Relating",
+        "description": "Mean of items 4, 5, 7, 9, 12. Range 0-10."
+      },
+      {
+        "id": "aggressive",
+        "name": "Aggressive Relating",
+        "description": "Mean of items 1, 3, 6, 8, 11. Range 0-10."
+      },
+      {
+        "id": "passive",
+        "name": "Submissive/Passive Relating",
+        "description": "Mean of items 2, 10, 13, 14, 15. Range 0-10."
+      }
+    ],
+    "items": [
+      {
+        "id": "approve_voices01",
+        "type": "likert",
+        "text_key": "approve_voices01",
+        "dimension": "aggressive",
+        "required": false
+      },
+      {
+        "id": "approve_voices02",
+        "type": "likert",
+        "text_key": "approve_voices02",
+        "dimension": "passive",
+        "required": false
+      },
+      {
+        "id": "approve_voices03",
+        "type": "likert",
+        "text_key": "approve_voices03",
+        "dimension": "aggressive",
+        "required": false
+      },
+      {
+        "id": "approve_voices04",
+        "type": "likert",
+        "text_key": "approve_voices04",
+        "dimension": "assertive",
+        "required": false
+      },
+      {
+        "id": "approve_voices05",
+        "type": "likert",
+        "text_key": "approve_voices05",
+        "dimension": "assertive",
+        "required": false
+      },
+      {
+        "id": "approve_voices06",
+        "type": "likert",
+        "text_key": "approve_voices06",
+        "dimension": "aggressive",
+        "required": false
+      },
+      {
+        "id": "approve_voices07",
+        "type": "likert",
+        "text_key": "approve_voices07",
+        "dimension": "assertive",
+        "required": false
+      },
+      {
+        "id": "approve_voices08",
+        "type": "likert",
+        "text_key": "approve_voices08",
+        "dimension": "aggressive",
+        "required": false
+      },
+      {
+        "id": "approve_voices09",
+        "type": "likert",
+        "text_key": "approve_voices09",
+        "dimension": "assertive",
+        "required": false
+      },
+      {
+        "id": "approve_voices10",
+        "type": "likert",
+        "text_key": "approve_voices10",
+        "dimension": "passive",
+        "required": false
+      },
+      {
+        "id": "approve_voices11",
+        "type": "likert",
+        "text_key": "approve_voices11",
+        "dimension": "aggressive",
+        "required": false
+      },
+      {
+        "id": "approve_voices12",
+        "type": "likert",
+        "text_key": "approve_voices12",
+        "dimension": "assertive",
+        "required": false
+      },
+      {
+        "id": "approve_voices13",
+        "type": "likert",
+        "text_key": "approve_voices13",
+        "dimension": "passive",
+        "required": false
+      },
+      {
+        "id": "approve_voices14",
+        "type": "likert",
+        "text_key": "approve_voices14",
+        "dimension": "passive",
+        "required": false
+      },
+      {
+        "id": "approve_voices15",
+        "type": "likert",
+        "text_key": "approve_voices15",
+        "dimension": "passive",
+        "required": false
+      }
+    ],
+    "scoring": {
+      "assertive": {
+        "method": "mean_coded",
+        "items": {
+          "approve_voices04": 1,
+          "approve_voices05": 1,
+          "approve_voices07": 1,
+          "approve_voices09": 1,
+          "approve_voices12": 1
+        }
+      },
+      "aggressive": {
+        "method": "mean_coded",
+        "items": {
+          "approve_voices01": 1,
+          "approve_voices03": 1,
+          "approve_voices06": 1,
+          "approve_voices08": 1,
+          "approve_voices11": 1
+        }
+      },
+      "passive": {
+        "method": "mean_coded",
+        "items": {
+          "approve_voices02": 1,
+          "approve_voices10": 1,
+          "approve_voices13": 1,
+          "approve_voices14": 1,
+          "approve_voices15": 1
+        }
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "approve_voices01": "叫对方闭嘴",
+      "approve_voices02": "让步",
+      "approve_voices03": "大声喊叫、尖叫",
+      "approve_voices04": "听听对方在说什么，同时也表明自己的看法",
+      "approve_voices05": "为自己发声",
+      "approve_voices06": "对着对方骂脏话",
+      "approve_voices07": "如果对方第一次没听我说，我会重申自己的看法",
+      "approve_voices08": "对着对方叫喊",
+      "approve_voices09": "陈述并捍卫自己的看法",
+      "approve_voices10": "发现自己任由对方摆布",
+      "approve_voices11": "冲对方大喊",
+      "approve_voices12": "让对方知道我现在想清静一会儿",
+      "approve_voices13": "让对方压制我",
+      "approve_voices14": "即使觉得对方说得不对，也告诉自己对方是对的",
+      "approve_voices15": "按对方的要求去做",
+      "approve_voices_inst": "请用 0 至 10 分评价您通常如何回应听到的声音。0 表示完全不同意，10 表示完全同意。某项与您无关时，可以跳过。当听到的声音让您为难时（例如对您不好），我通常会：",
+      "approve_voices_r0": "完全不同意",
+      "approve_voices_r10": "完全同意"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "approve-voices",
+    "versionId": "approve-voices-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=AppRoVE-Voices&repo=open"
+      },
+      {
+        "label": "AppRoVE 正式题本与 CC BY-SA 4.0 许可",
+        "url": "https://doi.org/10.23668/psycharchives.22178"
+      },
+      {
+        "label": "AppRoVE 验证论文和缺失题计分",
+        "url": "https://doi.org/10.1016/j.schres.2020.03.003"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "outcome": {
+      "dimension": "assertive",
+      "label": "坚定表达",
+      "maximum": 10,
+      "method": "依原量表规则计算 5 项的平均分。",
+      "showBands": false,
+      "interpretations": {},
+      "omitIfUnanswered": true,
+      "minimum": 0
+    },
+    "additionalOutcomes": [
+      {
+        "dimension": "aggressive",
+        "label": "攻击性应对",
+        "maximum": 10,
+        "method": "依原量表规则计算 5 项的平均分。",
+        "showBands": false,
+        "interpretations": {},
+        "omitIfUnanswered": true,
+        "minimum": 0
+      },
+      {
+        "dimension": "passive",
+        "label": "顺从或被动应对",
+        "maximum": 10,
+        "method": "依原量表规则计算 5 项的平均分。",
+        "showBands": false,
+        "interpretations": {},
+        "omitIfUnanswered": true,
+        "minimum": 0
+      }
+    ],
+    "translationStatus": "unvalidated"
+  }
+}

@@ -1,0 +1,1115 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "IPIP-NEO-120 Personality Inventory",
+      "code": "IPIP-NEO-120",
+      "version": "1.0",
+      "license": "Public domain (IPIP)",
+      "license_url": "https://ipip.ori.org/newPermission.htm",
+      "url": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+      "citation": "Johnson, J. A. (2014). Measuring thirty facets of the Five Factor Model with a 120-item public domain inventory: Development of the IPIP-NEO-120. Journal of Research in Personality, 51, 78–89. https://doi.org/10.1016/j.jrp.2014.05.003"
+    },
+    "implementation": {
+      "author": "PsychoScale",
+      "notes": "Uses the published Mandarin form order and Johnson’s official 30-facet key. Results use raw domain and facet sums."
+    },
+    "likert_options": {
+      "points": 5,
+      "min": 1,
+      "max": 5,
+      "labels": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5"
+      ]
+    },
+    "dimensions": [
+      {"id": "neuroticism", "name": "Neuroticism"},
+      {"id": "extraversion", "name": "Extraversion"},
+      {"id": "openness", "name": "Openness to experience"},
+      {"id": "agreeableness", "name": "Agreeableness"},
+      {"id": "conscientiousness", "name": "Conscientiousness"},
+      {"id": "n1", "name": "Anxiety"},
+      {"id": "n2", "name": "Anger"},
+      {"id": "n3", "name": "Depression"},
+      {"id": "n4", "name": "Self-Consciousness"},
+      {"id": "n5", "name": "Immoderation"},
+      {"id": "n6", "name": "Vulnerability"},
+      {"id": "e1", "name": "Friendliness"},
+      {"id": "e2", "name": "Gregariousness"},
+      {"id": "e3", "name": "Assertiveness"},
+      {"id": "e4", "name": "Activity Level"},
+      {"id": "e5", "name": "Excitement-Seeking"},
+      {"id": "e6", "name": "Cheerfulness"},
+      {"id": "o1", "name": "Imagination"},
+      {"id": "o2", "name": "Artistic Interests"},
+      {"id": "o3", "name": "Emotionality"},
+      {"id": "o4", "name": "Adventurousness"},
+      {"id": "o5", "name": "Intellect"},
+      {"id": "o6", "name": "Liberalism"},
+      {"id": "a1", "name": "Trust"},
+      {"id": "a2", "name": "Morality"},
+      {"id": "a3", "name": "Altruism"},
+      {"id": "a4", "name": "Cooperation"},
+      {"id": "a5", "name": "Modesty"},
+      {"id": "a6", "name": "Sympathy"},
+      {"id": "c1", "name": "Self-Efficacy"},
+      {"id": "c2", "name": "Orderliness"},
+      {"id": "c3", "name": "Dutifulness"},
+      {"id": "c4", "name": "Achievement-Striving"},
+      {"id": "c5", "name": "Self-Discipline"},
+      {"id": "c6", "name": "Cautiousness"}
+    ],
+    "items": [
+      {"id": "instructions", "type": "inst", "text_key": "instructions"},
+      {"id": "neo1", "type": "likert", "dimension": "n1", "text_key": "neo1"},
+      {"id": "neo2", "type": "likert", "dimension": "e1", "text_key": "neo2"},
+      {"id": "neo3", "type": "likert", "dimension": "o1", "text_key": "neo3"},
+      {"id": "neo4", "type": "likert", "dimension": "a1", "text_key": "neo4"},
+      {"id": "neo5", "type": "likert", "dimension": "c1", "text_key": "neo5"},
+      {"id": "neo6", "type": "likert", "dimension": "n2", "text_key": "neo6"},
+      {"id": "neo7", "type": "likert", "dimension": "e2", "text_key": "neo7"},
+      {"id": "neo8", "type": "likert", "dimension": "o2", "text_key": "neo8"},
+      {"id": "neo9", "type": "likert", "dimension": "a2", "text_key": "neo9"},
+      {"id": "neo10", "type": "likert", "dimension": "c2", "text_key": "neo10"},
+      {"id": "neo11", "type": "likert", "dimension": "n3", "text_key": "neo11"},
+      {"id": "neo12", "type": "likert", "dimension": "e3", "text_key": "neo12"},
+      {"id": "neo13", "type": "likert", "dimension": "o3", "text_key": "neo13"},
+      {"id": "neo14", "type": "likert", "dimension": "a3", "text_key": "neo14"},
+      {"id": "neo15", "type": "likert", "dimension": "c3", "text_key": "neo15"},
+      {"id": "neo16", "type": "likert", "dimension": "n4", "text_key": "neo16"},
+      {"id": "neo17", "type": "likert", "dimension": "e4", "text_key": "neo17"},
+      {"id": "neo18", "type": "likert", "dimension": "o4", "text_key": "neo18"},
+      {"id": "neo19", "type": "likert", "dimension": "a4", "text_key": "neo19"},
+      {"id": "neo20", "type": "likert", "dimension": "c4", "text_key": "neo20"},
+      {"id": "neo21", "type": "likert", "dimension": "n5", "text_key": "neo21"},
+      {"id": "neo22", "type": "likert", "dimension": "e5", "text_key": "neo22"},
+      {"id": "neo23", "type": "likert", "dimension": "o5", "text_key": "neo23"},
+      {"id": "neo24", "type": "likert", "dimension": "a5", "text_key": "neo24"},
+      {"id": "neo25", "type": "likert", "dimension": "c5", "text_key": "neo25"},
+      {"id": "neo26", "type": "likert", "dimension": "n6", "text_key": "neo26"},
+      {"id": "neo27", "type": "likert", "dimension": "e6", "text_key": "neo27"},
+      {"id": "neo28", "type": "likert", "dimension": "o6", "text_key": "neo28"},
+      {"id": "neo29", "type": "likert", "dimension": "a6", "text_key": "neo29"},
+      {"id": "neo30", "type": "likert", "dimension": "c6", "text_key": "neo30"},
+      {"id": "neo31", "type": "likert", "dimension": "n1", "text_key": "neo31"},
+      {"id": "neo32", "type": "likert", "dimension": "e1", "text_key": "neo32"},
+      {"id": "neo33", "type": "likert", "dimension": "o1", "text_key": "neo33"},
+      {"id": "neo34", "type": "likert", "dimension": "a1", "text_key": "neo34"},
+      {"id": "neo35", "type": "likert", "dimension": "c1", "text_key": "neo35"},
+      {"id": "neo36", "type": "likert", "dimension": "n2", "text_key": "neo36"},
+      {"id": "neo37", "type": "likert", "dimension": "e2", "text_key": "neo37"},
+      {"id": "neo38", "type": "likert", "dimension": "o2", "text_key": "neo38"},
+      {"id": "neo39", "type": "likert", "dimension": "a2", "text_key": "neo39"},
+      {"id": "neo40", "type": "likert", "dimension": "c2", "text_key": "neo40"},
+      {"id": "neo41", "type": "likert", "dimension": "n3", "text_key": "neo41"},
+      {"id": "neo42", "type": "likert", "dimension": "e3", "text_key": "neo42"},
+      {"id": "neo43", "type": "likert", "dimension": "o3", "text_key": "neo43"},
+      {"id": "neo44", "type": "likert", "dimension": "a3", "text_key": "neo44"},
+      {"id": "neo45", "type": "likert", "dimension": "c3", "text_key": "neo45"},
+      {"id": "neo46", "type": "likert", "dimension": "n4", "text_key": "neo46"},
+      {"id": "neo47", "type": "likert", "dimension": "e4", "text_key": "neo47"},
+      {"id": "neo48", "type": "likert", "dimension": "o4", "text_key": "neo48"},
+      {"id": "neo49", "type": "likert", "dimension": "a4", "text_key": "neo49"},
+      {"id": "neo50", "type": "likert", "dimension": "c4", "text_key": "neo50"},
+      {"id": "neo51", "type": "likert", "dimension": "n5", "text_key": "neo51"},
+      {"id": "neo52", "type": "likert", "dimension": "e5", "text_key": "neo52"},
+      {"id": "neo53", "type": "likert", "dimension": "o5", "text_key": "neo53"},
+      {"id": "neo54", "type": "likert", "dimension": "a5", "text_key": "neo54"},
+      {"id": "neo55", "type": "likert", "dimension": "c5", "text_key": "neo55"},
+      {"id": "neo56", "type": "likert", "dimension": "n6", "text_key": "neo56"},
+      {"id": "neo57", "type": "likert", "dimension": "e6", "text_key": "neo57"},
+      {"id": "neo58", "type": "likert", "dimension": "o6", "text_key": "neo58"},
+      {"id": "neo59", "type": "likert", "dimension": "a6", "text_key": "neo59"},
+      {"id": "neo60", "type": "likert", "dimension": "c6", "text_key": "neo60"},
+      {"id": "neo61", "type": "likert", "dimension": "n1", "text_key": "neo61"},
+      {"id": "neo62", "type": "likert", "dimension": "e1", "text_key": "neo62"},
+      {"id": "neo63", "type": "likert", "dimension": "o1", "text_key": "neo63"},
+      {"id": "neo64", "type": "likert", "dimension": "a1", "text_key": "neo64"},
+      {"id": "neo65", "type": "likert", "dimension": "c1", "text_key": "neo65"},
+      {"id": "neo66", "type": "likert", "dimension": "n2", "text_key": "neo66"},
+      {"id": "neo67", "type": "likert", "dimension": "e2", "text_key": "neo67"},
+      {"id": "neo68", "type": "likert", "dimension": "o2", "text_key": "neo68"},
+      {"id": "neo69", "type": "likert", "dimension": "a2", "text_key": "neo69"},
+      {"id": "neo70", "type": "likert", "dimension": "c2", "text_key": "neo70"},
+      {"id": "neo71", "type": "likert", "dimension": "n3", "text_key": "neo71"},
+      {"id": "neo72", "type": "likert", "dimension": "e3", "text_key": "neo72"},
+      {"id": "neo73", "type": "likert", "dimension": "o3", "text_key": "neo73"},
+      {"id": "neo74", "type": "likert", "dimension": "a3", "text_key": "neo74"},
+      {"id": "neo75", "type": "likert", "dimension": "c3", "text_key": "neo75"},
+      {"id": "neo76", "type": "likert", "dimension": "n4", "text_key": "neo76"},
+      {"id": "neo77", "type": "likert", "dimension": "e4", "text_key": "neo77"},
+      {"id": "neo78", "type": "likert", "dimension": "o4", "text_key": "neo78"},
+      {"id": "neo79", "type": "likert", "dimension": "a4", "text_key": "neo79"},
+      {"id": "neo80", "type": "likert", "dimension": "c4", "text_key": "neo80"},
+      {"id": "neo81", "type": "likert", "dimension": "n5", "text_key": "neo81"},
+      {"id": "neo82", "type": "likert", "dimension": "e5", "text_key": "neo82"},
+      {"id": "neo83", "type": "likert", "dimension": "o5", "text_key": "neo83"},
+      {"id": "neo84", "type": "likert", "dimension": "a5", "text_key": "neo84"},
+      {"id": "neo85", "type": "likert", "dimension": "c5", "text_key": "neo85"},
+      {"id": "neo86", "type": "likert", "dimension": "n6", "text_key": "neo86"},
+      {"id": "neo87", "type": "likert", "dimension": "e6", "text_key": "neo87"},
+      {"id": "neo88", "type": "likert", "dimension": "o6", "text_key": "neo88"},
+      {"id": "neo89", "type": "likert", "dimension": "a6", "text_key": "neo89"},
+      {"id": "neo90", "type": "likert", "dimension": "c6", "text_key": "neo90"},
+      {"id": "neo91", "type": "likert", "dimension": "n1", "text_key": "neo91"},
+      {"id": "neo92", "type": "likert", "dimension": "e1", "text_key": "neo92"},
+      {"id": "neo93", "type": "likert", "dimension": "o1", "text_key": "neo93"},
+      {"id": "neo94", "type": "likert", "dimension": "a1", "text_key": "neo94"},
+      {"id": "neo95", "type": "likert", "dimension": "c1", "text_key": "neo95"},
+      {"id": "neo96", "type": "likert", "dimension": "n2", "text_key": "neo96"},
+      {"id": "neo97", "type": "likert", "dimension": "e2", "text_key": "neo97"},
+      {"id": "neo98", "type": "likert", "dimension": "o2", "text_key": "neo98"},
+      {"id": "neo99", "type": "likert", "dimension": "a2", "text_key": "neo99"},
+      {"id": "neo100", "type": "likert", "dimension": "c2", "text_key": "neo100"},
+      {"id": "neo101", "type": "likert", "dimension": "n3", "text_key": "neo101"},
+      {"id": "neo102", "type": "likert", "dimension": "e3", "text_key": "neo102"},
+      {"id": "neo103", "type": "likert", "dimension": "o3", "text_key": "neo103"},
+      {"id": "neo104", "type": "likert", "dimension": "a3", "text_key": "neo104"},
+      {"id": "neo105", "type": "likert", "dimension": "c3", "text_key": "neo105"},
+      {"id": "neo106", "type": "likert", "dimension": "n4", "text_key": "neo106"},
+      {"id": "neo107", "type": "likert", "dimension": "e4", "text_key": "neo107"},
+      {"id": "neo108", "type": "likert", "dimension": "o4", "text_key": "neo108"},
+      {"id": "neo109", "type": "likert", "dimension": "a4", "text_key": "neo109"},
+      {"id": "neo110", "type": "likert", "dimension": "c4", "text_key": "neo110"},
+      {"id": "neo111", "type": "likert", "dimension": "n5", "text_key": "neo111"},
+      {"id": "neo112", "type": "likert", "dimension": "e5", "text_key": "neo112"},
+      {"id": "neo113", "type": "likert", "dimension": "o5", "text_key": "neo113"},
+      {"id": "neo114", "type": "likert", "dimension": "a5", "text_key": "neo114"},
+      {"id": "neo115", "type": "likert", "dimension": "c5", "text_key": "neo115"},
+      {"id": "neo116", "type": "likert", "dimension": "n6", "text_key": "neo116"},
+      {"id": "neo117", "type": "likert", "dimension": "e6", "text_key": "neo117"},
+      {"id": "neo118", "type": "likert", "dimension": "o6", "text_key": "neo118"},
+      {"id": "neo119", "type": "likert", "dimension": "a6", "text_key": "neo119"},
+      {"id": "neo120", "type": "likert", "dimension": "c6", "text_key": "neo120"}
+    ],
+    "scoring": {
+      "neuroticism": {
+        "method": "sum_coded",
+        "items": {
+          "neo1": 1,
+          "neo6": 1,
+          "neo11": 1,
+          "neo16": 1,
+          "neo21": 1,
+          "neo26": 1,
+          "neo31": 1,
+          "neo36": 1,
+          "neo41": 1,
+          "neo46": 1,
+          "neo51": -1,
+          "neo56": 1,
+          "neo61": 1,
+          "neo66": 1,
+          "neo71": 1,
+          "neo76": 1,
+          "neo81": -1,
+          "neo86": 1,
+          "neo91": 1,
+          "neo96": -1,
+          "neo101": -1,
+          "neo106": -1,
+          "neo111": -1,
+          "neo116": -1
+        }
+      },
+      "extraversion": {
+        "method": "sum_coded",
+        "items": {
+          "neo2": 1,
+          "neo7": 1,
+          "neo12": 1,
+          "neo17": 1,
+          "neo22": 1,
+          "neo27": 1,
+          "neo32": 1,
+          "neo37": 1,
+          "neo42": 1,
+          "neo47": 1,
+          "neo52": 1,
+          "neo57": 1,
+          "neo62": -1,
+          "neo67": -1,
+          "neo72": 1,
+          "neo77": 1,
+          "neo82": 1,
+          "neo87": 1,
+          "neo92": -1,
+          "neo97": -1,
+          "neo102": -1,
+          "neo107": -1,
+          "neo112": 1,
+          "neo117": 1
+        }
+      },
+      "openness": {
+        "method": "sum_coded",
+        "items": {
+          "neo3": 1,
+          "neo8": 1,
+          "neo13": 1,
+          "neo18": 1,
+          "neo23": 1,
+          "neo28": 1,
+          "neo33": 1,
+          "neo38": 1,
+          "neo43": 1,
+          "neo48": -1,
+          "neo53": -1,
+          "neo58": 1,
+          "neo63": 1,
+          "neo68": -1,
+          "neo73": -1,
+          "neo78": -1,
+          "neo83": -1,
+          "neo88": -1,
+          "neo93": 1,
+          "neo98": -1,
+          "neo103": -1,
+          "neo108": -1,
+          "neo113": -1,
+          "neo118": -1
+        }
+      },
+      "agreeableness": {
+        "method": "sum_coded",
+        "items": {
+          "neo4": 1,
+          "neo9": -1,
+          "neo14": 1,
+          "neo19": -1,
+          "neo24": -1,
+          "neo29": 1,
+          "neo34": 1,
+          "neo39": -1,
+          "neo44": 1,
+          "neo49": -1,
+          "neo54": -1,
+          "neo59": 1,
+          "neo64": 1,
+          "neo69": -1,
+          "neo74": -1,
+          "neo79": -1,
+          "neo84": -1,
+          "neo89": -1,
+          "neo94": -1,
+          "neo99": -1,
+          "neo104": -1,
+          "neo109": -1,
+          "neo114": -1,
+          "neo119": -1
+        }
+      },
+      "conscientiousness": {
+        "method": "sum_coded",
+        "items": {
+          "neo5": 1,
+          "neo10": 1,
+          "neo15": 1,
+          "neo20": 1,
+          "neo25": 1,
+          "neo30": -1,
+          "neo35": 1,
+          "neo40": -1,
+          "neo45": 1,
+          "neo50": 1,
+          "neo55": 1,
+          "neo60": -1,
+          "neo65": 1,
+          "neo70": -1,
+          "neo75": -1,
+          "neo80": -1,
+          "neo85": -1,
+          "neo90": -1,
+          "neo95": 1,
+          "neo100": -1,
+          "neo105": -1,
+          "neo110": -1,
+          "neo115": -1,
+          "neo120": -1
+        }
+      },
+      "n1": {
+        "method": "sum_coded",
+        "items": {
+          "neo1": 1,
+          "neo31": 1,
+          "neo61": 1,
+          "neo91": 1
+        }
+      },
+      "n2": {
+        "method": "sum_coded",
+        "items": {
+          "neo6": 1,
+          "neo36": 1,
+          "neo66": 1,
+          "neo96": -1
+        }
+      },
+      "n3": {
+        "method": "sum_coded",
+        "items": {
+          "neo11": 1,
+          "neo41": 1,
+          "neo71": 1,
+          "neo101": -1
+        }
+      },
+      "n4": {
+        "method": "sum_coded",
+        "items": {
+          "neo16": 1,
+          "neo46": 1,
+          "neo76": 1,
+          "neo106": -1
+        }
+      },
+      "n5": {
+        "method": "sum_coded",
+        "items": {
+          "neo21": 1,
+          "neo51": -1,
+          "neo81": -1,
+          "neo111": -1
+        }
+      },
+      "n6": {
+        "method": "sum_coded",
+        "items": {
+          "neo26": 1,
+          "neo56": 1,
+          "neo86": 1,
+          "neo116": -1
+        }
+      },
+      "e1": {
+        "method": "sum_coded",
+        "items": {
+          "neo2": 1,
+          "neo32": 1,
+          "neo62": -1,
+          "neo92": -1
+        }
+      },
+      "e2": {
+        "method": "sum_coded",
+        "items": {
+          "neo7": 1,
+          "neo37": 1,
+          "neo67": -1,
+          "neo97": -1
+        }
+      },
+      "e3": {
+        "method": "sum_coded",
+        "items": {
+          "neo12": 1,
+          "neo42": 1,
+          "neo72": 1,
+          "neo102": -1
+        }
+      },
+      "e4": {
+        "method": "sum_coded",
+        "items": {
+          "neo17": 1,
+          "neo47": 1,
+          "neo77": 1,
+          "neo107": -1
+        }
+      },
+      "e5": {
+        "method": "sum_coded",
+        "items": {
+          "neo22": 1,
+          "neo52": 1,
+          "neo82": 1,
+          "neo112": 1
+        }
+      },
+      "e6": {
+        "method": "sum_coded",
+        "items": {
+          "neo27": 1,
+          "neo57": 1,
+          "neo87": 1,
+          "neo117": 1
+        }
+      },
+      "o1": {
+        "method": "sum_coded",
+        "items": {
+          "neo3": 1,
+          "neo33": 1,
+          "neo63": 1,
+          "neo93": 1
+        }
+      },
+      "o2": {
+        "method": "sum_coded",
+        "items": {
+          "neo8": 1,
+          "neo38": 1,
+          "neo68": -1,
+          "neo98": -1
+        }
+      },
+      "o3": {
+        "method": "sum_coded",
+        "items": {
+          "neo13": 1,
+          "neo43": 1,
+          "neo73": -1,
+          "neo103": -1
+        }
+      },
+      "o4": {
+        "method": "sum_coded",
+        "items": {
+          "neo18": 1,
+          "neo48": -1,
+          "neo78": -1,
+          "neo108": -1
+        }
+      },
+      "o5": {
+        "method": "sum_coded",
+        "items": {
+          "neo23": 1,
+          "neo53": -1,
+          "neo83": -1,
+          "neo113": -1
+        }
+      },
+      "o6": {
+        "method": "sum_coded",
+        "items": {
+          "neo28": 1,
+          "neo58": 1,
+          "neo88": -1,
+          "neo118": -1
+        }
+      },
+      "a1": {
+        "method": "sum_coded",
+        "items": {
+          "neo4": 1,
+          "neo34": 1,
+          "neo64": 1,
+          "neo94": -1
+        }
+      },
+      "a2": {
+        "method": "sum_coded",
+        "items": {
+          "neo9": -1,
+          "neo39": -1,
+          "neo69": -1,
+          "neo99": -1
+        }
+      },
+      "a3": {
+        "method": "sum_coded",
+        "items": {
+          "neo14": 1,
+          "neo44": 1,
+          "neo74": -1,
+          "neo104": -1
+        }
+      },
+      "a4": {
+        "method": "sum_coded",
+        "items": {
+          "neo19": -1,
+          "neo49": -1,
+          "neo79": -1,
+          "neo109": -1
+        }
+      },
+      "a5": {
+        "method": "sum_coded",
+        "items": {
+          "neo24": -1,
+          "neo54": -1,
+          "neo84": -1,
+          "neo114": -1
+        }
+      },
+      "a6": {
+        "method": "sum_coded",
+        "items": {
+          "neo29": 1,
+          "neo59": 1,
+          "neo89": -1,
+          "neo119": -1
+        }
+      },
+      "c1": {
+        "method": "sum_coded",
+        "items": {
+          "neo5": 1,
+          "neo35": 1,
+          "neo65": 1,
+          "neo95": 1
+        }
+      },
+      "c2": {
+        "method": "sum_coded",
+        "items": {
+          "neo10": 1,
+          "neo40": -1,
+          "neo70": -1,
+          "neo100": -1
+        }
+      },
+      "c3": {
+        "method": "sum_coded",
+        "items": {
+          "neo15": 1,
+          "neo45": 1,
+          "neo75": -1,
+          "neo105": -1
+        }
+      },
+      "c4": {
+        "method": "sum_coded",
+        "items": {
+          "neo20": 1,
+          "neo50": 1,
+          "neo80": -1,
+          "neo110": -1
+        }
+      },
+      "c5": {
+        "method": "sum_coded",
+        "items": {
+          "neo25": 1,
+          "neo55": 1,
+          "neo85": -1,
+          "neo115": -1
+        }
+      },
+      "c6": {
+        "method": "sum_coded",
+        "items": {
+          "neo30": -1,
+          "neo60": -1,
+          "neo90": -1,
+          "neo120": -1
+        }
+      }
+    }
+  },
+  "translations": {
+    "en": {
+      "instructions": "Describe yourself as you generally are now. Answer honestly, using people you know of a similar age and the same gender as a point of comparison. Choose how accurately each statement describes you.",
+      "r1": "Very inaccurate",
+      "r2": "Moderately inaccurate",
+      "r3": "Neither accurate nor inaccurate",
+      "r4": "Moderately accurate",
+      "r5": "Very accurate",
+      "neo1": "Worry about things.",
+      "neo2": "Make friends easily.",
+      "neo3": "Have a vivid imagination.",
+      "neo4": "Trust others.",
+      "neo5": "Complete tasks successfully.",
+      "neo6": "Get angry easily.",
+      "neo7": "Love large parties.",
+      "neo8": "Believe in the importance of art.",
+      "neo9": "Use others for my own ends.",
+      "neo10": "Like to tidy up.",
+      "neo11": "Often feel blue.",
+      "neo12": "Take charge.",
+      "neo13": "Experience my emotions intensely.",
+      "neo14": "Love to help others.",
+      "neo15": "Keep my promises.",
+      "neo16": "Find it difficult to approach others.",
+      "neo17": "Am always busy.",
+      "neo18": "Prefer variety to routine.",
+      "neo19": "Love a good fight.",
+      "neo20": "Work hard.",
+      "neo21": "Go on binges.",
+      "neo22": "Love excitement.",
+      "neo23": "Love to read challenging material.",
+      "neo24": "Believe that I am better than others.",
+      "neo25": "Am always prepared.",
+      "neo26": "Panic easily.",
+      "neo27": "Radiate joy.",
+      "neo28": "Tend to vote for liberal political candidates.",
+      "neo29": "Sympathize with the homeless.",
+      "neo30": "Jump into things without thinking.",
+      "neo31": "Fear for the worst.",
+      "neo32": "Feel comfortable around people.",
+      "neo33": "Enjoy wild flights of fantasy.",
+      "neo34": "Believe that others have good intentions.",
+      "neo35": "Excel in what I do.",
+      "neo36": "Get irritated easily.",
+      "neo37": "Talk to a lot of different people at parties.",
+      "neo38": "See beauty in things that others might not notice.",
+      "neo39": "Cheat to get ahead.",
+      "neo40": "Often forget to put things back in their proper place.",
+      "neo41": "Dislike myself.",
+      "neo42": "Try to lead others.",
+      "neo43": "Feel others' emotions.",
+      "neo44": "Am concerned about others.",
+      "neo45": "Tell the truth.",
+      "neo46": "Am afraid to draw attention to myself.",
+      "neo47": "Am always on the go.",
+      "neo48": "Prefer to stick with things that I know.",
+      "neo49": "Yell at people.",
+      "neo50": "Do more than what's expected of me.",
+      "neo51": "Rarely overindulge.",
+      "neo52": "Seek adventure.",
+      "neo53": "Avoid philosophical discussions.",
+      "neo54": "Think highly of myself.",
+      "neo55": "Carry out my plans.",
+      "neo56": "Become overwhelmed by events.",
+      "neo57": "Have a lot of fun.",
+      "neo58": "Believe that there is no absolute right and wrong.",
+      "neo59": "Feel sympathy for those who are worse off than myself.",
+      "neo60": "Make rash decisions.",
+      "neo61": "Am afraid of many things.",
+      "neo62": "Avoid contacts with others.",
+      "neo63": "Love to daydream.",
+      "neo64": "Trust what people say.",
+      "neo65": "Handle tasks smoothly.",
+      "neo66": "Lose my temper.",
+      "neo67": "Prefer to be alone.",
+      "neo68": "Do not like poetry.",
+      "neo69": "Take advantage of others.",
+      "neo70": "Leave a mess in my room.",
+      "neo71": "Am often down in the dumps.",
+      "neo72": "Take control of things.",
+      "neo73": "Rarely notice my emotional reactions.",
+      "neo74": "Am indifferent to the feelings of others.",
+      "neo75": "Break rules.",
+      "neo76": "Only feel comfortable with friends.",
+      "neo77": "Do a lot in my spare time.",
+      "neo78": "Dislike changes.",
+      "neo79": "Insult people.",
+      "neo80": "Do just enough work to get by.",
+      "neo81": "Easily resist temptations.",
+      "neo82": "Enjoy being reckless.",
+      "neo83": "Have difficulty understanding abstract ideas.",
+      "neo84": "Have a high opinion of myself.",
+      "neo85": "Waste my time.",
+      "neo86": "Feel that I'm unable to deal with things.",
+      "neo87": "Love life.",
+      "neo88": "Tend to vote for conservative political candidates.",
+      "neo89": "Am not interested in other people's problems.",
+      "neo90": "Rush into things.",
+      "neo91": "Get stressed out easily.",
+      "neo92": "Keep others at a distance.",
+      "neo93": "Like to get lost in thought.",
+      "neo94": "Distrust people.",
+      "neo95": "Know how to get things done.",
+      "neo96": "Am not easily annoyed.",
+      "neo97": "Avoid crowds.",
+      "neo98": "Do not enjoy going to art museums.",
+      "neo99": "Obstruct others' plans.",
+      "neo100": "Leave my belongings around.",
+      "neo101": "Feel comfortable with myself.",
+      "neo102": "Wait for others to lead the way.",
+      "neo103": "Don't understand people who get emotional.",
+      "neo104": "Take no time for others.",
+      "neo105": "Break my promises.",
+      "neo106": "Am not bothered by difficult social situations.",
+      "neo107": "Like to take it easy.",
+      "neo108": "Am attached to conventional ways.",
+      "neo109": "Get back at others.",
+      "neo110": "Put little time and effort into my work.",
+      "neo111": "Am able to control my cravings.",
+      "neo112": "Act wild and crazy.",
+      "neo113": "Am not interested in theoretical discussions.",
+      "neo114": "Boast about my virtues.",
+      "neo115": "Have difficulty starting tasks.",
+      "neo116": "Remain calm under pressure.",
+      "neo117": "Look at the bright side of life.",
+      "neo118": "Believe that we should be tough on crime.",
+      "neo119": "Try not to think about the needy.",
+      "neo120": "Act without thinking."
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "ipip-neo-120",
+    "versionId": "ipip-neo-120-en",
+    "locale": "en",
+    "edition": "Johnson 120-item English edition",
+    "rights": "The IPIP questionnaire is in the public domain.",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "IPIP official scoring key",
+        "url": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm"
+      },
+      {
+        "label": "Johnson (2014) development study",
+        "url": "https://doi.org/10.1016/j.jrp.2014.05.003"
+      },
+      {
+        "label": "IPIP scoring instructions",
+        "url": "https://ipip.ori.org/newScoringInstructions.htm"
+      },
+      {
+        "label": "IPIP public-domain terms",
+        "url": "https://ipip.ori.org/newPermission.htm"
+      }
+    ],
+    "outcome": {
+      "dimension": "neuroticism",
+      "label": "Neuroticism",
+      "minimum": 24,
+      "maximum": 120,
+      "method": "Add the scores for 24 items after reverse-coding 7.",
+      "showBands": false,
+      "interpretations": {},
+      "direction": "Higher scores indicate a greater tendency to experience distressing emotions such as worry or tension."
+    },
+    "additionalOutcomes": [
+      {
+        "dimension": "extraversion",
+        "label": "Extraversion",
+        "minimum": 24,
+        "maximum": 120,
+        "method": "Add the scores for 24 items after reverse-coding 6.",
+        "showBands": false,
+        "interpretations": {},
+        "direction": "Higher scores indicate a greater tendency to be socially engaged and active."
+      },
+      {
+        "dimension": "openness",
+        "label": "Openness to experience",
+        "minimum": 24,
+        "maximum": 120,
+        "method": "Add the scores for 24 items after reverse-coding 12.",
+        "showBands": false,
+        "interpretations": {},
+        "direction": "Higher scores indicate a greater tendency to explore new experiences, ideas, and feelings."
+      },
+      {
+        "dimension": "agreeableness",
+        "label": "Agreeableness",
+        "minimum": 24,
+        "maximum": 120,
+        "method": "Add the scores for 24 items after reverse-coding 17.",
+        "showBands": false,
+        "interpretations": {},
+        "direction": "Higher scores indicate a greater tendency to trust, consider, and cooperate with others."
+      },
+      {
+        "dimension": "conscientiousness",
+        "label": "Conscientiousness",
+        "minimum": 24,
+        "maximum": 120,
+        "method": "Add the scores for 24 items after reverse-coding 13.",
+        "showBands": false,
+        "interpretations": {},
+        "direction": "Higher scores indicate a greater tendency to plan and follow through on tasks."
+      },
+      {
+        "dimension": "n1",
+        "label": "Anxiety",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "neuroticism"
+      },
+      {
+        "dimension": "n2",
+        "label": "Anger",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items after reverse-coding 1.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "neuroticism"
+      },
+      {
+        "dimension": "n3",
+        "label": "Depression",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items after reverse-coding 1.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "neuroticism"
+      },
+      {
+        "dimension": "n4",
+        "label": "Self-Consciousness",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items after reverse-coding 1.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "neuroticism"
+      },
+      {
+        "dimension": "n5",
+        "label": "Immoderation",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items after reverse-coding 3.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "neuroticism"
+      },
+      {
+        "dimension": "n6",
+        "label": "Vulnerability",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items after reverse-coding 1.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "neuroticism"
+      },
+      {
+        "dimension": "e1",
+        "label": "Friendliness",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items after reverse-coding 2.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "extraversion"
+      },
+      {
+        "dimension": "e2",
+        "label": "Gregariousness",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items after reverse-coding 2.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "extraversion"
+      },
+      {
+        "dimension": "e3",
+        "label": "Assertiveness",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items after reverse-coding 1.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "extraversion"
+      },
+      {
+        "dimension": "e4",
+        "label": "Activity Level",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items after reverse-coding 1.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "extraversion"
+      },
+      {
+        "dimension": "e5",
+        "label": "Excitement-Seeking",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "extraversion"
+      },
+      {
+        "dimension": "e6",
+        "label": "Cheerfulness",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "extraversion"
+      },
+      {
+        "dimension": "o1",
+        "label": "Imagination",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "openness"
+      },
+      {
+        "dimension": "o2",
+        "label": "Artistic Interests",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items after reverse-coding 2.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "openness"
+      },
+      {
+        "dimension": "o3",
+        "label": "Emotionality",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items after reverse-coding 2.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "openness"
+      },
+      {
+        "dimension": "o4",
+        "label": "Adventurousness",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items after reverse-coding 3.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "openness"
+      },
+      {
+        "dimension": "o5",
+        "label": "Intellect",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items after reverse-coding 3.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "openness"
+      },
+      {
+        "dimension": "o6",
+        "label": "Liberalism",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items after reverse-coding 2.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "openness"
+      },
+      {
+        "dimension": "a1",
+        "label": "Trust",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items after reverse-coding 1.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "agreeableness"
+      },
+      {
+        "dimension": "a2",
+        "label": "Morality",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items after reverse-coding 4.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "agreeableness"
+      },
+      {
+        "dimension": "a3",
+        "label": "Altruism",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items after reverse-coding 2.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "agreeableness"
+      },
+      {
+        "dimension": "a4",
+        "label": "Cooperation",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items after reverse-coding 4.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "agreeableness"
+      },
+      {
+        "dimension": "a5",
+        "label": "Modesty",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items after reverse-coding 4.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "agreeableness"
+      },
+      {
+        "dimension": "a6",
+        "label": "Sympathy",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items after reverse-coding 2.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "agreeableness"
+      },
+      {
+        "dimension": "c1",
+        "label": "Self-Efficacy",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "conscientiousness"
+      },
+      {
+        "dimension": "c2",
+        "label": "Orderliness",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items after reverse-coding 3.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "conscientiousness"
+      },
+      {
+        "dimension": "c3",
+        "label": "Dutifulness",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items after reverse-coding 2.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "conscientiousness"
+      },
+      {
+        "dimension": "c4",
+        "label": "Achievement-Striving",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items after reverse-coding 2.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "conscientiousness"
+      },
+      {
+        "dimension": "c5",
+        "label": "Self-Discipline",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items after reverse-coding 2.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "conscientiousness"
+      },
+      {
+        "dimension": "c6",
+        "label": "Cautiousness",
+        "minimum": 4,
+        "maximum": 20,
+        "method": "Add the scores for 4 items after reverse-coding 4.",
+        "showBands": false,
+        "interpretations": {},
+        "parentDimension": "conscientiousness"
+      }
+    ]
+  }
+}

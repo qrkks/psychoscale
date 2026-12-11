@@ -1,0 +1,289 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "综合活力量表",
+      "code": "IVS",
+      "abbreviation": "IVS",
+      "citation": "Yoon, S. I., Park, H. Y., Chung, S. Y., & Kim, J. W. (2024). Development and validation of the Integrative Vitality Scale. Frontiers in Public Health, 12, 1452068. https://doi.org/10.3389/fpubh.2024.1452068",
+      "license": "CC BY 4.0",
+      "license_explanation": "Published in Frontiers in Public Health under Creative Commons Attribution 4.0 International License.",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "version": "1.0",
+      "url": "https://doi.org/10.3389/fpubh.2024.1452068",
+      "domain": "Well-being"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 5,
+      "min": 0,
+      "max": 4,
+      "labels": [
+        "likert_0",
+        "likert_1",
+        "likert_2",
+        "likert_3",
+        "likert_4"
+      ],
+      "question_head": "question_head"
+    },
+    "dimensions": [
+      {
+        "id": "physical",
+        "name": "Physical Vitality",
+        "description": "Bodily energy, strength, comfort, and physical well-being (items 1-11)."
+      },
+      {
+        "id": "psychological",
+        "name": "Psychological Vitality",
+        "description": "Passion, enthusiasm, confidence, hopefulness, and positive psychological outlook (items 12-22)."
+      }
+    ],
+    "items": [
+      {
+        "id": "ivs1",
+        "text_key": "ivs1",
+        "type": "likert",
+        "dimension": "physical"
+      },
+      {
+        "id": "ivs2",
+        "text_key": "ivs2",
+        "type": "likert",
+        "dimension": "physical"
+      },
+      {
+        "id": "ivs3",
+        "text_key": "ivs3",
+        "type": "likert",
+        "dimension": "physical"
+      },
+      {
+        "id": "ivs4",
+        "text_key": "ivs4",
+        "type": "likert",
+        "dimension": "physical"
+      },
+      {
+        "id": "ivs5",
+        "text_key": "ivs5",
+        "type": "likert",
+        "dimension": "physical"
+      },
+      {
+        "id": "ivs6",
+        "text_key": "ivs6",
+        "type": "likert",
+        "dimension": "physical"
+      },
+      {
+        "id": "ivs7",
+        "text_key": "ivs7",
+        "type": "likert",
+        "dimension": "physical"
+      },
+      {
+        "id": "ivs8",
+        "text_key": "ivs8",
+        "type": "likert",
+        "dimension": "physical"
+      },
+      {
+        "id": "ivs9",
+        "text_key": "ivs9",
+        "type": "likert",
+        "dimension": "physical"
+      },
+      {
+        "id": "ivs10",
+        "text_key": "ivs10",
+        "type": "likert",
+        "dimension": "physical"
+      },
+      {
+        "id": "ivs11",
+        "text_key": "ivs11",
+        "type": "likert",
+        "dimension": "physical"
+      },
+      {
+        "id": "ivs12",
+        "text_key": "ivs12",
+        "type": "likert",
+        "dimension": "psychological"
+      },
+      {
+        "id": "ivs13",
+        "text_key": "ivs13",
+        "type": "likert",
+        "dimension": "psychological"
+      },
+      {
+        "id": "ivs14",
+        "text_key": "ivs14",
+        "type": "likert",
+        "dimension": "psychological"
+      },
+      {
+        "id": "ivs15",
+        "text_key": "ivs15",
+        "type": "likert",
+        "dimension": "psychological"
+      },
+      {
+        "id": "ivs16",
+        "text_key": "ivs16",
+        "type": "likert",
+        "dimension": "psychological"
+      },
+      {
+        "id": "ivs17",
+        "text_key": "ivs17",
+        "type": "likert",
+        "dimension": "psychological"
+      },
+      {
+        "id": "ivs18",
+        "text_key": "ivs18",
+        "type": "likert",
+        "dimension": "psychological"
+      },
+      {
+        "id": "ivs19",
+        "text_key": "ivs19",
+        "type": "likert",
+        "dimension": "psychological"
+      },
+      {
+        "id": "ivs20",
+        "text_key": "ivs20",
+        "type": "likert",
+        "dimension": "psychological"
+      },
+      {
+        "id": "ivs21",
+        "text_key": "ivs21",
+        "type": "likert",
+        "dimension": "psychological"
+      },
+      {
+        "id": "ivs22",
+        "text_key": "ivs22",
+        "type": "likert",
+        "dimension": "psychological"
+      }
+    ],
+    "scoring": {
+      "physical": {
+        "method": "sum_coded",
+        "items": {
+          "ivs1": 1,
+          "ivs2": 1,
+          "ivs3": 1,
+          "ivs4": 1,
+          "ivs5": 1,
+          "ivs6": 1,
+          "ivs7": 1,
+          "ivs8": 1,
+          "ivs9": 1,
+          "ivs10": 1,
+          "ivs11": -1
+        }
+      },
+      "psychological": {
+        "method": "sum_coded",
+        "items": [
+          "ivs12",
+          "ivs13",
+          "ivs14",
+          "ivs15",
+          "ivs16",
+          "ivs17",
+          "ivs18",
+          "ivs19",
+          "ivs20",
+          "ivs21",
+          "ivs22"
+        ]
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "ivs1": "我感觉神清气爽。",
+      "ivs2": "我觉得身体充满能量。",
+      "ivs3": "我感觉四肢有力又轻快。",
+      "ivs4": "早晨醒来时，我感觉恢复了活力。",
+      "ivs5": "我感觉胸口清爽舒畅。",
+      "ivs6": "我感觉呼吸舒服。",
+      "ivs7": "即使连续两天外出（上班或上学除外），我还是精力充沛。",
+      "ivs8": "即使走路或站立超过 30 分钟，我也不觉得累。",
+      "ivs9": "我觉得身体没有任何部位僵硬。",
+      "ivs10": "我觉得小腹暖和。",
+      "ivs11": "我觉得头沉重而且疼。",
+      "ivs12": "我对生活充满热情。",
+      "ivs13": "我做任何事都积极而热情。",
+      "ivs14": "我有信心。",
+      "ivs15": "我期待每一个新的一天。",
+      "ivs16": "我对未来抱有希望。",
+      "ivs17": "我平时心情愉快。",
+      "ivs18": "做事时，我乐在其中。",
+      "ivs19": "一想到自己想做的事，我就感到兴奋。",
+      "ivs20": "即使处境困难，我也能找到积极的一面。",
+      "ivs21": "即使是反复做的事，我也觉得有趣。",
+      "ivs22": "我会思考自己所经历的事情有什么意义。",
+      "question_head": "下面是日常生活中身体或心理上可能出现的体验。请仔细阅读每项，选择它与您过去两周平常体验的符合程度。",
+      "likert_0": "完全没有",
+      "likert_1": "一点",
+      "likert_2": "中等程度",
+      "likert_3": "相当多",
+      "likert_4": "非常多"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "ivs",
+    "versionId": "ivs-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=IVS&repo=open"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "outcome": {
+      "dimension": "physical",
+      "label": "身体活力",
+      "maximum": 44,
+      "method": "依原量表规则计算 11 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 0
+    },
+    "additionalOutcomes": [
+      {
+        "dimension": "psychological",
+        "label": "心理活力",
+        "maximum": 44,
+        "method": "依原量表规则计算 11 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      }
+    ],
+    "translationStatus": "unvalidated"
+  }
+}

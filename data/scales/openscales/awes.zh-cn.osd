@@ -1,0 +1,432 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "code": "AWES",
+      "name": "敬畏体验量表",
+      "abbreviation": "AWE-S",
+      "citation": "Yaden, D. B., Kaufman, S. B., Hyde, E., Chirico, A., Gaggioli, A., Zhang, J. W., & Keltner, D. (2019). The development of the Awe Experience Scale (AWE-S): A multifactorial measure for a complex emotion. Journal of Positive Psychology, 14(4), 474–488. https://doi.org/10.1080/17439760.2018.1484940",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_explanation": "CC BY 4.0 license confirmed by open-access publication of Graziosi et al. (2024) (https://doi.org/10.1371/journal.pone.0314469), which reproduces all 30 items of the AWE-S (Table 1) under CC BY 4.0.",
+      "url": "https://doi.org/10.1080/17439760.2018.1484940",
+      "version": "1.0",
+      "domain": "Well-being"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-06-11",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "Item texts and factor structure from Table 1 of Graziosi et al. (2024). Items listed in factor-loading order within each dimension. Scoring per original AWE-S: mean of items within each subscale. PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 7,
+      "min": 1,
+      "labels": [
+        "AWES_r1",
+        "AWES_r2",
+        "AWES_r3",
+        "AWES_r4",
+        "AWES_r5",
+        "AWES_r6",
+        "AWES_r7"
+      ],
+      "question_head": "AWES_head"
+    },
+    "dimensions": [
+      {
+        "id": "Time",
+        "name": "Time Dilation",
+        "description": "Sense of time slowing down during the awe experience. Mean of 5 items, range 1–7."
+      },
+      {
+        "id": "SelfLoss",
+        "name": "Self-Loss",
+        "description": "Diminished or shrunken sense of self. Mean of 5 items, range 1–7."
+      },
+      {
+        "id": "Connectedness",
+        "name": "Connectedness",
+        "description": "Sense of oneness and connection to everything and all living things. Mean of 5 items, range 1–7."
+      },
+      {
+        "id": "Vastness",
+        "name": "Vastness",
+        "description": "Perception of grandeur and something much larger than oneself. Mean of 5 items, range 1–7."
+      },
+      {
+        "id": "PhysioChanges",
+        "name": "Physiological Changes",
+        "description": "Bodily responses such as goosebumps, chills, and jaw drop. Mean of 5 items, range 1–7."
+      },
+      {
+        "id": "Accommodation",
+        "name": "Need for Accommodation",
+        "description": "Cognitive challenge in mentally processing the experience. Mean of 5 items, range 1–7."
+      }
+    ],
+    "items": [
+      {
+        "id": "AWES001",
+        "type": "likert",
+        "text_key": "AWES001",
+        "dimension": "Time"
+      },
+      {
+        "id": "AWES002",
+        "type": "likert",
+        "text_key": "AWES002",
+        "dimension": "Time"
+      },
+      {
+        "id": "AWES003",
+        "type": "likert",
+        "text_key": "AWES003",
+        "dimension": "Time"
+      },
+      {
+        "id": "AWES004",
+        "type": "likert",
+        "text_key": "AWES004",
+        "dimension": "Time"
+      },
+      {
+        "id": "AWES005",
+        "type": "likert",
+        "text_key": "AWES005",
+        "dimension": "Time"
+      },
+      {
+        "id": "AWES006",
+        "type": "likert",
+        "text_key": "AWES006",
+        "dimension": "SelfLoss"
+      },
+      {
+        "id": "AWES007",
+        "type": "likert",
+        "text_key": "AWES007",
+        "dimension": "SelfLoss"
+      },
+      {
+        "id": "AWES008",
+        "type": "likert",
+        "text_key": "AWES008",
+        "dimension": "SelfLoss"
+      },
+      {
+        "id": "AWES009",
+        "type": "likert",
+        "text_key": "AWES009",
+        "dimension": "SelfLoss"
+      },
+      {
+        "id": "AWES010",
+        "type": "likert",
+        "text_key": "AWES010",
+        "dimension": "SelfLoss"
+      },
+      {
+        "id": "AWES011",
+        "type": "likert",
+        "text_key": "AWES011",
+        "dimension": "Connectedness"
+      },
+      {
+        "id": "AWES012",
+        "type": "likert",
+        "text_key": "AWES012",
+        "dimension": "Connectedness"
+      },
+      {
+        "id": "AWES013",
+        "type": "likert",
+        "text_key": "AWES013",
+        "dimension": "Connectedness"
+      },
+      {
+        "id": "AWES014",
+        "type": "likert",
+        "text_key": "AWES014",
+        "dimension": "Connectedness"
+      },
+      {
+        "id": "AWES015",
+        "type": "likert",
+        "text_key": "AWES015",
+        "dimension": "Connectedness"
+      },
+      {
+        "id": "AWES016",
+        "type": "likert",
+        "text_key": "AWES016",
+        "dimension": "Vastness"
+      },
+      {
+        "id": "AWES017",
+        "type": "likert",
+        "text_key": "AWES017",
+        "dimension": "Vastness"
+      },
+      {
+        "id": "AWES018",
+        "type": "likert",
+        "text_key": "AWES018",
+        "dimension": "Vastness"
+      },
+      {
+        "id": "AWES019",
+        "type": "likert",
+        "text_key": "AWES019",
+        "dimension": "Vastness"
+      },
+      {
+        "id": "AWES020",
+        "type": "likert",
+        "text_key": "AWES020",
+        "dimension": "Vastness"
+      },
+      {
+        "id": "AWES021",
+        "type": "likert",
+        "text_key": "AWES021",
+        "dimension": "PhysioChanges"
+      },
+      {
+        "id": "AWES022",
+        "type": "likert",
+        "text_key": "AWES022",
+        "dimension": "PhysioChanges"
+      },
+      {
+        "id": "AWES023",
+        "type": "likert",
+        "text_key": "AWES023",
+        "dimension": "PhysioChanges"
+      },
+      {
+        "id": "AWES024",
+        "type": "likert",
+        "text_key": "AWES024",
+        "dimension": "PhysioChanges"
+      },
+      {
+        "id": "AWES025",
+        "type": "likert",
+        "text_key": "AWES025",
+        "dimension": "PhysioChanges"
+      },
+      {
+        "id": "AWES026",
+        "type": "likert",
+        "text_key": "AWES026",
+        "dimension": "Accommodation"
+      },
+      {
+        "id": "AWES027",
+        "type": "likert",
+        "text_key": "AWES027",
+        "dimension": "Accommodation"
+      },
+      {
+        "id": "AWES028",
+        "type": "likert",
+        "text_key": "AWES028",
+        "dimension": "Accommodation"
+      },
+      {
+        "id": "AWES029",
+        "type": "likert",
+        "text_key": "AWES029",
+        "dimension": "Accommodation"
+      },
+      {
+        "id": "AWES030",
+        "type": "likert",
+        "text_key": "AWES030",
+        "dimension": "Accommodation"
+      }
+    ],
+    "scoring": {
+      "Time": {
+        "method": "mean_coded",
+        "items": {
+          "AWES001": 1,
+          "AWES002": 1,
+          "AWES003": 1,
+          "AWES004": 1,
+          "AWES005": 1
+        }
+      },
+      "SelfLoss": {
+        "method": "mean_coded",
+        "items": {
+          "AWES006": 1,
+          "AWES007": 1,
+          "AWES008": 1,
+          "AWES009": 1,
+          "AWES010": 1
+        }
+      },
+      "Connectedness": {
+        "method": "mean_coded",
+        "items": {
+          "AWES011": 1,
+          "AWES012": 1,
+          "AWES013": 1,
+          "AWES014": 1,
+          "AWES015": 1
+        }
+      },
+      "Vastness": {
+        "method": "mean_coded",
+        "items": {
+          "AWES016": 1,
+          "AWES017": 1,
+          "AWES018": 1,
+          "AWES019": 1,
+          "AWES020": 1
+        }
+      },
+      "PhysioChanges": {
+        "method": "mean_coded",
+        "items": {
+          "AWES021": 1,
+          "AWES022": 1,
+          "AWES023": 1,
+          "AWES024": 1,
+          "AWES025": 1
+        }
+      },
+      "Accommodation": {
+        "method": "mean_coded",
+        "items": {
+          "AWES026": 1,
+          "AWES027": 1,
+          "AWES028": 1,
+          "AWES029": 1,
+          "AWES030": 1
+        }
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "AWES001": "我注意到时间变慢了。",
+      "AWES002": "我感觉周围的事物一时间慢了下来。",
+      "AWES003": "我感觉自己的时间感发生了变化。",
+      "AWES004": "我感到时间以不同于平常的方式流逝。",
+      "AWES005": "我感觉那一刻比平时持续得更久。",
+      "AWES006": "我感觉到自我感减弱了。",
+      "AWES007": "我体验到一种变弱的自我感。",
+      "AWES008": "我感觉自己的自我感缩小了。",
+      "AWES009": "我感觉自己的自我感好像变小了一些。",
+      "AWES010": "与周围一切相比，我觉得自己很渺小。",
+      "AWES011": "我体验到与万物融为一体的感觉。",
+      "AWES012": "我感到与所有生命相通。",
+      "AWES013": "我感觉自己与一切事物都有联系。",
+      "AWES014": "我感到一种完全相连的感觉。",
+      "AWES015": "我感到自己和人类紧密相连。",
+      "AWES016": "我感受到比自己宏大得多的事物。",
+      "AWES017": "我感到某种伟大的事物就在眼前。",
+      "AWES018": "我感觉自己身处某种宏大的事物面前。",
+      "AWES019": "我体验到了超越自身的事物。",
+      "AWES020": "我感受到一种浩瀚。",
+      "AWES021": "我起了鸡皮疙瘩。",
+      "AWES022": "我倒吸了一口气。",
+      "AWES023": "我打了个寒战。",
+      "AWES024": "我惊得张开了嘴。",
+      "AWES025": "我感觉自己睁大了眼睛。",
+      "AWES026": "我发现这段经历很难理解。",
+      "AWES027": "我难以充分理解这段经历。",
+      "AWES028": "我很难同时领会自己正在经历的一切。",
+      "AWES029": "我觉得很难在头脑中消化自己正在经历的事。",
+      "AWES030": "我试图理解这段经历有多宏大。",
+      "AWES_head": "请选择每条陈述在多大程度上描述了您的经历。",
+      "AWES_r1": "非常不同意",
+      "AWES_r2": "比较不同意",
+      "AWES_r3": "有点不同意",
+      "AWES_r4": "既不同意也不反对",
+      "AWES_r5": "有点同意",
+      "AWES_r6": "比较同意",
+      "AWES_r7": "非常同意"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "awes",
+    "versionId": "awes-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=AWES&repo=open"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "outcome": {
+      "dimension": "Time",
+      "label": "时间感延展",
+      "maximum": 7,
+      "method": "依原量表规则计算 5 项的平均分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 1
+    },
+    "additionalOutcomes": [
+      {
+        "dimension": "SelfLoss",
+        "label": "自我感减弱",
+        "maximum": 7,
+        "method": "依原量表规则计算 5 项的平均分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 1
+      },
+      {
+        "dimension": "Connectedness",
+        "label": "联结感",
+        "maximum": 7,
+        "method": "依原量表规则计算 5 项的平均分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 1
+      },
+      {
+        "dimension": "Vastness",
+        "label": "宏大感",
+        "maximum": 7,
+        "method": "依原量表规则计算 5 项的平均分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 1
+      },
+      {
+        "dimension": "PhysioChanges",
+        "label": "生理反应",
+        "maximum": 7,
+        "method": "依原量表规则计算 5 项的平均分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 1
+      },
+      {
+        "dimension": "Accommodation",
+        "label": "调整理解框架的需要",
+        "maximum": 7,
+        "method": "依原量表规则计算 5 项的平均分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 1
+      }
+    ],
+    "translationStatus": "unvalidated"
+  }
+}

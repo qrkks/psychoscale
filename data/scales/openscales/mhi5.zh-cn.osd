@@ -1,0 +1,145 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "心理健康量表（5 项）",
+      "code": "MHI5",
+      "abbreviation": "MHI-5",
+      "citation": "Berwick, D. M., Murphy, J. M., Goldman, P. A., Ware, J. E., Barsky, A. J., & Weinstein, M. C. (1991). Performance of a five-item mental health screening test. Medical Care, 29(2), 169–176. https://doi.org/10.1097/00005650-199102000-00008",
+      "license": "RAND terms for non-commercial use",
+      "license_explanation": "RAND Corporation places their health survey instruments in the public domain. MHI-5 items are a subset of the RAND SF-36.",
+      "license_url": "https://www.rand.org/health/surveys/mos/36-item-short-form/terms.html",
+      "version": "1.0",
+      "url": "https://www.rand.org/health-care/surveys_tools/mos/36-item-short-form.html",
+      "domain": "Mental Health"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. Corrected the reverse keys (items 3 and 5) and applied the 0–100 rescaling. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 6,
+      "min": 1,
+      "max": 6,
+      "labels": [
+        "mhi_r1",
+        "mhi_r2",
+        "mhi_r3",
+        "mhi_r4",
+        "mhi_r5",
+        "mhi_r6"
+      ],
+      "question_head": "mhi_head"
+    },
+    "dimensions": [
+      {
+        "id": "mental_health",
+        "name": "Mental Health",
+        "description": "Sum of 5 items after reverse-scoring anxiety/depression items (range 5–30). Lower scores = worse mental health. Cutoff ≤52 (on 0–100 transformed scale) suggests clinical depression."
+      }
+    ],
+    "items": [
+      {
+        "id": "mhi1",
+        "text_key": "mhi1",
+        "type": "likert"
+      },
+      {
+        "id": "mhi2",
+        "text_key": "mhi2",
+        "type": "likert"
+      },
+      {
+        "id": "mhi3",
+        "text_key": "mhi3",
+        "type": "likert"
+      },
+      {
+        "id": "mhi4",
+        "text_key": "mhi4",
+        "type": "likert"
+      },
+      {
+        "id": "mhi5",
+        "text_key": "mhi5",
+        "type": "likert"
+      }
+    ],
+    "scoring": {
+      "mental_health": {
+        "name": "Mental health",
+        "method": "mean_coded",
+        "items": {
+          "mhi1": 1,
+          "mhi2": 1,
+          "mhi3": -1,
+          "mhi4": 1,
+          "mhi5": -1
+        },
+        "transform": [
+          {
+            "op": "subtract",
+            "value": 1
+          },
+          {
+            "op": "multiply",
+            "value": 20
+          }
+        ]
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "mhi1": "您有多少时间感到非常紧张？",
+      "mhi2": "您有多少时间感到非常沮丧，无论怎样都高兴不起来？",
+      "mhi3": "您有多少时间感到平静安宁？",
+      "mhi4": "您有多少时间感到灰心、情绪低落？",
+      "mhi5": "您有多少时间感到快乐？",
+      "mhi_head": "请回顾过去 4 周的感受和生活状况，并选择最符合您实际感受的答案。",
+      "mhi_r1": "所有时间",
+      "mhi_r2": "大部分时间",
+      "mhi_r3": "相当多的时间",
+      "mhi_r4": "有些时间",
+      "mhi_r5": "很少时间",
+      "mhi_r6": "从来没有"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "mhi5",
+    "versionId": "mhi5-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=MHI5&repo=open"
+      },
+      {
+        "label": "MHI-5 计分验证研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11219508/"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://www.rand.org/health/surveys/mos/36-item-short-form/terms.html"
+      }
+    ],
+    "outcome": {
+      "dimension": "mental_health",
+      "label": "心理健康",
+      "maximum": 100,
+      "method": "依原量表规则计算 5 项的平均分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 0
+    },
+    "additionalOutcomes": [],
+    "translationStatus": "unvalidated"
+  }
+}

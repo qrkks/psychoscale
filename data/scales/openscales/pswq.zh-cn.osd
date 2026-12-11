@@ -1,0 +1,204 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "宾夕法尼亚州立大学担忧问卷",
+      "code": "PSWQ",
+      "abbreviation": "PSWQ",
+      "citation": "Meyer, T. J., Miller, M. L., Metzger, R. L., & Borkovec, T. D. (1990). Development and validation of the Penn State Worry Questionnaire. Behaviour Research and Therapy, 28(6), 487-495. https://doi.org/10.1016/0005-7967(90)90135-6",
+      "license": "Public Domain",
+      "license_explanation": "Confirmed public domain by original author Thomas D. Borkovec (personal communication to Rudolf Cardinal, 2015-07-23, documented in CamCOPS). Also described as public domain at multiple sources and reproduced in full in Lam et al. (2005) Assessment Scales in Depression, Mania and Anxiety.",
+      "license_url": "https://camcops.readthedocs.io/en/latest/tasks/pswq.html",
+      "version": "1.0",
+      "url": "https://doi.org/10.1016/0005-7967(90)90135-6",
+      "domain": "Mental Health"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 5,
+      "min": 1,
+      "max": 5,
+      "labels": [
+        "likert_1",
+        "likert_2",
+        "likert_3",
+        "likert_4",
+        "likert_5"
+      ],
+      "question_head": "question_head"
+    },
+    "dimensions": [
+      {
+        "id": "worry",
+        "name": "Worry"
+      }
+    ],
+    "items": [
+      {
+        "id": "pswq1",
+        "text_key": "pswq1",
+        "type": "likert"
+      },
+      {
+        "id": "pswq2",
+        "text_key": "pswq2",
+        "type": "likert"
+      },
+      {
+        "id": "pswq3",
+        "text_key": "pswq3",
+        "type": "likert"
+      },
+      {
+        "id": "pswq4",
+        "text_key": "pswq4",
+        "type": "likert"
+      },
+      {
+        "id": "pswq5",
+        "text_key": "pswq5",
+        "type": "likert"
+      },
+      {
+        "id": "pswq6",
+        "text_key": "pswq6",
+        "type": "likert"
+      },
+      {
+        "id": "pswq7",
+        "text_key": "pswq7",
+        "type": "likert"
+      },
+      {
+        "id": "pswq8",
+        "text_key": "pswq8",
+        "type": "likert"
+      },
+      {
+        "id": "pswq9",
+        "text_key": "pswq9",
+        "type": "likert"
+      },
+      {
+        "id": "pswq10",
+        "text_key": "pswq10",
+        "type": "likert"
+      },
+      {
+        "id": "pswq11",
+        "text_key": "pswq11",
+        "type": "likert"
+      },
+      {
+        "id": "pswq12",
+        "text_key": "pswq12",
+        "type": "likert"
+      },
+      {
+        "id": "pswq13",
+        "text_key": "pswq13",
+        "type": "likert"
+      },
+      {
+        "id": "pswq14",
+        "text_key": "pswq14",
+        "type": "likert"
+      },
+      {
+        "id": "pswq15",
+        "text_key": "pswq15",
+        "type": "likert"
+      },
+      {
+        "id": "pswq16",
+        "text_key": "pswq16",
+        "type": "likert"
+      }
+    ],
+    "scoring": {
+      "worry": {
+        "method": "sum_coded",
+        "items": {
+          "pswq1": -1,
+          "pswq2": 1,
+          "pswq3": -1,
+          "pswq4": 1,
+          "pswq5": 1,
+          "pswq6": 1,
+          "pswq7": 1,
+          "pswq8": -1,
+          "pswq9": 1,
+          "pswq10": -1,
+          "pswq11": -1,
+          "pswq12": 1,
+          "pswq13": 1,
+          "pswq14": 1,
+          "pswq15": 1,
+          "pswq16": 1
+        }
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "pswq1": "如果我没有足够的时间把所有事都做完，我也不会为此担心。",
+      "pswq2": "担忧让我招架不住。",
+      "pswq3": "我不太会为事情担心。",
+      "pswq4": "很多情况都会让我担心。",
+      "pswq5": "我知道自己不该担心这些事，但就是忍不住。",
+      "pswq6": "有压力时，我非常担心。",
+      "pswq7": "我总有一些事在担心。",
+      "pswq8": "我很容易把令人担心的想法抛开。",
+      "pswq9": "我刚做完一项任务，就开始担心其他还要做的事。",
+      "pswq10": "我从不为任何事担心。",
+      "pswq11": "如果对某件事我已经无能为力，我就不再担心了。",
+      "pswq12": "我一向是个容易担心的人。",
+      "pswq13": "我察觉到自己一直在为一些事情担心。",
+      "pswq14": "一旦开始担心，我就停不下来。",
+      "pswq15": "我一直在担心。",
+      "pswq16": "在各项任务全部完成前，我一直为它们担心。",
+      "question_head": "请用 1 到 5 分评价每条陈述有多符合您平常的情况。",
+      "likert_1": "完全不符合",
+      "likert_2": "很少符合",
+      "likert_3": "有些符合",
+      "likert_4": "经常符合",
+      "likert_5": "非常符合"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "pswq",
+    "versionId": "pswq-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=PSWQ&repo=open"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://camcops.readthedocs.io/en/latest/tasks/pswq.html"
+      }
+    ],
+    "outcome": {
+      "dimension": "worry",
+      "label": "担忧总分",
+      "maximum": 80,
+      "method": "依原量表规则计算 16 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 16
+    },
+    "additionalOutcomes": [],
+    "translationStatus": "unvalidated"
+  }
+}

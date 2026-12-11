@@ -1,0 +1,129 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "病毒流行相关压力与焦虑量表（6 项）",
+      "code": "SAVE6",
+      "abbreviation": "SAVE-6",
+      "citation": "Chung, S., Kim, H. J., Ahn, M. H., Yeo, S., Kim, K., Jeong, J., Lee, J., & Suh, S. (2021). Development of the Stress and Anxiety to Viral Epidemics-6 items (SAVE-6) scale for assessing the anxiety response of the general population to the viral epidemic during the COVID-19 pandemic. Frontiers in Psychology, 12, 669606. https://doi.org/10.3389/fpsyg.2021.669606",
+      "license": "CC BY 4.0",
+      "version": "1.0",
+      "url": "https://doi.org/10.3389/fpsyg.2021.669606",
+      "domain": "Health"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 5,
+      "min": 0,
+      "max": 4,
+      "labels": [
+        "save_r0",
+        "save_r1",
+        "save_r2",
+        "save_r3",
+        "save_r4"
+      ],
+      "question_head": "question_head"
+    },
+    "dimensions": [
+      {
+        "id": "anxiety",
+        "name": "Viral Epidemic Anxiety",
+        "description": "Overall anxiety response to viral epidemic threats. Higher scores indicate greater anxiety."
+      }
+    ],
+    "items": [
+      {
+        "id": "save1",
+        "text_key": "save1",
+        "type": "likert"
+      },
+      {
+        "id": "save2",
+        "text_key": "save2",
+        "type": "likert"
+      },
+      {
+        "id": "save3",
+        "text_key": "save3",
+        "type": "likert"
+      },
+      {
+        "id": "save4",
+        "text_key": "save4",
+        "type": "likert"
+      },
+      {
+        "id": "save5",
+        "text_key": "save5",
+        "type": "likert"
+      },
+      {
+        "id": "save6",
+        "text_key": "save6",
+        "type": "likert"
+      }
+    ],
+    "scoring": {
+      "anxiety": {
+        "method": "sum_coded",
+        "items": [
+          "save1",
+          "save2",
+          "save3",
+          "save4",
+          "save5",
+          "save6"
+        ]
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "save1": "您害怕病毒疫情会无限期持续吗？",
+      "save2": "您害怕自己的健康因病毒而变差吗？",
+      "save3": "您担心自己可能会被感染吗？",
+      "save4": "您比平时更留意轻微的身体症状吗？",
+      "save5": "即使感染风险已降到最低，您还是担心别人会避开您吗？",
+      "save6": "您担心家人或朋友可能因为您而感染吗？",
+      "question_head": "请回答以下关于病毒疫情的想法和感受的问题。",
+      "save_r0": "从不",
+      "save_r1": "很少",
+      "save_r2": "有时",
+      "save_r3": "经常",
+      "save_r4": "总是"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "save6",
+    "versionId": "save6-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=SAVE6&repo=open"
+      }
+    ],
+    "outcome": {
+      "dimension": "anxiety",
+      "label": "病毒疫情相关焦虑",
+      "maximum": 24,
+      "method": "依原量表规则计算 6 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 0
+    },
+    "additionalOutcomes": [],
+    "translationStatus": "unvalidated"
+  }
+}

@@ -1,0 +1,365 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "患者满意度问卷简表（18 项）",
+      "code": "PSQ18",
+      "abbreviation": "PSQ-18",
+      "citation": "Marshall, G.N., & Hays, R.D. (1994). The Patient Satisfaction Questionnaire Short Form (PSQ-18). RAND, Santa Monica, CA. P-7865.",
+      "license": "Public Domain",
+      "version": "1.0",
+      "url": "https://www.rand.org/health-care/surveys_tools/psq.html",
+      "domain": "Health",
+      "license_explanation": "RAND Corporation places their health survey instruments in the public domain. RAND explicitly states these instruments are available for use without permission or fee.",
+      "license_url": "https://www.rand.org/health-care/surveys_tools/psq.html"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 5,
+      "min": 1,
+      "max": 5,
+      "labels": [
+        "psq_r1",
+        "psq_r2",
+        "psq_r3",
+        "psq_r4",
+        "psq_r5"
+      ],
+      "question_head": "psq_head"
+    },
+    "dimensions": [
+      {
+        "id": "general_satisfaction",
+        "name": "General Satisfaction",
+        "abbreviation": "GSAT",
+        "description": "Items 3 (+), 17 (–). Mean range 1–5."
+      },
+      {
+        "id": "technical_quality",
+        "name": "Technical Quality",
+        "abbreviation": "TECH",
+        "description": "Items 2 (+), 4 (–), 6 (+), 14 (–). Mean range 1–5."
+      },
+      {
+        "id": "interpersonal_manner",
+        "name": "Interpersonal Manner",
+        "abbreviation": "INTER",
+        "description": "Items 10 (–), 11 (+). Mean range 1–5."
+      },
+      {
+        "id": "communication",
+        "name": "Communication",
+        "abbreviation": "COMM",
+        "description": "Items 1 (+), 13 (–). Mean range 1–5."
+      },
+      {
+        "id": "financial_aspects",
+        "name": "Financial Aspects",
+        "abbreviation": "FINAN",
+        "description": "Items 5 (+), 7 (–). Mean range 1–5."
+      },
+      {
+        "id": "time_spent",
+        "name": "Time Spent with Doctor",
+        "abbreviation": "TIME",
+        "description": "Items 12 (–), 15 (+). Mean range 1–5."
+      },
+      {
+        "id": "access_convenience",
+        "name": "Access/Availability/Convenience",
+        "abbreviation": "ACCESS",
+        "description": "Items 8 (+), 9 (–), 16 (–), 18 (+). Mean range 1–5."
+      }
+    ],
+    "items": [
+      {
+        "id": "psq_inst",
+        "text_key": "psq_inst",
+        "type": "inst"
+      },
+      {
+        "id": "psq1",
+        "text_key": "psq1",
+        "type": "likert",
+        "dimension": "communication"
+      },
+      {
+        "id": "psq2",
+        "text_key": "psq2",
+        "type": "likert",
+        "dimension": "technical_quality"
+      },
+      {
+        "id": "psq3",
+        "text_key": "psq3",
+        "type": "likert",
+        "dimension": "general_satisfaction"
+      },
+      {
+        "id": "psq4",
+        "text_key": "psq4",
+        "type": "likert",
+        "dimension": "technical_quality"
+      },
+      {
+        "id": "psq5",
+        "text_key": "psq5",
+        "type": "likert",
+        "dimension": "financial_aspects"
+      },
+      {
+        "id": "psq6",
+        "text_key": "psq6",
+        "type": "likert",
+        "dimension": "technical_quality"
+      },
+      {
+        "id": "psq7",
+        "text_key": "psq7",
+        "type": "likert",
+        "dimension": "financial_aspects"
+      },
+      {
+        "id": "psq8",
+        "text_key": "psq8",
+        "type": "likert",
+        "dimension": "access_convenience"
+      },
+      {
+        "id": "psq9",
+        "text_key": "psq9",
+        "type": "likert",
+        "dimension": "access_convenience"
+      },
+      {
+        "id": "psq10",
+        "text_key": "psq10",
+        "type": "likert",
+        "dimension": "interpersonal_manner"
+      },
+      {
+        "id": "psq11",
+        "text_key": "psq11",
+        "type": "likert",
+        "dimension": "interpersonal_manner"
+      },
+      {
+        "id": "psq12",
+        "text_key": "psq12",
+        "type": "likert",
+        "dimension": "time_spent"
+      },
+      {
+        "id": "psq13",
+        "text_key": "psq13",
+        "type": "likert",
+        "dimension": "communication"
+      },
+      {
+        "id": "psq14",
+        "text_key": "psq14",
+        "type": "likert",
+        "dimension": "technical_quality"
+      },
+      {
+        "id": "psq15",
+        "text_key": "psq15",
+        "type": "likert",
+        "dimension": "time_spent"
+      },
+      {
+        "id": "psq16",
+        "text_key": "psq16",
+        "type": "likert",
+        "dimension": "access_convenience"
+      },
+      {
+        "id": "psq17",
+        "text_key": "psq17",
+        "type": "likert",
+        "dimension": "general_satisfaction"
+      },
+      {
+        "id": "psq18",
+        "text_key": "psq18",
+        "type": "likert",
+        "dimension": "access_convenience"
+      }
+    ],
+    "scoring": {
+      "general_satisfaction": {
+        "method": "mean_coded",
+        "items": {
+          "psq3": -1,
+          "psq17": 1
+        }
+      },
+      "technical_quality": {
+        "method": "mean_coded",
+        "items": {
+          "psq2": -1,
+          "psq4": 1,
+          "psq6": -1,
+          "psq14": 1
+        }
+      },
+      "interpersonal_manner": {
+        "method": "mean_coded",
+        "items": {
+          "psq10": 1,
+          "psq11": -1
+        }
+      },
+      "communication": {
+        "method": "mean_coded",
+        "items": {
+          "psq1": -1,
+          "psq13": 1
+        }
+      },
+      "financial_aspects": {
+        "method": "mean_coded",
+        "items": {
+          "psq5": -1,
+          "psq7": 1
+        }
+      },
+      "time_spent": {
+        "method": "mean_coded",
+        "items": {
+          "psq12": 1,
+          "psq15": -1
+        }
+      },
+      "access_convenience": {
+        "method": "mean_coded",
+        "items": {
+          "psq8": -1,
+          "psq9": 1,
+          "psq16": 1,
+          "psq18": -1
+        }
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "psq_inst": "以下陈述涉及您对所接受医疗服务的感受。请仔细阅读，并以您目前接受的医疗服务为依据。如果您最近没有接受医疗服务，请想想如果今天需要就医，您会有怎样的预期。请根据真实的体验作答。",
+      "psq1": "医生擅长解释为什么需要做医学检查。",
+      "psq2": "我觉得医生的诊所具备提供完整医疗服务所需的一切。",
+      "psq3": "我近来接受的医疗服务几乎无可挑剔。",
+      "psq4": "有时医生会让我怀疑他们的诊断是否正确。",
+      "psq5": "我相信自己能够获得所需的医疗服务，且经济上不会受到拖累。",
+      "psq6": "就医时，医务人员在诊治和检查我的时候会仔细查看各方面。",
+      "psq7": "我承担的医疗费用超过了自己能负担的范围。",
+      "psq8": "我能方便地找到自己需要的专科医生。",
+      "psq9": "在我就医的地方，人们等候急诊治疗的时间太长。",
+      "psq10": "医生对我太公事公办，缺少人情味。",
+      "psq11": "我的医生待我非常友好、礼貌。",
+      "psq12": "有时为我提供医疗服务的人给我看病时太匆忙。",
+      "psq13": "医生有时会忽略我告诉他们的情况。",
+      "psq14": "我有些怀疑给我看病的医生的能力。",
+      "psq15": "医生通常会花充足的时间和我交流。",
+      "psq16": "我觉得很难马上约到医疗服务。",
+      "psq17": "我对自己接受的医疗服务有些方面不满意。",
+      "psq18": "每当需要时，我都能获得医疗服务。",
+      "psq_head": "您有多同意或不同意以下陈述？",
+      "psq_r1": "非常同意",
+      "psq_r2": "同意",
+      "psq_r3": "不确定",
+      "psq_r4": "不同意",
+      "psq_r5": "非常不同意"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "psq18",
+    "versionId": "psq18-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=PSQ18&repo=open"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://www.rand.org/health-care/surveys_tools/psq.html"
+      }
+    ],
+    "outcome": {
+      "dimension": "general_satisfaction",
+      "label": "总体满意度",
+      "maximum": 5,
+      "method": "依原量表规则计算 2 项的平均分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 1
+    },
+    "additionalOutcomes": [
+      {
+        "dimension": "technical_quality",
+        "label": "技术质量",
+        "maximum": 5,
+        "method": "依原量表规则计算 4 项的平均分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 1
+      },
+      {
+        "dimension": "interpersonal_manner",
+        "label": "人际态度",
+        "maximum": 5,
+        "method": "依原量表规则计算 2 项的平均分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 1
+      },
+      {
+        "dimension": "communication",
+        "label": "沟通",
+        "maximum": 5,
+        "method": "依原量表规则计算 2 项的平均分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 1
+      },
+      {
+        "dimension": "financial_aspects",
+        "label": "经济负担",
+        "maximum": 5,
+        "method": "依原量表规则计算 2 项的平均分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 1
+      },
+      {
+        "dimension": "time_spent",
+        "label": "医生投入的时间",
+        "maximum": 5,
+        "method": "依原量表规则计算 2 项的平均分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 1
+      },
+      {
+        "dimension": "access_convenience",
+        "label": "服务可及性与便利性",
+        "maximum": 5,
+        "method": "依原量表规则计算 4 项的平均分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 1
+      }
+    ],
+    "translationStatus": "unvalidated"
+  }
+}

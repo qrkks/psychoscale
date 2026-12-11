@@ -1,7 +1,8 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { parseArgs } from 'node:util'
-import { getAssessmentResults, getOptions, getPresentation, parseOsd } from '../apps/web/app/lib/osd.ts'
+import { getAssessmentResults, getOptions, parseOsd } from '../apps/web/app/lib/osd.ts'
+import { reviewedEditions } from './openscales-editions.mjs'
 
 const dataDir = new URL('../data/scales/', import.meta.url)
 const outputDir = new URL('openscales/', dataDir)
@@ -17,8 +18,9 @@ const held = new Map([
   ['pcl5', '美国退伍军人事务部说明供合格专业人员和研究人员使用'],
   ['pcptsd5', '美国退伍军人事务部说明供合格专业人员和研究人员使用'],
   ['mhi38', '包含直接询问自杀想法的题项，需核对该题及全量表的施测与反馈'],
-  ['mhi5', '来源对反向计分的说明需与 RAND 原规则核对'],
-  ...['mos-sf-12', 'mos-sf-20', 'mos-sf-36', 'vfq-25', 'phq15', 'phqpanic'].map(id => [id, '需逐项核对正式计分、跳题或不适用选项'])
+  ['ace', '量表权利方要求使用者取得授权协议'],
+  ['zaq', '上游标明现有计分键仅供参考，需核对正式版'],
+  ...['mos-sf-12', 'mos-sf-20', 'vfq-25', 'phqpanic'].map(id => [id, '需逐项核对正式计分、跳题或不适用选项'])
 ])
 const phqSources = [
   { label: 'PHQ 原版手册与计分', url: phqManual },
@@ -80,18 +82,23 @@ function fixDefaultForm(id, definition) {
 function prepare(record, source) {
   if (held.has(record.id)) throw new Error(held.get(record.id))
   const { definition } = source
+  const reviewed = reviewedEditions[record.id]
   const info = definition.scale_info
   if (info.code.toLowerCase() !== record.code.toLowerCase() || !info.version || !info.citation) {
     throw new Error('来源标识、版本或引用不完整')
   }
   const phq = record.id === 'phq9'
-  if (!phq && (!/^(public domain|cc0(?: 1\.0)?|cc by(?: 2\.0| 3\.0(?: au)?| 4\.0)?|cc by-sa 4\.0)$/i.test(info.license ?? '') ||
+  if (!phq && !reviewed?.rights && (!/^(public domain|cc0(?: 1\.0)?|cc by(?: 2\.0| 3\.0(?: au)?| 4\.0)?|cc by-sa 4\.0)$/i.test(info.license ?? '') ||
       /(?:believed|available for research use|non.commercial|cc by.nc|all rights reserved)/i.test(info.license_explanation ?? ''))) {
     throw new Error('公开施测与再分发许可需要单独核对')
   }
 
   const locale = chooseLocale(source.translations)
   if (!locale) throw new Error('缺少适合本站显示的完整语言版本')
+  if (reviewed && locale !== 'en') throw new Error('该题本的调整按已核对的英文版定义')
+  const changes = reviewed?.adapt(definition, source.translations)
+  if (reviewed?.license) info.license = reviewed.license
+  if (reviewed?.licenseUrl) info.license_url = reviewed.licenseUrl
   if (phq) {
     const final = definition.items.find(item => item.id === 'phq9')
     if (locale.toLowerCase() !== 'zh-cn' || final?.visible_when?.parameter !== 'include_q9' || definition.parameters?.include_q9?.default !== true) {
@@ -111,7 +118,10 @@ function prepare(record, source) {
     const responseScale = item.response_scale ? definition.response_scales?.[item.response_scale] : definition.likert_options
     if (item.likert_points === responseScale?.points) delete item.likert_points
     delete item.random_group
-    if (!['inst', 'section', 'likert', 'multi'].includes(item.type) || item.visible_when || item.required === false || Object.keys(item).some(key => !itemKeys.has(key))) {
+    if (!['inst', 'section', 'likert', 'multi'].includes(item.type) ||
+        (item.visible_when && !reviewed?.hasSkipLogic) ||
+        (item.required === false && !reviewed?.allOptional && !reviewed?.optional?.includes(item.id)) ||
+        Object.keys(item).some(key => !itemKeys.has(key))) {
       throw new Error('存在尚需适配的题型或作答规则：' + item.id)
     }
     for (const key of [item.text_key, item.title_key, item.question_head]) if (key) visibleKeys.add(key)
@@ -141,29 +151,33 @@ function prepare(record, source) {
   const outcomes = Object.entries(definition.scoring).map(([dimension, rule]) => ({
     dimension, label: phq ? '总分' : definition.dimensions?.find(row => row.id === dimension)?.name ?? rule.name ?? dimension,
     maximum: 1, method: rule.method === 'mean_coded' ? '按原规则编码后取平均。' : '按原规则编码后相加。',
-    showBands: false, interpretations: {}
+    showBands: false, interpretations: {},
+    ...(reviewed?.scoreEmptyAsZero && { scoreEmptyAsZero: true }),
+    ...(reviewed?.omitIfUnanswered && { omitIfUnanswered: true })
   }))
   if (!outcomes.length) throw new Error('来源未定义分数')
 
   const meta = {
     scaleId: record.id, versionId, locale,
     edition: phq ? 'OpenScales 大陆简体中文版 · PHQ-9 九项版' : `OpenScales 版 ${info.version}`,
-    rights: phq ? 'PHQ 手册允许复制、翻译、展示和分发。中文题项及 OSD 编码来自 OpenScales。'
-      : `题项许可为 ${info.license}。沿用 OpenScales 的题项及计分编码，保留作者与来源署名。`,
+    rights: reviewed?.rights ?? (phq ? 'PHQ 手册允许复制、翻译、展示和分发。中文题项及 OSD 编码来自 OpenScales。'
+      : `题项许可为 ${info.license}。${changes ? '以 OpenScales 题本为基础' : '沿用 OpenScales 的题项及计分编码'}，保留作者与来源署名。`),
     allowRedistribution: true,
-    sources: [...record.sources, ...(phq ? phqSources : []), ...(/^https:\/\//i.test(info.license_url ?? '')
-      ? [{ label: '量表许可出处', url: info.license_url }] : [])],
+    sources: [...new Map([...record.sources, ...(phq ? phqSources : []), ...(reviewed?.sources ?? []),
+      ...(/^https:\/\//i.test(info.license_url ?? '') ? [{ label: '量表许可出处', url: info.license_url }] : [])
+    ].map(entry => [entry.url, entry])).values()],
     outcome: outcomes[0], additionalOutcomes: outcomes.slice(1),
     ...(phq && { supportItem: 'phq9' })
   }
   definition.implementation = { ...definition.implementation,
     notes: [definition.implementation?.notes, 'PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text.',
-      ...(phq ? ['PsychoScale administers the fixed nine-item PHQ-9.'] : [])].filter(Boolean).join(' ')
+      phq && 'PsychoScale administers the fixed nine-item PHQ-9.', changes].filter(Boolean).join(' ')
   }
   const bundle = parseOsd(JSON.stringify({ ...source, translations: { [locale]: translations }, 'x-psychoscale': meta }))
-  const { questions } = getPresentation(bundle, {})
-  const confirmedCount = record.id === 'bps' ? 15 : record.itemCount
-  if (questions.length !== confirmedCount) throw new Error(`实际题数 ${questions.length} 与核对值 ${confirmedCount} 不一致`)
+  const questions = bundle.definition.items.filter(item => !['inst', 'section'].includes(item.type))
+  const confirmedCount = reviewed?.itemCount ?? (record.id === 'bps' ? 15 : record.itemCount)
+  const questionCount = reviewed?.questionCount ?? confirmedCount
+  if (questions.length !== questionCount) throw new Error(`实际作答字段数 ${questions.length} 与核对值 ${questionCount} 不一致`)
   const options = new Map(questions.map(item => [item.id, getOptions(bundle, item).map(option => option.value)]))
   const base = Object.fromEntries(questions.map(item => [item.id, options.get(item.id)[0]]))
   const scoredIds = new Set()
@@ -194,10 +208,11 @@ function prepare(record, source) {
       if (code === -1) reversals++
     }
     if (rule.method === 'mean_coded') { minRaw /= items.length; maxRaw /= items.length }
-    const range = [transform(minRaw, rule.transform), transform(maxRaw, rule.transform)]
+    const rangeCases = reviewed?.rangeCases?.[outcome.dimension]
+    const range = rangeCases?.map(({ score }) => score) ?? [transform(minRaw, rule.transform), transform(maxRaw, rule.transform)]
     outcome.minimum = Math.min(...range)
     outcome.maximum = Math.max(...range)
-    const actual = [minCase, maxCase].map(answers => getAssessmentResults(bundle, answers)?.[i]?.score.value)
+    const actual = (rangeCases ?? [minCase, maxCase]).map(answers => getAssessmentResults(bundle, answers)?.[i]?.score.value)
     if (outcome.maximum <= outcome.minimum || actual.some((score, k) => Math.abs((score ?? Infinity) - range[k]) > 1e-9)) {
       throw new Error('实际计分与预期量程不同：' + outcome.dimension)
     }
@@ -205,22 +220,28 @@ function prepare(record, source) {
     outcome.method = `取 ${items.length} 题${reversals ? `，其中 ${reversals} 题反向计分，随后` : ''}${calculation}${rule.transform?.length ? '，再按原规则换算' : ''}。`
     if (phq) outcome.direction = '分数范围为 0–27。分数越高，表示过去两周报告的抑郁相关症状越频繁。'
   }
-  if (scoredIds.size !== questions.length) throw new Error('有作答题未进入已核对的计分规则')
+  if (questions.some(item => !scoredIds.has(item.id) && !reviewed?.unscored?.includes(item.id))) throw new Error('有作答题未进入已核对的计分规则')
   const registration = { versionId, assessmentFile, assessmentLocale: locale.toLowerCase(),
+    ...(confirmedCount !== record.itemCount && { itemCount: confirmedCount }),
+    ...(questionCount !== confirmedCount && { assessmentQuestionCount: questionCount }),
+    ...(reviewed?.instrumentTitle && { instrumentTitle: reviewed.instrumentTitle }),
     ...(record.id === 'bps' && { itemCount: confirmedCount, population: '青少年' }),
     ...(record.id === 'gds15' && { population: '老年人', recall: '过去一周' }),
     ...(phq && { instrumentTitle: 'PHQ-9 抑郁症状自评', population: '成人', recall: '过去两周' }) }
   return { bundle, registration }
 }
 
-const { values } = parseArgs({ options: { from: { type: 'string' }, apply: { type: 'boolean' } } })
+const { values } = parseArgs({ options: { from: { type: 'string' }, only: { type: 'string', multiple: true }, apply: { type: 'boolean' } } })
 if (!values.from) throw new Error('请使用 --from 指定上游 .osd 或 JSON 文件所在目录')
 const records = JSON.parse(readFileSync(new URL('openscales.json', dataDir), 'utf8'))
+const selected = values.only ? records.filter(record => values.only.includes(record.id)) : records
+const unknown = values.only?.filter(id => !selected.some(record => record.id === id)) ?? []
+if (unknown.length) throw new Error('未找到目录 ID：' + unknown.join(', '))
 const registrations = JSON.parse(readFileSync(recordsPath, 'utf8'))
 const enabled = []
 const skipped = []
 const staged = []
-for (const record of records) {
+for (const record of selected) {
   try {
     const path = join(values.from, `${record.id}.json`)
     const input = existsSync(path) ? path : join(values.from, `${record.id}.osd`)

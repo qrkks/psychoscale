@@ -1,0 +1,208 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "成人孤独症特质筛查量表（RAADS-14）",
+      "code": "RAADS14",
+      "abbreviation": "RAADS-14",
+      "citation": "Eriksson, J. M., Andersen, L. M. J., & Bejerot, S. (2013). RAADS-14 Screen: Validity of a screening tool for autism spectrum disorder in an adult psychiatric population. Molecular Autism, 4(1), 49. https://doi.org/10.1186/2040-2392-4-49",
+      "license": "CC BY 2.0",
+      "version": "1.0",
+      "url": "https://doi.org/10.1186/2040-2392-4-49",
+      "domain": "Mental Health"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "dimensions": [
+      {
+        "id": "autism_spectrum",
+        "name": "Autism Spectrum"
+      }
+    ],
+    "items": [
+      {
+        "id": "raads14_inst",
+        "text_key": "raads14_inst",
+        "type": "inst"
+      },
+      {
+        "id": "raads1",
+        "text_key": "raads1",
+        "type": "likert"
+      },
+      {
+        "id": "raads2",
+        "text_key": "raads2",
+        "type": "likert"
+      },
+      {
+        "id": "raads3",
+        "text_key": "raads3",
+        "type": "likert"
+      },
+      {
+        "id": "raads4",
+        "text_key": "raads4",
+        "type": "likert"
+      },
+      {
+        "id": "raads5",
+        "text_key": "raads5",
+        "type": "likert"
+      },
+      {
+        "id": "raads6",
+        "text_key": "raads6",
+        "type": "multi",
+        "options": [
+          {
+            "text_key": "raads_both",
+            "value": 0
+          },
+          {
+            "text_key": "raads_now",
+            "value": 1
+          },
+          {
+            "text_key": "raads_younger",
+            "value": 2
+          },
+          {
+            "text_key": "raads_never",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "id": "raads7",
+        "text_key": "raads7",
+        "type": "likert"
+      },
+      {
+        "id": "raads8",
+        "text_key": "raads8",
+        "type": "likert"
+      },
+      {
+        "id": "raads9",
+        "text_key": "raads9",
+        "type": "likert"
+      },
+      {
+        "id": "raads10",
+        "text_key": "raads10",
+        "type": "likert"
+      },
+      {
+        "id": "raads11",
+        "text_key": "raads11",
+        "type": "likert"
+      },
+      {
+        "id": "raads12",
+        "text_key": "raads12",
+        "type": "likert"
+      },
+      {
+        "id": "raads13",
+        "text_key": "raads13",
+        "type": "likert"
+      },
+      {
+        "id": "raads14",
+        "text_key": "raads14",
+        "type": "likert"
+      }
+    ],
+    "scoring": {
+      "autism_spectrum": {
+        "method": "sum_coded",
+        "items": [
+          "raads1",
+          "raads2",
+          "raads3",
+          "raads4",
+          "raads5",
+          "raads6",
+          "raads7",
+          "raads8",
+          "raads9",
+          "raads10",
+          "raads11",
+          "raads12",
+          "raads13",
+          "raads14"
+        ]
+      }
+    },
+    "likert_options": {
+      "points": 4,
+      "min": 0,
+      "max": 3,
+      "labels": [
+        "likert_1",
+        "likert_2",
+        "likert_3",
+        "likert_4"
+      ]
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "raads14_inst": "以下每条陈述在多大程度上符合您的情况？",
+      "raads1": "和人交谈时，我很难弄清对方有什么感受。",
+      "raads2": "一些普通质地对别人没什么影响，但接触我的皮肤时却让我非常难受。",
+      "raads3": "我很难在群体中工作并正常参与。",
+      "raads4": "我很难弄明白别人对我有什么期待。",
+      "raads5": "在社交场合，我常不知道该怎么做。",
+      "raads6": "我能和别人闲聊、寒暄。",
+      "raads_both": "现在和小时候都符合",
+      "raads_now": "仅现在符合",
+      "raads_younger": "仅 16 岁前符合",
+      "raads_never": "从未符合",
+      "raads7": "各种感觉刺激让我难以承受时，我不得不独处，避开这些刺激。",
+      "raads8": "我搞不懂怎样交朋友和与人交往。",
+      "raads9": "和人聊天时，我很难判断什么时候轮到我说、什么时候该听。",
+      "raads10": "有时我不得不捂住耳朵来挡住令我难受的声音（例如吸尘器声，或别人说得太多、太大声）。",
+      "raads11": "和人交谈时，我有时很难看懂对方的表情、手势或身体动作。",
+      "raads12": "我关注细节，而不是整体意思。",
+      "raads13": "我太容易按字面理解，所以经常没听出别人的真正意思。",
+      "raads14": "我惯用的做事方式突然被改变时，我会非常难受。",
+      "likert_1": "现在和小时候都符合",
+      "likert_2": "仅现在符合",
+      "likert_3": "仅 16 岁前符合",
+      "likert_4": "从未符合"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "raads14",
+    "versionId": "raads14-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=RAADS14&repo=open"
+      }
+    ],
+    "outcome": {
+      "dimension": "autism_spectrum",
+      "label": "RAADS-14 筛查总分",
+      "maximum": 42,
+      "method": "依原量表规则计算 14 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 0
+    },
+    "additionalOutcomes": [],
+    "translationStatus": "unvalidated"
+  }
+}

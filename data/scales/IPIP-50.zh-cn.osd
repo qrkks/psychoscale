@@ -1,0 +1,574 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "IPIP 五大人格因素標記量表（50 題）",
+      "code": "IPIP-50",
+      "version": "1.0",
+      "license": "Public domain (IPIP)",
+      "license_url": "https://ipip.ori.org/newPermission.htm",
+      "url": "https://ipip.ori.org/ChineseAB5CFactorMarkers.htm",
+      "citation": "Goldberg, L. R. (1992). The development of markers for the Big-Five factor structure. Psychological Assessment, 4(1), 26–42. https://doi.org/10.1037/1040-3590.4.1.26 Traditional Chinese translation: Sih-Ci Jhu."
+    },
+    "implementation": {
+      "author": "PsychoScale",
+      "notes": "Uses the published IPIP sample form order and official five-scale scoring. The web instructions describe the site’s own privacy behavior. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 5,
+      "min": 1,
+      "max": 5,
+      "labels": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5"
+      ]
+    },
+    "dimensions": [
+      {
+        "id": "extraversion",
+        "name": "外向性"
+      },
+      {
+        "id": "agreeableness",
+        "name": "宜人性"
+      },
+      {
+        "id": "conscientiousness",
+        "name": "盡責性"
+      },
+      {
+        "id": "emotional_stability",
+        "name": "情緒穩定性"
+      },
+      {
+        "id": "intellect",
+        "name": "才智與想像力"
+      }
+    ],
+    "items": [
+      {
+        "id": "instructions",
+        "type": "inst",
+        "text_key": "instructions"
+      },
+      {
+        "id": "ipip1",
+        "type": "likert",
+        "dimension": "extraversion",
+        "text_key": "ipip1"
+      },
+      {
+        "id": "ipip2",
+        "type": "likert",
+        "dimension": "agreeableness",
+        "text_key": "ipip2"
+      },
+      {
+        "id": "ipip3",
+        "type": "likert",
+        "dimension": "conscientiousness",
+        "text_key": "ipip3"
+      },
+      {
+        "id": "ipip4",
+        "type": "likert",
+        "dimension": "emotional_stability",
+        "text_key": "ipip4"
+      },
+      {
+        "id": "ipip5",
+        "type": "likert",
+        "dimension": "intellect",
+        "text_key": "ipip5"
+      },
+      {
+        "id": "ipip6",
+        "type": "likert",
+        "dimension": "extraversion",
+        "text_key": "ipip6"
+      },
+      {
+        "id": "ipip7",
+        "type": "likert",
+        "dimension": "agreeableness",
+        "text_key": "ipip7"
+      },
+      {
+        "id": "ipip8",
+        "type": "likert",
+        "dimension": "conscientiousness",
+        "text_key": "ipip8"
+      },
+      {
+        "id": "ipip9",
+        "type": "likert",
+        "dimension": "emotional_stability",
+        "text_key": "ipip9"
+      },
+      {
+        "id": "ipip10",
+        "type": "likert",
+        "dimension": "intellect",
+        "text_key": "ipip10"
+      },
+      {
+        "id": "ipip11",
+        "type": "likert",
+        "dimension": "extraversion",
+        "text_key": "ipip11"
+      },
+      {
+        "id": "ipip12",
+        "type": "likert",
+        "dimension": "agreeableness",
+        "text_key": "ipip12"
+      },
+      {
+        "id": "ipip13",
+        "type": "likert",
+        "dimension": "conscientiousness",
+        "text_key": "ipip13"
+      },
+      {
+        "id": "ipip14",
+        "type": "likert",
+        "dimension": "emotional_stability",
+        "text_key": "ipip14"
+      },
+      {
+        "id": "ipip15",
+        "type": "likert",
+        "dimension": "intellect",
+        "text_key": "ipip15"
+      },
+      {
+        "id": "ipip16",
+        "type": "likert",
+        "dimension": "extraversion",
+        "text_key": "ipip16"
+      },
+      {
+        "id": "ipip17",
+        "type": "likert",
+        "dimension": "agreeableness",
+        "text_key": "ipip17"
+      },
+      {
+        "id": "ipip18",
+        "type": "likert",
+        "dimension": "conscientiousness",
+        "text_key": "ipip18"
+      },
+      {
+        "id": "ipip19",
+        "type": "likert",
+        "dimension": "emotional_stability",
+        "text_key": "ipip19"
+      },
+      {
+        "id": "ipip20",
+        "type": "likert",
+        "dimension": "intellect",
+        "text_key": "ipip20"
+      },
+      {
+        "id": "ipip21",
+        "type": "likert",
+        "dimension": "extraversion",
+        "text_key": "ipip21"
+      },
+      {
+        "id": "ipip22",
+        "type": "likert",
+        "dimension": "agreeableness",
+        "text_key": "ipip22"
+      },
+      {
+        "id": "ipip23",
+        "type": "likert",
+        "dimension": "conscientiousness",
+        "text_key": "ipip23"
+      },
+      {
+        "id": "ipip24",
+        "type": "likert",
+        "dimension": "emotional_stability",
+        "text_key": "ipip24"
+      },
+      {
+        "id": "ipip25",
+        "type": "likert",
+        "dimension": "intellect",
+        "text_key": "ipip25"
+      },
+      {
+        "id": "ipip26",
+        "type": "likert",
+        "dimension": "extraversion",
+        "text_key": "ipip26"
+      },
+      {
+        "id": "ipip27",
+        "type": "likert",
+        "dimension": "agreeableness",
+        "text_key": "ipip27"
+      },
+      {
+        "id": "ipip28",
+        "type": "likert",
+        "dimension": "conscientiousness",
+        "text_key": "ipip28"
+      },
+      {
+        "id": "ipip29",
+        "type": "likert",
+        "dimension": "emotional_stability",
+        "text_key": "ipip29"
+      },
+      {
+        "id": "ipip30",
+        "type": "likert",
+        "dimension": "intellect",
+        "text_key": "ipip30"
+      },
+      {
+        "id": "ipip31",
+        "type": "likert",
+        "dimension": "extraversion",
+        "text_key": "ipip31"
+      },
+      {
+        "id": "ipip32",
+        "type": "likert",
+        "dimension": "agreeableness",
+        "text_key": "ipip32"
+      },
+      {
+        "id": "ipip33",
+        "type": "likert",
+        "dimension": "conscientiousness",
+        "text_key": "ipip33"
+      },
+      {
+        "id": "ipip34",
+        "type": "likert",
+        "dimension": "emotional_stability",
+        "text_key": "ipip34"
+      },
+      {
+        "id": "ipip35",
+        "type": "likert",
+        "dimension": "intellect",
+        "text_key": "ipip35"
+      },
+      {
+        "id": "ipip36",
+        "type": "likert",
+        "dimension": "extraversion",
+        "text_key": "ipip36"
+      },
+      {
+        "id": "ipip37",
+        "type": "likert",
+        "dimension": "agreeableness",
+        "text_key": "ipip37"
+      },
+      {
+        "id": "ipip38",
+        "type": "likert",
+        "dimension": "conscientiousness",
+        "text_key": "ipip38"
+      },
+      {
+        "id": "ipip39",
+        "type": "likert",
+        "dimension": "emotional_stability",
+        "text_key": "ipip39"
+      },
+      {
+        "id": "ipip40",
+        "type": "likert",
+        "dimension": "intellect",
+        "text_key": "ipip40"
+      },
+      {
+        "id": "ipip41",
+        "type": "likert",
+        "dimension": "extraversion",
+        "text_key": "ipip41"
+      },
+      {
+        "id": "ipip42",
+        "type": "likert",
+        "dimension": "agreeableness",
+        "text_key": "ipip42"
+      },
+      {
+        "id": "ipip43",
+        "type": "likert",
+        "dimension": "conscientiousness",
+        "text_key": "ipip43"
+      },
+      {
+        "id": "ipip44",
+        "type": "likert",
+        "dimension": "emotional_stability",
+        "text_key": "ipip44"
+      },
+      {
+        "id": "ipip45",
+        "type": "likert",
+        "dimension": "intellect",
+        "text_key": "ipip45"
+      },
+      {
+        "id": "ipip46",
+        "type": "likert",
+        "dimension": "extraversion",
+        "text_key": "ipip46"
+      },
+      {
+        "id": "ipip47",
+        "type": "likert",
+        "dimension": "agreeableness",
+        "text_key": "ipip47"
+      },
+      {
+        "id": "ipip48",
+        "type": "likert",
+        "dimension": "conscientiousness",
+        "text_key": "ipip48"
+      },
+      {
+        "id": "ipip49",
+        "type": "likert",
+        "dimension": "emotional_stability",
+        "text_key": "ipip49"
+      },
+      {
+        "id": "ipip50",
+        "type": "likert",
+        "dimension": "intellect",
+        "text_key": "ipip50"
+      }
+    ],
+    "scoring": {
+      "extraversion": {
+        "method": "sum_coded",
+        "items": {
+          "ipip1": 1,
+          "ipip6": -1,
+          "ipip11": 1,
+          "ipip16": -1,
+          "ipip21": 1,
+          "ipip26": -1,
+          "ipip31": 1,
+          "ipip36": -1,
+          "ipip41": 1,
+          "ipip46": -1
+        }
+      },
+      "agreeableness": {
+        "method": "sum_coded",
+        "items": {
+          "ipip2": -1,
+          "ipip7": 1,
+          "ipip12": -1,
+          "ipip17": 1,
+          "ipip22": -1,
+          "ipip27": 1,
+          "ipip32": -1,
+          "ipip37": 1,
+          "ipip42": 1,
+          "ipip47": 1
+        }
+      },
+      "conscientiousness": {
+        "method": "sum_coded",
+        "items": {
+          "ipip3": 1,
+          "ipip8": -1,
+          "ipip13": 1,
+          "ipip18": -1,
+          "ipip23": 1,
+          "ipip28": -1,
+          "ipip33": 1,
+          "ipip38": -1,
+          "ipip43": 1,
+          "ipip48": 1
+        }
+      },
+      "emotional_stability": {
+        "method": "sum_coded",
+        "items": {
+          "ipip4": -1,
+          "ipip9": 1,
+          "ipip14": -1,
+          "ipip19": 1,
+          "ipip24": -1,
+          "ipip29": -1,
+          "ipip34": -1,
+          "ipip39": -1,
+          "ipip44": -1,
+          "ipip49": -1
+        }
+      },
+      "intellect": {
+        "method": "sum_coded",
+        "items": {
+          "ipip5": 1,
+          "ipip10": -1,
+          "ipip15": 1,
+          "ipip20": -1,
+          "ipip25": 1,
+          "ipip30": -1,
+          "ipip35": 1,
+          "ipip40": 1,
+          "ipip45": 1,
+          "ipip50": 1
+        }
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "instructions": "请依照自己目前的一般情况作答。可以参照你认识的年龄相近且性别相同的人，选择每个叙述形容你的准确程度。请完成全部题目。",
+      "ipip1": "我是派对中的灵魂人物。",
+      "ipip2": "我觉得自己很少关心别人。",
+      "ipip3": "我随时做好准备。",
+      "ipip4": "我容易感到压力过大。",
+      "ipip5": "我词汇丰富。",
+      "ipip6": "我话不多。",
+      "ipip7": "我对人感兴趣。",
+      "ipip8": "我总是丢三落四。",
+      "ipip9": "我大多时候是放松的。",
+      "ipip10": "我对于理解抽象概念有困难。",
+      "ipip11": "我和其他人在一起时感觉自在。",
+      "ipip12": "我会侮辱别人。",
+      "ipip13": "我经常注意细节。",
+      "ipip14": "我时常为事担心。",
+      "ipip15": "我有生动的想像力。",
+      "ipip16": "我是个低调的人。",
+      "ipip17": "我会同情他人的感受。",
+      "ipip18": "我常把事物弄得一团糟。",
+      "ipip19": "我很少感到郁闷。",
+      "ipip20": "我对抽象概念不感兴趣。",
+      "ipip21": "我总是主动开始谈话。",
+      "ipip22": "我对别人的问题不感兴趣。",
+      "ipip23": "我会立即将日常家务做完。",
+      "ipip24": "我容易受扰乱。",
+      "ipip25": "我常有绝佳的点子。",
+      "ipip26": "我没什么话说。",
+      "ipip27": "我有颗柔软的心。",
+      "ipip28": "我常忘记物归原处。",
+      "ipip29": "我容易感到闷闷不乐。",
+      "ipip30": "我想像力欠佳。",
+      "ipip31": "在聚会中我会跟许多不同的人说话。",
+      "ipip32": "我对别人没什么兴趣。",
+      "ipip33": "我喜欢井然有序。",
+      "ipip34": "我的心情变化很大。",
+      "ipip35": "我可以很快理解事物。",
+      "ipip36": "我不喜欢引起别人对自己的注意。",
+      "ipip37": "我总会为别人抽出时间。",
+      "ipip38": "我会推卸责任。",
+      "ipip39": "我的心情时常起伏不定。",
+      "ipip40": "我常使用艰涩的字汇。",
+      "ipip41": "我不介意成为注目的焦点。",
+      "ipip42": "我能感受他人的情绪。",
+      "ipip43": "我总是按照预定计划行事。",
+      "ipip44": "我容易感到烦躁。",
+      "ipip45": "我会花时间反思事物。",
+      "ipip46": "我和陌生人相处时显得安静。",
+      "ipip47": "我能使人感到自在。",
+      "ipip48": "我对我的工作要求严谨。",
+      "ipip49": "我常感到郁闷。",
+      "ipip50": "我总是充满想法。",
+      "r1": "非常不贴切",
+      "r2": "有些不贴切",
+      "r3": "普通",
+      "r4": "有些贴切",
+      "r5": "非常贴切"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "ipip-50",
+    "versionId": "ipip-50-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "依 IPIP 收录的 Sih-Ci Jhu 繁体题本转写为简体中文。IPIP 量表属公有领域。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "IPIP 50 題繁體中文版",
+        "url": "https://ipip.ori.org/ChineseAB5CFactorMarkers.htm"
+      },
+      {
+        "label": "IPIP official scoring key",
+        "url": "https://ipip.ori.org/newBigFive5broadKey.htm"
+      },
+      {
+        "label": "IPIP 翻譯與驗證資料",
+        "url": "https://ipip.ori.org/newItemTranslations.htm"
+      },
+      {
+        "label": "IPIP scoring instructions",
+        "url": "https://ipip.ori.org/newScoringInstructions.htm"
+      },
+      {
+        "label": "IPIP public-domain terms",
+        "url": "https://ipip.ori.org/newPermission.htm"
+      }
+    ],
+    "outcome": {
+      "dimension": "extraversion",
+      "label": "外向性",
+      "minimum": 10,
+      "maximum": 50,
+      "method": "依原量表规则计算 10 项的合计分。",
+      "showBands": false,
+      "interpretations": {}
+    },
+    "additionalOutcomes": [
+      {
+        "dimension": "agreeableness",
+        "label": "宜人性",
+        "minimum": 10,
+        "maximum": 50,
+        "method": "依原量表规则计算 10 项的合计分。",
+        "showBands": false,
+        "interpretations": {}
+      },
+      {
+        "dimension": "conscientiousness",
+        "label": "尽责性",
+        "minimum": 10,
+        "maximum": 50,
+        "method": "依原量表规则计算 10 项的合计分。",
+        "showBands": false,
+        "interpretations": {}
+      },
+      {
+        "dimension": "emotional_stability",
+        "label": "情绪稳定性",
+        "minimum": 10,
+        "maximum": 50,
+        "method": "依原量表规则计算 10 项的合计分。",
+        "showBands": false,
+        "interpretations": {}
+      },
+      {
+        "dimension": "intellect",
+        "label": "才智与想像力",
+        "minimum": 10,
+        "maximum": 50,
+        "method": "依原量表规则计算 10 项的合计分。",
+        "showBands": false,
+        "interpretations": {}
+      }
+    ],
+    "translationStatus": "unvalidated"
+  }
+}

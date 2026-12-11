@@ -1,0 +1,251 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "code": "BPS",
+      "name": "青少年就寝拖延量表",
+      "abbreviation": "BPS",
+      "citation": "Magalhães, P., Cruz, V., Teixeira, S., Fuentes, S., & Rosário, P. (2020). An exploratory study on sleep procrastination: Bedtime vs. while-in-bed procrastination. International Journal of Environmental Research and Public Health, 17(16), 5892. https://doi.org/10.3390/ijerph17165892",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.3390/ijerph17165892",
+      "version": "1.0",
+      "domain": "Health"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-06-09",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 5,
+      "min": 1,
+      "labels": [
+        "BPS_r1",
+        "BPS_r2",
+        "BPS_r3",
+        "BPS_r4",
+        "BPS_r5"
+      ],
+      "question_head": "BPS_head"
+    },
+    "dimensions": [
+      {
+        "id": "BedtimeProc",
+        "name": "Bedtime Procrastination",
+        "description": "Tendency to delay going to bed without external reasons"
+      },
+      {
+        "id": "WhileInBed",
+        "name": "While-in-Bed Procrastination",
+        "description": "Tendency to engage in non-sleep activities while in bed before falling asleep"
+      }
+    ],
+    "items": [
+      {
+        "id": "BPS_sec1",
+        "type": "section",
+        "text_key": "BPS_sec1_head"
+      },
+      {
+        "id": "BPS001",
+        "type": "likert",
+        "text_key": "BPS001",
+        "dimension": "BedtimeProc"
+      },
+      {
+        "id": "BPS002",
+        "type": "likert",
+        "text_key": "BPS002",
+        "dimension": "BedtimeProc"
+      },
+      {
+        "id": "BPS003",
+        "type": "likert",
+        "text_key": "BPS003",
+        "dimension": "BedtimeProc"
+      },
+      {
+        "id": "BPS004",
+        "type": "likert",
+        "text_key": "BPS004",
+        "dimension": "BedtimeProc"
+      },
+      {
+        "id": "BPS005",
+        "type": "likert",
+        "text_key": "BPS005",
+        "dimension": "BedtimeProc"
+      },
+      {
+        "id": "BPS006",
+        "type": "likert",
+        "text_key": "BPS006",
+        "dimension": "BedtimeProc"
+      },
+      {
+        "id": "BPS007",
+        "type": "likert",
+        "text_key": "BPS007",
+        "dimension": "BedtimeProc"
+      },
+      {
+        "id": "BPS008",
+        "type": "likert",
+        "text_key": "BPS008",
+        "dimension": "BedtimeProc"
+      },
+      {
+        "id": "BPS_sec2",
+        "type": "section",
+        "text_key": "BPS_sec2_head"
+      },
+      {
+        "id": "BPS009",
+        "type": "likert",
+        "text_key": "BPS009",
+        "dimension": "WhileInBed",
+        "question_head": "BPS_wib_head"
+      },
+      {
+        "id": "BPS010",
+        "type": "likert",
+        "text_key": "BPS010",
+        "dimension": "WhileInBed",
+        "question_head": "BPS_wib_head"
+      },
+      {
+        "id": "BPS011",
+        "type": "likert",
+        "text_key": "BPS011",
+        "dimension": "WhileInBed",
+        "question_head": "BPS_wib_head"
+      },
+      {
+        "id": "BPS012",
+        "type": "likert",
+        "text_key": "BPS012",
+        "dimension": "WhileInBed",
+        "question_head": "BPS_wib_head"
+      },
+      {
+        "id": "BPS013",
+        "type": "likert",
+        "text_key": "BPS013",
+        "dimension": "WhileInBed",
+        "question_head": "BPS_wib_head"
+      },
+      {
+        "id": "BPS014",
+        "type": "likert",
+        "text_key": "BPS014",
+        "dimension": "WhileInBed",
+        "question_head": "BPS_wib_head"
+      },
+      {
+        "id": "BPS015",
+        "type": "likert",
+        "text_key": "BPS015",
+        "dimension": "WhileInBed",
+        "question_head": "BPS_wib_head"
+      }
+    ],
+    "scoring": {
+      "BedtimeProc": {
+        "method": "sum_coded",
+        "items": {
+          "BPS001": 1,
+          "BPS002": -1,
+          "BPS003": 1,
+          "BPS004": 1,
+          "BPS005": 1,
+          "BPS006": -1,
+          "BPS007": 1,
+          "BPS008": -1
+        }
+      },
+      "WhileInBed": {
+        "method": "sum_coded",
+        "items": {
+          "BPS009": 1,
+          "BPS010": 1,
+          "BPS011": 1,
+          "BPS012": 1,
+          "BPS013": 1,
+          "BPS014": 1,
+          "BPS015": 1
+        }
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "BPS_sec1_head": "就寝拖延",
+      "BPS001": "我上床睡觉的时间比自己原先打算的晚。",
+      "BPS002": "如果第二天早晨要早起，我会早点上床睡觉。",
+      "BPS003": "到了该上床睡觉的时候，我常常还在做别的事。",
+      "BPS004": "我本来想上床睡觉，却很容易被别的事情分散注意力。",
+      "BPS005": "我没有按时上床睡觉。",
+      "BPS006": "我有固定的就寝时间，而且会遵守。",
+      "BPS007": "我想按时上床睡觉，但就是做不到。",
+      "BPS008": "到了该上床睡觉的时候，我能很容易地停下正在做的事。",
+      "BPS_sec2_head": "上床后的拖延",
+      "BPS009": "在 YouTube 上看视频。",
+      "BPS_wib_head": "上床后、入睡前，我会……",
+      "BPS010": "看电视。",
+      "BPS011": "看电影或连续剧。",
+      "BPS012": "听音乐。",
+      "BPS013": "发消息、打视频电话或普通电话。",
+      "BPS014": "玩游戏（用平板电脑、电脑或手机）。",
+      "BPS015": "吃零食（如饼干、麦片、牛奶、薯片、巧克力）。",
+      "BPS_head": "请选择以下每条陈述多常符合您的情况。",
+      "BPS_r1": "几乎从不",
+      "BPS_r2": "很少",
+      "BPS_r3": "居中",
+      "BPS_r4": "经常",
+      "BPS_r5": "几乎总是"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "bps",
+    "versionId": "bps-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=BPS&repo=open"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "outcome": {
+      "dimension": "BedtimeProc",
+      "label": "就寝拖延",
+      "maximum": 40,
+      "method": "依原量表规则计算 8 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 8
+    },
+    "additionalOutcomes": [
+      {
+        "dimension": "WhileInBed",
+        "label": "上床后的拖延",
+        "maximum": 35,
+        "method": "依原量表规则计算 7 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 7
+      }
+    ],
+    "translationStatus": "unvalidated"
+  }
+}

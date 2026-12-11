@@ -1,0 +1,157 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "负面评价恐惧简表（正向措辞版）",
+      "code": "BFNES",
+      "abbreviation": "BFNE-S",
+      "citation": "Leary, M. R. (1983). A brief version of the Fear of Negative Evaluation Scale. Personality and Social Psychology Bulletin, 9(3), 371-375. https://doi.org/10.1177/0146167283093007",
+      "license": "CC BY 2.0",
+      "license_explanation": "All 12 BFNE items (including the 8 straightforward items) are reproduced in Table 4 of Tavoli et al. (2009), BMC Psychiatry, 9, 42, published under CC BY 2.0. PMC2714515.",
+      "license_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2714515/",
+      "version": "1.0",
+      "url": "https://doi.org/10.1177/0146167283093007",
+      "domain": "Mental Health"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 5,
+      "min": 0,
+      "max": 4,
+      "labels": [
+        "likert_0",
+        "likert_1",
+        "likert_2",
+        "likert_3",
+        "likert_4"
+      ],
+      "question_head": "question_head"
+    },
+    "dimensions": [
+      {
+        "id": "fne",
+        "name": "Fear of Negative Evaluation",
+        "description": "Degree of anxiety or apprehension about being evaluated negatively by others."
+      }
+    ],
+    "items": [
+      {
+        "id": "bfnes1",
+        "text_key": "bfnes1",
+        "type": "likert",
+        "dimension": "fne"
+      },
+      {
+        "id": "bfnes2",
+        "text_key": "bfnes2",
+        "type": "likert",
+        "dimension": "fne"
+      },
+      {
+        "id": "bfnes3",
+        "text_key": "bfnes3",
+        "type": "likert",
+        "dimension": "fne"
+      },
+      {
+        "id": "bfnes4",
+        "text_key": "bfnes4",
+        "type": "likert",
+        "dimension": "fne"
+      },
+      {
+        "id": "bfnes5",
+        "text_key": "bfnes5",
+        "type": "likert",
+        "dimension": "fne"
+      },
+      {
+        "id": "bfnes6",
+        "text_key": "bfnes6",
+        "type": "likert",
+        "dimension": "fne"
+      },
+      {
+        "id": "bfnes7",
+        "text_key": "bfnes7",
+        "type": "likert",
+        "dimension": "fne"
+      },
+      {
+        "id": "bfnes8",
+        "text_key": "bfnes8",
+        "type": "likert",
+        "dimension": "fne"
+      }
+    ],
+    "scoring": {
+      "fne": {
+        "method": "sum_coded",
+        "items": [
+          "bfnes1",
+          "bfnes2",
+          "bfnes3",
+          "bfnes4",
+          "bfnes5",
+          "bfnes6",
+          "bfnes7",
+          "bfnes8"
+        ]
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "bfnes1": "即使知道别人怎么想并不会有影响，我还是担心他们会怎么看我。",
+      "bfnes2": "我经常害怕别人注意到我的缺点。",
+      "bfnes3": "我害怕别人不认可我。",
+      "bfnes4": "我害怕别人挑我的毛病。",
+      "bfnes5": "和别人交谈时，我担心对方心里会怎么想我。",
+      "bfnes6": "我通常担心自己会给别人留下怎样的印象。",
+      "bfnes7": "有时我觉得自己太在意别人的看法。",
+      "bfnes8": "我常担心自己会说错话或做错事。",
+      "question_head": "请仔细阅读以下每条陈述，并选择它在多大程度上符合您的平常情况。",
+      "likert_0": "完全不符合",
+      "likert_1": "略微符合",
+      "likert_2": "中等程度符合",
+      "likert_3": "很符合",
+      "likert_4": "极其符合"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "bfnes",
+    "versionId": "bfnes-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=BFNES&repo=open"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2714515/"
+      }
+    ],
+    "outcome": {
+      "dimension": "fne",
+      "label": "负面评价恐惧",
+      "maximum": 32,
+      "method": "依原量表规则计算 8 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 0
+    },
+    "additionalOutcomes": [],
+    "translationStatus": "unvalidated"
+  }
+}

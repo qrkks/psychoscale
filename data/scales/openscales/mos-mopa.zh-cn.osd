@@ -1,0 +1,139 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "医学结局研究患者依从性量表",
+      "code": "MOS-MOPA",
+      "abbreviation": "MOS-MOPA",
+      "citation": "Hays, R. D. (n.d.). The Medical Outcomes Study (MOS) Measures of Patient Adherence. RAND Corporation. https://www.rand.org/health-care/surveys_tools/mos/patient-adherence.html",
+      "license": "Public Domain",
+      "version": "1.0",
+      "url": "https://www.rand.org/health-care/surveys_tools/mos/patient-adherence.html",
+      "domain": "Health",
+      "license_explanation": "RAND Corporation places their health survey instruments in the public domain. RAND explicitly states these instruments are available for use without permission or fee.",
+      "license_url": "https://www.rand.org/health-care/surveys_tools.html"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 6,
+      "min": 1,
+      "max": 6,
+      "labels": [
+        "mosadh_r1",
+        "mosadh_r2",
+        "mosadh_r3",
+        "mosadh_r4",
+        "mosadh_r5",
+        "mosadh_r6"
+      ],
+      "question_head": "mosadh_head"
+    },
+    "dimensions": [
+      {
+        "id": "general_adherence",
+        "name": "General Adherence",
+        "abbreviation": "GA",
+        "description": "Mean of 5 items (1–6) after reversing items 1 and 3. Higher scores indicate greater adherence to medical recommendations."
+      }
+    ],
+    "items": [
+      {
+        "id": "mosadh_inst",
+        "text_key": "mosadh_inst",
+        "type": "inst"
+      },
+      {
+        "id": "mosadh1",
+        "text_key": "mosadh1",
+        "type": "likert"
+      },
+      {
+        "id": "mosadh2",
+        "text_key": "mosadh2",
+        "type": "likert"
+      },
+      {
+        "id": "mosadh3",
+        "text_key": "mosadh3",
+        "type": "likert"
+      },
+      {
+        "id": "mosadh4",
+        "text_key": "mosadh4",
+        "type": "likert"
+      },
+      {
+        "id": "mosadh5",
+        "text_key": "mosadh5",
+        "type": "likert",
+        "question_head": "mosadh5_head"
+      }
+    ],
+    "scoring": {
+      "general_adherence": {
+        "method": "mean_coded",
+        "items": {
+          "mosadh1": -1,
+          "mosadh2": 1,
+          "mosadh3": -1,
+          "mosadh4": 1,
+          "mosadh5": 1
+        }
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "mosadh_inst": "以下问题询问您在过去 4 周里遵从医生建议的情况。",
+      "mosadh1": "我很难按医生建议去做。",
+      "mosadh2": "我完全按医生的建议去做了。",
+      "mosadh3": "我没能完成遵循医生治疗方案所必需的事。",
+      "mosadh4": "我发现照医生建议去做很容易。",
+      "mosadh5": "总的来说，过去 4 周里，您多常能做到医生要求您做的事？",
+      "mosadh5_head": "总的来说，过去 4 周里，您多常能做到医生要求您做的事？",
+      "mosadh_head": "过去 4 周里，以下陈述多常符合您的情况？",
+      "mosadh_r1": "从来没有",
+      "mosadh_r2": "很少时候",
+      "mosadh_r3": "有些时候",
+      "mosadh_r4": "相当多时候",
+      "mosadh_r5": "大多数时候",
+      "mosadh_r6": "一直如此"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "mos-mopa",
+    "versionId": "mos-mopa-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=MOS-MOPA&repo=open"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://www.rand.org/health-care/surveys_tools.html"
+      }
+    ],
+    "outcome": {
+      "dimension": "general_adherence",
+      "label": "总体依从性",
+      "maximum": 6,
+      "method": "依原量表规则计算 5 项的平均分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 1
+    },
+    "additionalOutcomes": [],
+    "translationStatus": "unvalidated"
+  }
+}

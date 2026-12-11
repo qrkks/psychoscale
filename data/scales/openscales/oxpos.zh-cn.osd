@@ -1,0 +1,351 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "牛津积极自我量表",
+      "code": "OxPos",
+      "abbreviation": "OxPos",
+      "citation": "Freeman, D., Rosebrock, L., Loe, B. S., Saidel, S., Freeman, J., & Waite, F. (2023). The Oxford Positive Self Scale: psychometric development of an assessment of cognitions associated with psychological well-being. Psychological Medicine, 53(15), 7161–7169. https://doi.org/10.1017/S0033291723000624",
+      "license": "CC BY",
+      "version": "1.0",
+      "url": "https://doi.org/10.1017/S0033291723000624",
+      "domain": "Mental Health"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 5,
+      "min": 0,
+      "max": 4,
+      "labels": [
+        "likert_0",
+        "likert_1",
+        "likert_2",
+        "likert_3",
+        "likert_4"
+      ],
+      "question_head": "question_head"
+    },
+    "dimensions": [
+      {
+        "id": "mastery",
+        "name": "Mastery"
+      },
+      {
+        "id": "strength",
+        "name": "Strength"
+      },
+      {
+        "id": "enjoyment",
+        "name": "Enjoyment"
+      },
+      {
+        "id": "character",
+        "name": "Character"
+      },
+      {
+        "id": "total",
+        "name": "Total Positive Self-Beliefs"
+      }
+    ],
+    "items": [
+      {
+        "id": "oxpos1",
+        "text_key": "oxpos1",
+        "type": "likert"
+      },
+      {
+        "id": "oxpos2",
+        "text_key": "oxpos2",
+        "type": "likert"
+      },
+      {
+        "id": "oxpos3",
+        "text_key": "oxpos3",
+        "type": "likert"
+      },
+      {
+        "id": "oxpos4",
+        "text_key": "oxpos4",
+        "type": "likert"
+      },
+      {
+        "id": "oxpos5",
+        "text_key": "oxpos5",
+        "type": "likert"
+      },
+      {
+        "id": "oxpos6",
+        "text_key": "oxpos6",
+        "type": "likert"
+      },
+      {
+        "id": "oxpos7",
+        "text_key": "oxpos7",
+        "type": "likert"
+      },
+      {
+        "id": "oxpos8",
+        "text_key": "oxpos8",
+        "type": "likert"
+      },
+      {
+        "id": "oxpos9",
+        "text_key": "oxpos9",
+        "type": "likert"
+      },
+      {
+        "id": "oxpos10",
+        "text_key": "oxpos10",
+        "type": "likert"
+      },
+      {
+        "id": "oxpos11",
+        "text_key": "oxpos11",
+        "type": "likert"
+      },
+      {
+        "id": "oxpos12",
+        "text_key": "oxpos12",
+        "type": "likert"
+      },
+      {
+        "id": "oxpos13",
+        "text_key": "oxpos13",
+        "type": "likert"
+      },
+      {
+        "id": "oxpos14",
+        "text_key": "oxpos14",
+        "type": "likert"
+      },
+      {
+        "id": "oxpos15",
+        "text_key": "oxpos15",
+        "type": "likert"
+      },
+      {
+        "id": "oxpos16",
+        "text_key": "oxpos16",
+        "type": "likert"
+      },
+      {
+        "id": "oxpos17",
+        "text_key": "oxpos17",
+        "type": "likert"
+      },
+      {
+        "id": "oxpos18",
+        "text_key": "oxpos18",
+        "type": "likert"
+      },
+      {
+        "id": "oxpos19",
+        "text_key": "oxpos19",
+        "type": "likert"
+      },
+      {
+        "id": "oxpos20",
+        "text_key": "oxpos20",
+        "type": "likert"
+      },
+      {
+        "id": "oxpos21",
+        "text_key": "oxpos21",
+        "type": "likert"
+      },
+      {
+        "id": "oxpos22",
+        "text_key": "oxpos22",
+        "type": "likert"
+      },
+      {
+        "id": "oxpos23",
+        "text_key": "oxpos23",
+        "type": "likert"
+      },
+      {
+        "id": "oxpos24",
+        "text_key": "oxpos24",
+        "type": "likert"
+      }
+    ],
+    "scoring": {
+      "mastery": {
+        "method": "sum_coded",
+        "items": [
+          "oxpos1",
+          "oxpos2",
+          "oxpos3",
+          "oxpos4",
+          "oxpos5",
+          "oxpos6",
+          "oxpos7"
+        ]
+      },
+      "strength": {
+        "method": "sum_coded",
+        "items": [
+          "oxpos8",
+          "oxpos9",
+          "oxpos10",
+          "oxpos11",
+          "oxpos12",
+          "oxpos13",
+          "oxpos14",
+          "oxpos15"
+        ]
+      },
+      "enjoyment": {
+        "method": "sum_coded",
+        "items": [
+          "oxpos16",
+          "oxpos17",
+          "oxpos18",
+          "oxpos19",
+          "oxpos20"
+        ]
+      },
+      "character": {
+        "method": "sum_coded",
+        "items": [
+          "oxpos21",
+          "oxpos22",
+          "oxpos23",
+          "oxpos24"
+        ]
+      },
+      "total": {
+        "method": "sum_coded",
+        "items": [
+          "oxpos1",
+          "oxpos2",
+          "oxpos3",
+          "oxpos4",
+          "oxpos5",
+          "oxpos6",
+          "oxpos7",
+          "oxpos8",
+          "oxpos9",
+          "oxpos10",
+          "oxpos11",
+          "oxpos12",
+          "oxpos13",
+          "oxpos14",
+          "oxpos15",
+          "oxpos16",
+          "oxpos17",
+          "oxpos18",
+          "oxpos19",
+          "oxpos20",
+          "oxpos21",
+          "oxpos22",
+          "oxpos23",
+          "oxpos24"
+        ]
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "oxpos1": "我能带来改变。",
+      "oxpos2": "我是有用的。",
+      "oxpos3": "我有自己的目标。",
+      "oxpos4": "我能取得成果。",
+      "oxpos5": "我能把事情做好。",
+      "oxpos6": "我能成功。",
+      "oxpos7": "我是有价值的。",
+      "oxpos8": "我很坚强。",
+      "oxpos9": "我能继续坚持。",
+      "oxpos10": "我在有挑战的情境中也能成功。",
+      "oxpos11": "我能应对任何事情。",
+      "oxpos12": "我能迎接挑战。",
+      "oxpos13": "我不会放弃。",
+      "oxpos14": "我会没事的。",
+      "oxpos15": "我能把事做得和任何人一样好。",
+      "oxpos16": "我能享受生活中的事物。",
+      "oxpos17": "我能放松。",
+      "oxpos18": "我能暂时放下心里的事。",
+      "oxpos19": "我能玩得开心。",
+      "oxpos20": "我能做有趣的事。",
+      "oxpos21": "我值得信赖。",
+      "oxpos22": "我善于体谅他人。",
+      "oxpos23": "我是个好人。",
+      "oxpos24": "我乐于助人。",
+      "question_head": "以下是一些人可能对自己持有的看法。请回想自己在过去一周是怎样看待自己的，并选择您相信每条陈述的程度。",
+      "likert_0": "完全不相信",
+      "likert_1": "略微相信",
+      "likert_2": "中等程度相信",
+      "likert_3": "很相信",
+      "likert_4": "完全相信"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "oxpos",
+    "versionId": "oxpos-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=OxPos&repo=open"
+      }
+    ],
+    "outcome": {
+      "dimension": "mastery",
+      "label": "掌控感",
+      "maximum": 28,
+      "method": "依原量表规则计算 7 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 0
+    },
+    "additionalOutcomes": [
+      {
+        "dimension": "strength",
+        "label": "坚韧",
+        "maximum": 32,
+        "method": "依原量表规则计算 8 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      },
+      {
+        "dimension": "enjoyment",
+        "label": "享受感",
+        "maximum": 20,
+        "method": "依原量表规则计算 5 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      },
+      {
+        "dimension": "character",
+        "label": "品格",
+        "maximum": 16,
+        "method": "依原量表规则计算 4 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      },
+      {
+        "dimension": "total",
+        "label": "积极自我信念总分",
+        "maximum": 96,
+        "method": "依原量表规则计算 24 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      }
+    ],
+    "translationStatus": "unvalidated"
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "孤独症特质伪装问卷",
+      "code": "CATQ",
+      "abbreviation": "CAT-Q",
+      "citation": "Hull, L., Mandy, W., Lai, M. C., Baron-Cohen, S., Allison, C., Smith, P., & Petrides, K. V. (2019). Development and validation of the Camouflaging Autistic Traits Questionnaire (CAT-Q). Journal of Autism and Developmental Disorders, 49(3), 819-833. https://doi.org/10.1007/s10803-018-3792-6",
+      "license": "CC BY 4.0",
+      "license_explanation": "Published in Journal of Autism and Developmental Disorders as Open Access under Creative Commons Attribution 4.0 International License.",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "version": "1.0",
+      "url": "https://doi.org/10.1007/s10803-018-3792-6",
+      "domain": "Mental Health"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 7,
+      "min": 1,
+      "max": 7,
+      "labels": [
+        "likert_1",
+        "likert_2",
+        "likert_3",
+        "likert_4",
+        "likert_5",
+        "likert_6",
+        "likert_7"
+      ],
+      "question_head": "question_head"
+    },
+    "dimensions": [
+      {
+        "id": "compensation",
+        "name": "Compensation",
+        "description": "Strategies used to compensate for social and communication difficulties."
+      },
+      {
+        "id": "masking",
+        "name": "Masking",
+        "description": "Strategies used to present a non-autistic or less autistic persona to others."
+      },
+      {
+        "id": "assimilation",
+        "name": "Assimilation",
+        "description": "Strategies used to fit in to uncomfortable social situations."
+      }
+    ],
+    "items": [
+      {
+        "id": "catq1",
+        "text_key": "catq1",
+        "type": "likert",
+        "dimension": "compensation"
+      },
+      {
+        "id": "catq2",
+        "text_key": "catq2",
+        "type": "likert",
+        "dimension": "compensation"
+      },
+      {
+        "id": "catq3",
+        "text_key": "catq3",
+        "type": "likert",
+        "dimension": "compensation"
+      },
+      {
+        "id": "catq4",
+        "text_key": "catq4",
+        "type": "likert",
+        "dimension": "compensation"
+      },
+      {
+        "id": "catq5",
+        "text_key": "catq5",
+        "type": "likert",
+        "dimension": "compensation"
+      },
+      {
+        "id": "catq6",
+        "text_key": "catq6",
+        "type": "likert",
+        "dimension": "compensation"
+      },
+      {
+        "id": "catq7",
+        "text_key": "catq7",
+        "type": "likert",
+        "dimension": "compensation"
+      },
+      {
+        "id": "catq8",
+        "text_key": "catq8",
+        "type": "likert",
+        "dimension": "compensation"
+      },
+      {
+        "id": "catq9",
+        "text_key": "catq9",
+        "type": "likert",
+        "dimension": "compensation"
+      },
+      {
+        "id": "catq10",
+        "text_key": "catq10",
+        "type": "likert",
+        "dimension": "masking"
+      },
+      {
+        "id": "catq11",
+        "text_key": "catq11",
+        "type": "likert",
+        "dimension": "masking"
+      },
+      {
+        "id": "catq12",
+        "text_key": "catq12",
+        "type": "likert",
+        "dimension": "masking"
+      },
+      {
+        "id": "catq13",
+        "text_key": "catq13",
+        "type": "likert",
+        "dimension": "masking"
+      },
+      {
+        "id": "catq14",
+        "text_key": "catq14",
+        "type": "likert",
+        "dimension": "masking"
+      },
+      {
+        "id": "catq15",
+        "text_key": "catq15",
+        "type": "likert",
+        "dimension": "masking"
+      },
+      {
+        "id": "catq16",
+        "text_key": "catq16",
+        "type": "likert",
+        "dimension": "masking"
+      },
+      {
+        "id": "catq17",
+        "text_key": "catq17",
+        "type": "likert",
+        "dimension": "masking"
+      },
+      {
+        "id": "catq18",
+        "text_key": "catq18",
+        "type": "likert",
+        "dimension": "assimilation"
+      },
+      {
+        "id": "catq19",
+        "text_key": "catq19",
+        "type": "likert",
+        "dimension": "assimilation"
+      },
+      {
+        "id": "catq20",
+        "text_key": "catq20",
+        "type": "likert",
+        "dimension": "assimilation"
+      },
+      {
+        "id": "catq21",
+        "text_key": "catq21",
+        "type": "likert",
+        "dimension": "assimilation"
+      },
+      {
+        "id": "catq22",
+        "text_key": "catq22",
+        "type": "likert",
+        "dimension": "assimilation"
+      },
+      {
+        "id": "catq23",
+        "text_key": "catq23",
+        "type": "likert",
+        "dimension": "assimilation"
+      },
+      {
+        "id": "catq24",
+        "text_key": "catq24",
+        "type": "likert",
+        "dimension": "assimilation"
+      },
+      {
+        "id": "catq25",
+        "text_key": "catq25",
+        "type": "likert",
+        "dimension": "assimilation"
+      }
+    ],
+    "scoring": {
+      "compensation": {
+        "method": "mean_coded",
+        "items": [
+          "catq1",
+          "catq2",
+          "catq3",
+          "catq4",
+          "catq5",
+          "catq6",
+          "catq7",
+          "catq8",
+          "catq9"
+        ]
+      },
+      "masking": {
+        "method": "mean_coded",
+        "items": {
+          "catq10": 1,
+          "catq11": 1,
+          "catq12": 1,
+          "catq13": 1,
+          "catq14": -1,
+          "catq15": -1,
+          "catq16": 1,
+          "catq17": 1
+        }
+      },
+      "assimilation": {
+        "method": "mean_coded",
+        "items": {
+          "catq18": -1,
+          "catq19": -1,
+          "catq20": 1,
+          "catq21": 1,
+          "catq22": 1,
+          "catq23": 1,
+          "catq24": 1,
+          "catq25": -1
+        }
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "catq1": "和人相处时，我会特意模仿对方的肢体语言或面部表情。",
+      "catq2": "我通过看电视、电影或读小说来了解人们怎样用肢体和表情与人交往。",
+      "catq3": "我试着通过观察别人来更好地理解社交技巧。",
+      "catq4": "我会用最初听到时一模一样的方式，重复别人讲过的话。",
+      "catq5": "我会练习自己的表情和肢体动作，使它们看起来自然。",
+      "catq6": "我花过时间从电视剧和电影里学习社交技巧，并试着在与人相处时使用这些技巧。",
+      "catq7": "与人交往时，我会使用观察他人交往时学到的行为。",
+      "catq8": "为提高自己的社交技巧，我研究过人与人交往的规则（例如学习心理学，或阅读有关人类行为的书）。",
+      "catq9": "我为社交场合准备了一套照着做的脚本，例如可以问的问题或可聊的话题。",
+      "catq10": "我会留意自己的肢体语言或面部表情，好让自己显得放松。",
+      "catq11": "我会调整自己的肢体语言或面部表情，好让自己显得放松。",
+      "catq12": "我会留意自己的肢体语言或面部表情，好让自己看起来对正在交往的人感兴趣。",
+      "catq13": "我会调整自己的肢体语言或面部表情，好让自己看起来对正在交往的人感兴趣。",
+      "catq14": "如果我不想和别人有目光接触，就觉得没必要这么做。",
+      "catq15": "与人交往时，我不注意自己的表情或身体动作。",
+      "catq16": "我总在想自己给别人留下了什么印象。",
+      "catq17": "我总是清楚自己给别人留下了什么印象。",
+      "catq18": "在社交场合，我很少觉得自己得装出某种样子才能应付过去。",
+      "catq19": "和别人聊天时，我觉得谈话进行得很自然。",
+      "catq20": "身处社交场合时，我会设法避免和别人互动。",
+      "catq21": "在社交场合，我觉得自己像在表演，而不是在做自己。",
+      "catq22": "身处社交场合时，我得强迫自己和人互动。",
+      "catq23": "在社交场合，我觉得自己在假装「正常」。",
+      "catq24": "我需要别人的支持才能参与社交。",
+      "catq25": "和别人在一起时，我觉得自己可以自在地做自己。",
+      "question_head": "请选择您对每条陈述的同意或不同意程度。",
+      "likert_1": "非常不同意",
+      "likert_2": "不同意",
+      "likert_3": "有些不同意",
+      "likert_4": "既不同意也不反对",
+      "likert_5": "有些同意",
+      "likert_6": "同意",
+      "likert_7": "非常同意"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "catq",
+    "versionId": "catq-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=CATQ&repo=open"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "outcome": {
+      "dimension": "compensation",
+      "label": "补偿",
+      "maximum": 7,
+      "method": "依原量表规则计算 9 项的平均分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 1
+    },
+    "additionalOutcomes": [
+      {
+        "dimension": "masking",
+        "label": "掩饰",
+        "maximum": 7,
+        "method": "依原量表规则计算 8 项的平均分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 1
+      },
+      {
+        "dimension": "assimilation",
+        "label": "同化",
+        "maximum": 7,
+        "method": "依原量表规则计算 8 项的平均分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 1
+      }
+    ],
+    "translationStatus": "unvalidated"
+  }
+}

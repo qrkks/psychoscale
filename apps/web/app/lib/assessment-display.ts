@@ -3,7 +3,7 @@ import type { OsdBundle } from './osd'
 
 type Interpretation = { description: string; nextStep: string }
 type BandCopy = { label?: string; interpretation?: Interpretation }
-type EnglishDisplay = { edition: string; direction: string; bands?: (Interpretation & { label: string })[]; defaultInterpretation?: Interpretation }
+type EnglishDisplay = { edition: string; direction?: string; bands?: (Interpretation & { label: string })[]; defaultInterpretation?: Interpretation }
 
 export const englishAssessments = english as Record<string, EnglishDisplay>
 

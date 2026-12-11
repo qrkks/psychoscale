@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { test } from 'node:test'
-import { exportOsd, getOptions, getPresentation, getResult, parseOsd, type Answers } from '../app/lib/osd.ts'
+import { exportOsd, getAssessmentResults, getOptions, getPresentation, getResult, parseOsd, type Answers } from '../app/lib/osd.ts'
 
 function fixture(name: string) {
   return parseOsd(readFileSync(new URL('../../../data/scales/' + name + '.osd', import.meta.url), 'utf8'))
@@ -70,6 +70,37 @@ test('English editions preserve question order, response values, and scoring', (
     const answers = Object.fromEntries(questions.map((question, index) => [question.id, values[index]!]))
     assert.equal(getResult(alternate, answers)?.value, score, english)
     assert.equal(alternate['x-psychoscale'].supportItem, original['x-psychoscale'].supportItem, english)
+  }
+})
+
+test('IPIP-50 gives five separate scores using the published reverse keys in both languages', () => {
+  for (const file of ['IPIP-50', 'IPIP-50.en']) {
+    const bundle = fixture(file)
+    assert.equal(getPresentation(bundle, {}).questions.length, 50)
+    assert.deepEqual(getAssessmentResults(bundle, answersFor('ipip', Array(50).fill(5)))?.map(({ score }) => score.value),
+      [30, 34, 34, 18, 38])
+    assert.equal(getAssessmentResults(bundle, answersFor('ipip', Array(49).fill(5))), null)
+  }
+})
+
+test('IPIP-NEO-120 scores 30 facets and sums their scores into five domains in both languages', () => {
+  for (const file of ['IPIP-NEO-120', 'IPIP-NEO-120.en']) {
+    const bundle = fixture(file)
+    assert.equal(getPresentation(bundle, {}).questions.length, 120)
+    const answers = answersFor('neo', Array(120).fill(5))
+    const results = getAssessmentResults(bundle, answers)!
+    const domains = results.filter(({ outcome }) => !outcome.parentDimension)
+    assert.equal(results.length, 35)
+    assert.equal(domains.length, 5)
+    for (const { outcome, score } of domains) {
+      const facets = results.filter(result => result.outcome.parentDimension === outcome.dimension)
+      assert.equal(facets.length, 6)
+      assert.equal(score.value, facets.reduce((sum, facet) => sum + facet.score.value, 0))
+    }
+    const scores = Object.fromEntries(results.map(({ outcome, score }) => [outcome.dimension, score.value]))
+    assert.deepEqual([scores.n1, scores.n2, scores.o6, scores.c6], [20, 16, 12, 4])
+    delete answers.neo120
+    assert.equal(getAssessmentResults(bundle, answers), null)
   }
 })
 

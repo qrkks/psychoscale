@@ -1,0 +1,195 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "RAND 哮喘生活质量量表（12 项）",
+      "code": "RAND-IAQL-12",
+      "abbreviation": "RAND-IAQL-12",
+      "citation": "Hays, R.D., Leake, B.D., Sherbourne, C.D., Coons, S.J., Spritzer, K.L., & Bjorner, J.B. (2012). Development of a measure of asthma-specific quality of life. Quality of Life Research, 21(7), 1103–1113.",
+      "license": "Public Domain",
+      "version": "1.0",
+      "url": "https://www.rand.org/health-care/surveys_tools/iaql.html",
+      "domain": "Health",
+      "license_explanation": "RAND Corporation places their health survey instruments in the public domain.",
+      "license_url": "https://www.rand.org/health-care/surveys_tools/iaql.html"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 5,
+      "min": 0,
+      "max": 4,
+      "labels": [
+        "iaql_r0",
+        "iaql_r1",
+        "iaql_r2",
+        "iaql_r3",
+        "iaql_r4"
+      ]
+    },
+    "dimensions": [
+      {
+        "id": "asthma_qol",
+        "name": "Asthma Quality of Life",
+        "description": "12-item short form score. Sum of items (range 0–48). IRT T-score conversion available from RAND."
+      }
+    ],
+    "items": [
+      {
+        "id": "iaql12_inst",
+        "text_key": "iaql12_inst",
+        "type": "inst"
+      },
+      {
+        "id": "iaql12_1",
+        "text_key": "iaql12_1",
+        "type": "likert",
+        "question_head": "iaql_head_a"
+      },
+      {
+        "id": "iaql12_2",
+        "text_key": "iaql12_2",
+        "type": "likert",
+        "question_head": "iaql_head_a"
+      },
+      {
+        "id": "iaql12_3",
+        "text_key": "iaql12_3",
+        "type": "likert",
+        "question_head": "iaql_head_a"
+      },
+      {
+        "id": "iaql12_4",
+        "text_key": "iaql12_4",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql12_5",
+        "text_key": "iaql12_5",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql12_6",
+        "text_key": "iaql12_6",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql12_7",
+        "text_key": "iaql12_7",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql12_8",
+        "text_key": "iaql12_8",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql12_9",
+        "text_key": "iaql12_9",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql12_10",
+        "text_key": "iaql12_10",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql12_11",
+        "text_key": "iaql12_11",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      },
+      {
+        "id": "iaql12_12",
+        "text_key": "iaql12_12",
+        "type": "likert",
+        "question_head": "iaql_head_b"
+      }
+    ],
+    "scoring": {
+      "asthma_qol": {
+        "method": "sum_coded",
+        "items": [
+          "iaql12_1",
+          "iaql12_2",
+          "iaql12_3",
+          "iaql12_4",
+          "iaql12_5",
+          "iaql12_6",
+          "iaql12_7",
+          "iaql12_8",
+          "iaql12_9",
+          "iaql12_10",
+          "iaql12_11",
+          "iaql12_12"
+        ]
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "iaql12_inst": "以下陈述涉及哮喘对您生活质量的影响。请为每条选择最符合哮喘实际影响的答案。",
+      "iaql12_1": "我因为不得不采用与没有哮喘的人不同的方式做事，而感到挫败。",
+      "iaql_head_a": "在过去 4 周里，因为我的哮喘……",
+      "iaql12_2": "连日常活动都让我觉得很吃力。",
+      "iaql12_3": "我得作很多安排，确保吸入器一直放在随手可用的地方。",
+      "iaql12_4": "哮喘给我与家人、朋友、伴侣或同事的关系带来了压力。",
+      "iaql_head_b": "在过去 4 周里……",
+      "iaql12_5": "我觉得自己因为哮喘错过了和别人一起做事的机会。",
+      "iaql12_6": "我不得不担心会诱发哮喘的因素。",
+      "iaql12_7": "我心里惦记着自己的哮喘。",
+      "iaql12_8": "我觉得哮喘在控制我的生活。",
+      "iaql12_9": "我觉得自己因为哮喘无法享受生活。",
+      "iaql12_10": "我担心哮喘对健康的长期影响。",
+      "iaql12_11": "因为哮喘，我不能提前作计划，这让我挫败。",
+      "iaql12_12": "因为哮喘，我很难睡个好觉。",
+      "iaql_r0": "完全没有",
+      "iaql_r1": "一点",
+      "iaql_r2": "有些",
+      "iaql_r3": "相当多",
+      "iaql_r4": "非常多"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "rand-iaql-12",
+    "versionId": "rand-iaql-12-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=RAND-IAQL-12&repo=open"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://www.rand.org/health-care/surveys_tools/iaql.html"
+      }
+    ],
+    "outcome": {
+      "dimension": "asthma_qol",
+      "label": "哮喘相关生活质量分数",
+      "maximum": 48,
+      "method": "依原量表规则计算 12 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 0
+    },
+    "additionalOutcomes": [],
+    "translationStatus": "unvalidated"
+  }
+}

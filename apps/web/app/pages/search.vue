@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { assessmentVersions, languageLabel, localizeScale, preferredAssessmentPath, searchLocation, searchScales, type ScaleRecord } from '~/lib/catalog'
+import { languageLabel, localizeScale, orderedAssessmentVersions, preferredAssessmentPath, searchLocation, searchScales, type ScaleRecord } from '~/lib/catalog'
 
 const { locale, t } = useI18n()
 const localePath = useLocalePath()
@@ -40,7 +40,7 @@ function count(id: string) {
 
 function languageSummary(scale: ScaleRecord) {
   const language = (tag: string) => languageLabel(tag, locale.value)
-  const versions = assessmentVersions(scale)
+  const versions = orderedAssessmentVersions(scale, locale.value)
   if (versions.length) return t('search.answerLanguage', {
     language: versions.map(version => language(version.assessmentLocale)).join(t('search.separator'))
   })

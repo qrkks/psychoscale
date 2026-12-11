@@ -250,5 +250,74 @@
     "versionId": "openscales-awes-1.0-en",
     "assessmentFile": "openscales/awes.osd",
     "assessmentLocale": "en"
+  },
+  "cdisf": {
+    "versionId": "openscales-cdisf-1.0-en",
+    "assessmentFile": "openscales/cdisf.osd",
+    "assessmentLocale": "en",
+    "itemCount": 12,
+    "assessmentQuestionCount": 24
+  },
+  "hasmid-10": {
+    "versionId": "openscales-hasmid-10-1.0-en",
+    "assessmentFile": "openscales/hasmid-10.osd",
+    "assessmentLocale": "en"
+  },
+  "phq15": {
+    "versionId": "openscales-phq15-1.0-en",
+    "assessmentFile": "openscales/phq15.osd",
+    "assessmentLocale": "en"
+  },
+  "audit": {
+    "versionId": "openscales-audit-1.0-en",
+    "assessmentFile": "openscales/audit.osd",
+    "assessmentLocale": "en",
+    "itemCount": 10
+  },
+  "cage": {
+    "versionId": "openscales-cage-1.0-en",
+    "assessmentFile": "openscales/cage.osd",
+    "assessmentLocale": "en"
+  },
+  "mhi5": {
+    "versionId": "openscales-mhi5-1.0-en",
+    "assessmentFile": "openscales/mhi5.osd",
+    "assessmentLocale": "en"
+  },
+  "mos-sf-36": {
+    "versionId": "openscales-mos-sf-36-1.0-en",
+    "assessmentFile": "openscales/mos-sf-36.osd",
+    "assessmentLocale": "en",
+    "instrumentTitle": "RAND 36-Item Health Survey 1.0"
+  },
+  "prhm": {
+    "versionId": "openscales-prhm-1.0-en",
+    "assessmentFile": "openscales/prhm.osd",
+    "assessmentLocale": "en"
+  },
+  "psq-iii": {
+    "versionId": "openscales-psq-iii-1.0-en",
+    "assessmentFile": "openscales/psq-iii.osd",
+    "assessmentLocale": "en"
+  },
+  "aaqh": {
+    "versionId": "openscales-aaqh-1.0-en",
+    "assessmentFile": "openscales/aaqh.osd",
+    "assessmentLocale": "en"
+  },
+  "fast": {
+    "versionId": "openscales-fast-1.0-en",
+    "assessmentFile": "openscales/fast.osd",
+    "assessmentLocale": "en"
+  },
+  "approve-social": {
+    "versionId": "openscales-approve-social-1.0-en",
+    "assessmentFile": "openscales/approve-social.osd",
+    "assessmentLocale": "en"
+  },
+  "approve-voices": {
+    "versionId": "openscales-approve-voices-1.0-en",
+    "assessmentFile": "openscales/approve-voices.osd",
+    "assessmentLocale": "en"
   }
 }

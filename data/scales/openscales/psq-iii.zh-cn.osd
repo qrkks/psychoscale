@@ -1,0 +1,581 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "患者满意度问卷（第 3 版）",
+      "code": "PSQ-III",
+      "abbreviation": "PSQ-III",
+      "citation": "Hays, R. D., Davies, A. R., & Ware, J. E. (1987). Scoring the Medical Outcomes Study Patient Satisfaction Questionnaire: PSQ-III. MOS Memorandum. RAND Corporation.",
+      "license": "RAND terms for non-commercial use",
+      "version": "1.0",
+      "url": "https://www.rand.org/health-care/surveys_tools/psq.html",
+      "domain": "Health",
+      "license_explanation": "RAND Corporation places their health survey instruments in the public domain. RAND explicitly states these instruments are available for use without permission or fee.",
+      "license_url": "https://www.rand.org/health/surveys.html"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. Corrected the financial scale key using RAND Table 1. Item 30 is presented but not scored. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 5,
+      "min": 1,
+      "max": 5,
+      "labels": [
+        "psq_r1",
+        "psq_r2",
+        "psq_r3",
+        "psq_r4",
+        "psq_r5"
+      ],
+      "question_head": "psq_head"
+    },
+    "dimensions": [
+      {
+        "id": "gsat",
+        "name": "General Satisfaction",
+        "abbreviation": "GSAT",
+        "description": "Items 3(+), 33(–), 42(+), 21(–), 11(+), 49(–). Sum range 6–30."
+      },
+      {
+        "id": "tech",
+        "name": "Technical Quality",
+        "abbreviation": "TECH",
+        "description": "Items 15(+), 2(–), 8(+), 12(–), 23(+), 36(–), 50(+), 45(–), 31(+), 41(–). Sum range 10–50."
+      },
+      {
+        "id": "inter",
+        "name": "Interpersonal Manner",
+        "abbreviation": "INTER",
+        "description": "Items 29(–), 47(+), 39(–), 17(+), 26(–), 34(+), 9(–). Sum range 7–35."
+      },
+      {
+        "id": "comm",
+        "name": "Communication",
+        "abbreviation": "COMM",
+        "description": "Items 6(+), 18(–), 13(+), 38(–), 43(+). Sum range 5–25."
+      },
+      {
+        "id": "finan",
+        "name": "Financial Aspects",
+        "abbreviation": "FINAN",
+        "description": "Items 14(+), 4(–), 27(+), 10(–), 44(+), 24(–), 32(+), 19(–). Sum range 8–40."
+      },
+      {
+        "id": "time",
+        "name": "Time Spent with Doctor",
+        "abbreviation": "TIME",
+        "description": "Items 46(+), 35(–). Sum range 2–10."
+      },
+      {
+        "id": "access",
+        "name": "Access/Availability/Convenience",
+        "abbreviation": "ACCESS",
+        "description": "Items 1(+), 16(–), 5(+), 22(–), 37(+), 28(–), 40(+), 48(–), 20(+), 7(–), 25(+), 51(+). Sum range 12–60."
+      }
+    ],
+    "items": [
+      {
+        "id": "psq_inst",
+        "text_key": "psq_inst",
+        "type": "inst"
+      },
+      {
+        "id": "psq3_1",
+        "text_key": "psq3_1",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_2",
+        "text_key": "psq3_2",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_3",
+        "text_key": "psq3_3",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_4",
+        "text_key": "psq3_4",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_5",
+        "text_key": "psq3_5",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_6",
+        "text_key": "psq3_6",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_7",
+        "text_key": "psq3_7",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_8",
+        "text_key": "psq3_8",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_9",
+        "text_key": "psq3_9",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_10",
+        "text_key": "psq3_10",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_11",
+        "text_key": "psq3_11",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_12",
+        "text_key": "psq3_12",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_13",
+        "text_key": "psq3_13",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_14",
+        "text_key": "psq3_14",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_15",
+        "text_key": "psq3_15",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_16",
+        "text_key": "psq3_16",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_17",
+        "text_key": "psq3_17",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_18",
+        "text_key": "psq3_18",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_19",
+        "text_key": "psq3_19",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_20",
+        "text_key": "psq3_20",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_21",
+        "text_key": "psq3_21",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_22",
+        "text_key": "psq3_22",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_23",
+        "text_key": "psq3_23",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_24",
+        "text_key": "psq3_24",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_25",
+        "text_key": "psq3_25",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_26",
+        "text_key": "psq3_26",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_27",
+        "text_key": "psq3_27",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_28",
+        "text_key": "psq3_28",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_29",
+        "text_key": "psq3_29",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_30",
+        "text_key": "psq3_30",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_31",
+        "text_key": "psq3_31",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_32",
+        "text_key": "psq3_32",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_33",
+        "text_key": "psq3_33",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_34",
+        "text_key": "psq3_34",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_35",
+        "text_key": "psq3_35",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_36",
+        "text_key": "psq3_36",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_37",
+        "text_key": "psq3_37",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_38",
+        "text_key": "psq3_38",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_39",
+        "text_key": "psq3_39",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_40",
+        "text_key": "psq3_40",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_41",
+        "text_key": "psq3_41",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_42",
+        "text_key": "psq3_42",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_43",
+        "text_key": "psq3_43",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_44",
+        "text_key": "psq3_44",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_45",
+        "text_key": "psq3_45",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_46",
+        "text_key": "psq3_46",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_47",
+        "text_key": "psq3_47",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_48",
+        "text_key": "psq3_48",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_49",
+        "text_key": "psq3_49",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_50",
+        "text_key": "psq3_50",
+        "type": "likert"
+      },
+      {
+        "id": "psq3_51",
+        "text_key": "psq3_51",
+        "type": "likert"
+      }
+    ],
+    "scoring": {
+      "gsat": {
+        "method": "sum_coded",
+        "items": {
+          "psq3_3": -1,
+          "psq3_33": 1,
+          "psq3_42": -1,
+          "psq3_21": 1,
+          "psq3_11": -1,
+          "psq3_49": 1
+        }
+      },
+      "tech": {
+        "method": "sum_coded",
+        "items": {
+          "psq3_15": -1,
+          "psq3_2": 1,
+          "psq3_8": -1,
+          "psq3_12": 1,
+          "psq3_23": -1,
+          "psq3_36": 1,
+          "psq3_50": -1,
+          "psq3_45": 1,
+          "psq3_31": -1,
+          "psq3_41": 1
+        }
+      },
+      "inter": {
+        "method": "sum_coded",
+        "items": {
+          "psq3_29": 1,
+          "psq3_47": -1,
+          "psq3_39": 1,
+          "psq3_17": -1,
+          "psq3_26": 1,
+          "psq3_34": -1,
+          "psq3_9": 1
+        }
+      },
+      "comm": {
+        "method": "sum_coded",
+        "items": {
+          "psq3_6": -1,
+          "psq3_18": 1,
+          "psq3_13": -1,
+          "psq3_38": 1,
+          "psq3_43": -1
+        }
+      },
+      "finan": {
+        "method": "sum_coded",
+        "items": {
+          "psq3_14": -1,
+          "psq3_4": 1,
+          "psq3_27": -1,
+          "psq3_10": 1,
+          "psq3_44": -1,
+          "psq3_24": 1,
+          "psq3_32": -1,
+          "psq3_19": 1
+        }
+      },
+      "time": {
+        "method": "sum_coded",
+        "items": {
+          "psq3_46": -1,
+          "psq3_35": 1
+        }
+      },
+      "access": {
+        "method": "sum_coded",
+        "items": {
+          "psq3_1": -1,
+          "psq3_16": 1,
+          "psq3_5": -1,
+          "psq3_22": 1,
+          "psq3_37": -1,
+          "psq3_28": 1,
+          "psq3_40": -1,
+          "psq3_48": 1,
+          "psq3_20": -1,
+          "psq3_7": 1,
+          "psq3_25": -1,
+          "psq3_51": -1
+        }
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "psq_inst": "以下陈述涉及您对所接受医疗服务的感受。请仔细阅读，并以您目前接受的医疗服务为依据。如果您最近没有接受医疗服务，请想想如果今天需要就医，您会有怎样的预期。请根据真实的体验作答。",
+      "psq3_1": "如果我需要住院治疗，我能顺利办理入院。",
+      "psq3_2": "医生给我看病和检查时，应该更细致一些。",
+      "psq3_3": "我对自己获得的医疗服务非常满意。",
+      "psq3_4": "我有时担心需要支付高额医疗账单。",
+      "psq3_5": "紧急情况下，我能方便地获得医疗服务。",
+      "psq3_6": "医生擅长解释为什么需要做医学检查。",
+      "psq3_7": "去医生诊所就诊时，我通常得等很久。",
+      "psq3_8": "我觉得医生的诊所具备提供完整医疗服务所需的一切。",
+      "psq3_9": "给我看病的医生应该更尊重我。",
+      "psq3_10": "有时我很难负担就医时应由自己支付的那部分费用。",
+      "psq3_11": "我近来接受的医疗服务几乎无可挑剔。",
+      "psq3_12": "有时医生会让我怀疑他们的诊断是否正确。",
+      "psq3_13": "就诊时，我总能说出所有自己认为重要的事。",
+      "psq3_14": "我相信自己能够获得所需的医疗服务，且经济上不会受到拖累。",
+      "psq3_15": "就医时，医务人员在诊治和检查我的时候会仔细查看各方面。",
+      "psq3_16": "临时有事需要看病时，我很难获得医疗服务。",
+      "psq3_17": "给我看病的医生真心关心我这个人。",
+      "psq3_18": "有时医生会用医学术语，却不解释是什么意思。",
+      "psq3_19": "有时因为费用太高，我只能放弃所需的医疗服务。",
+      "psq3_20": "我可以就医的门诊时间对我来说很方便。",
+      "psq3_21": "我所在的医疗服务体系有些地方需要改进。",
+      "psq3_22": "我就医的诊所应该延长开诊时间。",
+      "psq3_23": "为我提供治疗的医务人员了解最新的医学进展。",
+      "psq3_24": "我承担的医疗费用超过了自己能负担的范围。",
+      "psq3_25": "我能方便地找到自己需要的专科医生。",
+      "psq3_26": "有时医生会让我觉得自己很笨。",
+      "psq3_27": "无论现在还是将来遇到什么健康问题，我都觉得自己有保障，不会陷入经济困难。",
+      "psq3_28": "在我就医的地方，人们等候急诊治疗的时间太长。",
+      "psq3_29": "医生对我太公事公办，缺少人情味。",
+      "psq3_30": "如今美国的医疗服务面临危机。",
+      "psq3_31": "医生从不会让我承担不必要的风险。",
+      "psq3_32": "我为医疗服务或医疗保险支付的费用是合理的。",
+      "psq3_33": "我获得的医疗服务，有一些地方可以更好。",
+      "psq3_34": "我的医生待我非常友好、礼貌。",
+      "psq3_35": "有时为我提供医疗服务的人给我看病时太匆忙。",
+      "psq3_36": "给我看过病的一些医生缺少处理我这类健康问题的经验。",
+      "psq3_37": "我能就医的地方位置很方便。",
+      "psq3_38": "医生有时会忽略我告诉他们的情况。",
+      "psq3_39": "在我就医时，医务人员应该更注意保护我的隐私。",
+      "psq3_40": "如果有医疗方面的问题，我能很顺利地联系医生求助。",
+      "psq3_41": "医生很少给我关于怎样预防疾病、保持健康的建议。",
+      "psq3_42": "总体来看，我接受的医疗服务十分出色。",
+      "psq3_43": "医生会仔细听我说话。",
+      "psq3_44": "我觉得各种可能出现的医疗问题都有保险和经济保障。",
+      "psq3_45": "我有些怀疑给我看病的医生的能力。",
+      "psq3_46": "医生通常会花充足的时间和我交流。",
+      "psq3_47": "医生总是尽力让我少担忧。",
+      "psq3_48": "我觉得很难马上约到医疗服务。",
+      "psq3_49": "我对自己接受的医疗服务有些方面不满意。",
+      "psq3_50": "我的医生能力很强，受过良好训练。",
+      "psq3_51": "每当需要时，我都能获得医疗服务。",
+      "psq_head": "您有多同意或不同意以下陈述？",
+      "psq_r1": "非常同意",
+      "psq_r2": "同意",
+      "psq_r3": "不确定",
+      "psq_r4": "不同意",
+      "psq_r5": "非常不同意"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "psq-iii",
+    "versionId": "psq-iii-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=PSQ-III&repo=open"
+      },
+      {
+        "label": "RAND PSQ-III 官方计分手册",
+        "url": "https://www.rand.org/content/dam/rand/www/external/health/surveys_tools/psq/psq3_scoring.pdf"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://www.rand.org/health/surveys.html"
+      }
+    ],
+    "outcome": {
+      "dimension": "gsat",
+      "label": "总体满意度",
+      "maximum": 30,
+      "method": "依原量表规则计算 6 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 6
+    },
+    "additionalOutcomes": [
+      {
+        "dimension": "tech",
+        "label": "技术质量",
+        "maximum": 50,
+        "method": "依原量表规则计算 10 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 10
+      },
+      {
+        "dimension": "inter",
+        "label": "人际态度",
+        "maximum": 35,
+        "method": "依原量表规则计算 7 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 7
+      },
+      {
+        "dimension": "comm",
+        "label": "沟通",
+        "maximum": 25,
+        "method": "依原量表规则计算 5 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 5
+      },
+      {
+        "dimension": "finan",
+        "label": "经济负担",
+        "maximum": 40,
+        "method": "依原量表规则计算 8 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 8
+      },
+      {
+        "dimension": "time",
+        "label": "医生投入的时间",
+        "maximum": 10,
+        "method": "依原量表规则计算 2 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 2
+      },
+      {
+        "dimension": "access",
+        "label": "服务可及性与便利性",
+        "maximum": 60,
+        "method": "依原量表规则计算 12 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 12
+      }
+    ],
+    "translationStatus": "unvalidated"
+  }
+}

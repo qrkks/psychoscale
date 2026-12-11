@@ -1,0 +1,305 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "50-item IPIP Big-Five Factor Markers",
+      "code": "IPIP-50",
+      "version": "1.0",
+      "license": "Public domain (IPIP)",
+      "license_url": "https://ipip.ori.org/newPermission.htm",
+      "url": "https://ipip.ori.org/new_ipip-50-item-scale.htm",
+      "citation": "Goldberg, L. R. (1992). The development of markers for the Big-Five factor structure. Psychological Assessment, 4(1), 26–42. https://doi.org/10.1037/1040-3590.4.1.26"
+    },
+    "implementation": {
+      "author": "PsychoScale",
+      "notes": "Uses the published IPIP sample form order and official five-scale scoring. The web instructions describe the site’s own privacy behavior."
+    },
+    "likert_options": {
+      "points": 5,
+      "min": 1,
+      "max": 5,
+      "labels": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5"
+      ]
+    },
+    "dimensions": [
+      {"id": "extraversion", "name": "Extraversion"},
+      {"id": "agreeableness", "name": "Agreeableness"},
+      {"id": "conscientiousness", "name": "Conscientiousness"},
+      {"id": "emotional_stability", "name": "Emotional stability"},
+      {"id": "intellect", "name": "Intellect / imagination"}
+    ],
+    "items": [
+      {"id": "instructions", "type": "inst", "text_key": "instructions"},
+      {"id": "ipip1", "type": "likert", "dimension": "extraversion", "text_key": "ipip1"},
+      {"id": "ipip2", "type": "likert", "dimension": "agreeableness", "text_key": "ipip2"},
+      {"id": "ipip3", "type": "likert", "dimension": "conscientiousness", "text_key": "ipip3"},
+      {"id": "ipip4", "type": "likert", "dimension": "emotional_stability", "text_key": "ipip4"},
+      {"id": "ipip5", "type": "likert", "dimension": "intellect", "text_key": "ipip5"},
+      {"id": "ipip6", "type": "likert", "dimension": "extraversion", "text_key": "ipip6"},
+      {"id": "ipip7", "type": "likert", "dimension": "agreeableness", "text_key": "ipip7"},
+      {"id": "ipip8", "type": "likert", "dimension": "conscientiousness", "text_key": "ipip8"},
+      {"id": "ipip9", "type": "likert", "dimension": "emotional_stability", "text_key": "ipip9"},
+      {"id": "ipip10", "type": "likert", "dimension": "intellect", "text_key": "ipip10"},
+      {"id": "ipip11", "type": "likert", "dimension": "extraversion", "text_key": "ipip11"},
+      {"id": "ipip12", "type": "likert", "dimension": "agreeableness", "text_key": "ipip12"},
+      {"id": "ipip13", "type": "likert", "dimension": "conscientiousness", "text_key": "ipip13"},
+      {"id": "ipip14", "type": "likert", "dimension": "emotional_stability", "text_key": "ipip14"},
+      {"id": "ipip15", "type": "likert", "dimension": "intellect", "text_key": "ipip15"},
+      {"id": "ipip16", "type": "likert", "dimension": "extraversion", "text_key": "ipip16"},
+      {"id": "ipip17", "type": "likert", "dimension": "agreeableness", "text_key": "ipip17"},
+      {"id": "ipip18", "type": "likert", "dimension": "conscientiousness", "text_key": "ipip18"},
+      {"id": "ipip19", "type": "likert", "dimension": "emotional_stability", "text_key": "ipip19"},
+      {"id": "ipip20", "type": "likert", "dimension": "intellect", "text_key": "ipip20"},
+      {"id": "ipip21", "type": "likert", "dimension": "extraversion", "text_key": "ipip21"},
+      {"id": "ipip22", "type": "likert", "dimension": "agreeableness", "text_key": "ipip22"},
+      {"id": "ipip23", "type": "likert", "dimension": "conscientiousness", "text_key": "ipip23"},
+      {"id": "ipip24", "type": "likert", "dimension": "emotional_stability", "text_key": "ipip24"},
+      {"id": "ipip25", "type": "likert", "dimension": "intellect", "text_key": "ipip25"},
+      {"id": "ipip26", "type": "likert", "dimension": "extraversion", "text_key": "ipip26"},
+      {"id": "ipip27", "type": "likert", "dimension": "agreeableness", "text_key": "ipip27"},
+      {"id": "ipip28", "type": "likert", "dimension": "conscientiousness", "text_key": "ipip28"},
+      {"id": "ipip29", "type": "likert", "dimension": "emotional_stability", "text_key": "ipip29"},
+      {"id": "ipip30", "type": "likert", "dimension": "intellect", "text_key": "ipip30"},
+      {"id": "ipip31", "type": "likert", "dimension": "extraversion", "text_key": "ipip31"},
+      {"id": "ipip32", "type": "likert", "dimension": "agreeableness", "text_key": "ipip32"},
+      {"id": "ipip33", "type": "likert", "dimension": "conscientiousness", "text_key": "ipip33"},
+      {"id": "ipip34", "type": "likert", "dimension": "emotional_stability", "text_key": "ipip34"},
+      {"id": "ipip35", "type": "likert", "dimension": "intellect", "text_key": "ipip35"},
+      {"id": "ipip36", "type": "likert", "dimension": "extraversion", "text_key": "ipip36"},
+      {"id": "ipip37", "type": "likert", "dimension": "agreeableness", "text_key": "ipip37"},
+      {"id": "ipip38", "type": "likert", "dimension": "conscientiousness", "text_key": "ipip38"},
+      {"id": "ipip39", "type": "likert", "dimension": "emotional_stability", "text_key": "ipip39"},
+      {"id": "ipip40", "type": "likert", "dimension": "intellect", "text_key": "ipip40"},
+      {"id": "ipip41", "type": "likert", "dimension": "extraversion", "text_key": "ipip41"},
+      {"id": "ipip42", "type": "likert", "dimension": "agreeableness", "text_key": "ipip42"},
+      {"id": "ipip43", "type": "likert", "dimension": "conscientiousness", "text_key": "ipip43"},
+      {"id": "ipip44", "type": "likert", "dimension": "emotional_stability", "text_key": "ipip44"},
+      {"id": "ipip45", "type": "likert", "dimension": "intellect", "text_key": "ipip45"},
+      {"id": "ipip46", "type": "likert", "dimension": "extraversion", "text_key": "ipip46"},
+      {"id": "ipip47", "type": "likert", "dimension": "agreeableness", "text_key": "ipip47"},
+      {"id": "ipip48", "type": "likert", "dimension": "conscientiousness", "text_key": "ipip48"},
+      {"id": "ipip49", "type": "likert", "dimension": "emotional_stability", "text_key": "ipip49"},
+      {"id": "ipip50", "type": "likert", "dimension": "intellect", "text_key": "ipip50"}
+    ],
+    "scoring": {
+      "extraversion": {
+        "method": "sum_coded",
+        "items": {
+          "ipip1": 1,
+          "ipip6": -1,
+          "ipip11": 1,
+          "ipip16": -1,
+          "ipip21": 1,
+          "ipip26": -1,
+          "ipip31": 1,
+          "ipip36": -1,
+          "ipip41": 1,
+          "ipip46": -1
+        }
+      },
+      "agreeableness": {
+        "method": "sum_coded",
+        "items": {
+          "ipip2": -1,
+          "ipip7": 1,
+          "ipip12": -1,
+          "ipip17": 1,
+          "ipip22": -1,
+          "ipip27": 1,
+          "ipip32": -1,
+          "ipip37": 1,
+          "ipip42": 1,
+          "ipip47": 1
+        }
+      },
+      "conscientiousness": {
+        "method": "sum_coded",
+        "items": {
+          "ipip3": 1,
+          "ipip8": -1,
+          "ipip13": 1,
+          "ipip18": -1,
+          "ipip23": 1,
+          "ipip28": -1,
+          "ipip33": 1,
+          "ipip38": -1,
+          "ipip43": 1,
+          "ipip48": 1
+        }
+      },
+      "emotional_stability": {
+        "method": "sum_coded",
+        "items": {
+          "ipip4": -1,
+          "ipip9": 1,
+          "ipip14": -1,
+          "ipip19": 1,
+          "ipip24": -1,
+          "ipip29": -1,
+          "ipip34": -1,
+          "ipip39": -1,
+          "ipip44": -1,
+          "ipip49": -1
+        }
+      },
+      "intellect": {
+        "method": "sum_coded",
+        "items": {
+          "ipip5": 1,
+          "ipip10": -1,
+          "ipip15": 1,
+          "ipip20": -1,
+          "ipip25": 1,
+          "ipip30": -1,
+          "ipip35": 1,
+          "ipip40": 1,
+          "ipip45": 1,
+          "ipip50": 1
+        }
+      }
+    }
+  },
+  "translations": {
+    "en": {
+      "instructions": "Describe yourself as you generally are now. Answer honestly, using people you know of a similar age and the same gender as a point of comparison. Choose how accurately each statement describes you.",
+      "r1": "Very inaccurate",
+      "r2": "Moderately inaccurate",
+      "r3": "Neither accurate nor inaccurate",
+      "r4": "Moderately accurate",
+      "r5": "Very accurate",
+      "ipip1": "Am the life of the party.",
+      "ipip2": "Feel little concern for others.",
+      "ipip3": "Am always prepared.",
+      "ipip4": "Get stressed out easily.",
+      "ipip5": "Have a rich vocabulary.",
+      "ipip6": "Don't talk a lot.",
+      "ipip7": "Am interested in people.",
+      "ipip8": "Leave my belongings around.",
+      "ipip9": "Am relaxed most of the time.",
+      "ipip10": "Have difficulty understanding abstract ideas.",
+      "ipip11": "Feel comfortable around people.",
+      "ipip12": "Insult people.",
+      "ipip13": "Pay attention to details.",
+      "ipip14": "Worry about things.",
+      "ipip15": "Have a vivid imagination.",
+      "ipip16": "Keep in the background.",
+      "ipip17": "Sympathize with others' feelings.",
+      "ipip18": "Make a mess of things.",
+      "ipip19": "Seldom feel blue.",
+      "ipip20": "Am not interested in abstract ideas.",
+      "ipip21": "Start conversations.",
+      "ipip22": "Am not interested in other people's problems.",
+      "ipip23": "Get chores done right away.",
+      "ipip24": "Am easily disturbed.",
+      "ipip25": "Have excellent ideas.",
+      "ipip26": "Have little to say.",
+      "ipip27": "Have a soft heart.",
+      "ipip28": "Often forget to put things back in their proper place.",
+      "ipip29": "Get upset easily.",
+      "ipip30": "Do not have a good imagination.",
+      "ipip31": "Talk to a lot of different people at parties.",
+      "ipip32": "Am not really interested in others.",
+      "ipip33": "Like order.",
+      "ipip34": "Change my mood a lot.",
+      "ipip35": "Am quick to understand things.",
+      "ipip36": "Don't like to draw attention to myself.",
+      "ipip37": "Take time out for others.",
+      "ipip38": "Shirk my duties.",
+      "ipip39": "Have frequent mood swings.",
+      "ipip40": "Use difficult words.",
+      "ipip41": "Don't mind being the center of attention.",
+      "ipip42": "Feel others' emotions.",
+      "ipip43": "Follow a schedule.",
+      "ipip44": "Get irritated easily.",
+      "ipip45": "Spend time reflecting on things.",
+      "ipip46": "Am quiet around strangers.",
+      "ipip47": "Make people feel at ease.",
+      "ipip48": "Am exacting in my work.",
+      "ipip49": "Often feel blue.",
+      "ipip50": "Am full of ideas."
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "ipip-50",
+    "versionId": "ipip-50-en",
+    "locale": "en",
+    "edition": "IPIP 50-item sample form",
+    "rights": "The IPIP questionnaire is in the public domain.",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "IPIP 50-item questionnaire",
+        "url": "https://ipip.ori.org/new_ipip-50-item-scale.htm"
+      },
+      {
+        "label": "IPIP official scoring key",
+        "url": "https://ipip.ori.org/newBigFive5broadKey.htm"
+      },
+      {
+        "label": "IPIP scoring instructions",
+        "url": "https://ipip.ori.org/newScoringInstructions.htm"
+      },
+      {
+        "label": "IPIP public-domain terms",
+        "url": "https://ipip.ori.org/newPermission.htm"
+      }
+    ],
+    "outcome": {
+      "dimension": "extraversion",
+      "label": "Extraversion",
+      "minimum": 10,
+      "maximum": 50,
+      "method": "Add the scores for 10 items after reverse-coding 5.",
+      "showBands": false,
+      "interpretations": {},
+      "direction": "Higher scores indicate a greater tendency to seek and engage in social interaction."
+    },
+    "additionalOutcomes": [
+      {
+        "dimension": "agreeableness",
+        "label": "Agreeableness",
+        "minimum": 10,
+        "maximum": 50,
+        "method": "Add the scores for 10 items after reverse-coding 4.",
+        "showBands": false,
+        "interpretations": {},
+        "direction": "Higher scores indicate a greater tendency to show concern for others and cooperate."
+      },
+      {
+        "dimension": "conscientiousness",
+        "label": "Conscientiousness",
+        "minimum": 10,
+        "maximum": 50,
+        "method": "Add the scores for 10 items after reverse-coding 4.",
+        "showBands": false,
+        "interpretations": {},
+        "direction": "Higher scores indicate a greater tendency to plan ahead, pay attention to details, and stay organized."
+      },
+      {
+        "dimension": "emotional_stability",
+        "label": "Emotional stability",
+        "minimum": 10,
+        "maximum": 50,
+        "method": "Add the scores for 10 items after reverse-coding 8.",
+        "showBands": false,
+        "interpretations": {},
+        "direction": "Higher scores indicate a greater tendency to stay emotionally steady under stress."
+      },
+      {
+        "dimension": "intellect",
+        "label": "Intellect / imagination",
+        "minimum": 10,
+        "maximum": 50,
+        "method": "Add the scores for 10 items after reverse-coding 3.",
+        "showBands": false,
+        "interpretations": {},
+        "direction": "Higher scores indicate greater interest in abstract ideas, imagination, and new ideas."
+      }
+    ]
+  }
+}

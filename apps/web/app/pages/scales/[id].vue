@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { assessmentPath, assessmentVersions, languageLabel, localizeScale, scaleCatalog } from '~/lib/catalog'
+import { assessmentPath, assessmentVersions, languageLabel, localizeScale, orderedAssessmentVersions, scaleCatalog } from '~/lib/catalog'
 import { loadAssessment } from '~/lib/assessments'
 import { englishAssessments, sourceLabel } from '~/lib/assessment-display'
 import { exportOsd } from '~/lib/osd'
@@ -12,9 +12,9 @@ const record = scaleCatalog.find(item => item.id === route.params.id)
 if (!record) throw createError({ statusCode: 404, statusMessage: t('details.notFound'), fatal: true })
 const scale = computed(() => localizeScale(record, locale.value))
 const versions = assessmentVersions(record)
-const orderedVersions = computed(() => [...versions].sort((a, b) =>
-  Number(b.assessmentLocale.split('-')[0] === locale.value) - Number(a.assessmentLocale.split('-')[0] === locale.value)))
-const bundle = versions.length ? await loadAssessment(record) : undefined
+const orderedVersions = computed(() => orderedAssessmentVersions(record, locale.value))
+const displayedVersion = orderedVersions.value[0]
+const bundle = displayedVersion ? await loadAssessment(record, displayedVersion) : undefined
 const metadata = bundle?.['x-psychoscale']
 const firstSource = record.sources[0]!
 const sources = Array.from(new Map(
@@ -23,6 +23,8 @@ const sources = Array.from(new Map(
 const languages = computed(() => record.external?.languages.map(tag => languageLabel(tag, locale.value)).join(t('search.separator')))
 const edition = computed(() => {
   if (!metadata) return scale.value.edition ?? record.external?.version
+  if (metadata.translationStatus === 'unvalidated') return t('assess.unvalidatedEdition')
+  if (displayedVersion?.versionId !== record.versionId) return metadata.edition
   if (locale.value === 'zh') return metadata.edition
   return englishAssessments[record.id]?.edition ?? (record.external?.version
     ? t('assess.importedEdition', { version: record.external.version }) : metadata.edition)
@@ -35,7 +37,7 @@ function download() {
   const url = URL.createObjectURL(file)
   const link = document.createElement('a')
   link.href = url
-  link.download = bundle.definition.scale_info.code + '.osd'
+  link.download = [bundle.definition.scale_info.code, ...(versions.length > 1 ? [displayedVersion?.assessmentLocale] : []), 'osd'].join('.')
   link.click()
   window.setTimeout(() => URL.revokeObjectURL(url), 1000)
 }
@@ -61,7 +63,7 @@ function download() {
             <div v-if="scale.recall"><dt>{{ t('details.recall') }}</dt><dd>{{ scale.recall }}</dd></div>
             <div><dt>{{ t('details.items') }}</dt><dd>{{ t('search.items', scale.itemCount) }}</dd></div>
             <div v-if="edition">
-              <dt>{{ t(scale.external ? 'details.sourceEdition' : 'details.edition') }}</dt>
+              <dt>{{ t(scale.external && !metadata ? 'details.sourceEdition' : 'details.edition') }}</dt>
               <dd>{{ edition }}</dd>
             </div>
             <div v-if="languages"><dt>{{ t('details.languages') }}</dt><dd>{{ languages }}</dd></div>
@@ -81,7 +83,7 @@ function download() {
           <h2 id="sources-title">{{ t('details.sources') }}</h2>
           <p v-if="metadata">{{ locale === 'en' ? bundle?.definition.scale_info.license : metadata.rights }}</p>
           <p v-if="scale.external && bundle" class="citation">{{ bundle.definition.scale_info.citation }}</p>
-          <p v-if="scale.external?.license">{{ t('details.sourceLicense', { license: scale.external.license }) }}</p>
+          <p v-if="!metadata && scale.external?.license">{{ t('details.sourceLicense', { license: scale.external.license }) }}</p>
           <ul class="source-list">
             <li v-for="source in sources" :key="source.url">
               <a :href="source.url" rel="noreferrer">{{ sourceLabel(source.label, source.url, locale) }}</a>
@@ -102,6 +104,7 @@ function download() {
               :class="['button', index === 0 ? 'button--dark' : 'button--outline']"
               :to="localePath(assessmentPath(scale, version))" :prefetch="false">
               {{ versions.length === 1 ? t('start') : t('details.takeVersion', { language: languageLabel(version.assessmentLocale, locale) }) }}
+              <span v-if="version.translationStatus === 'unvalidated'"> · {{ t('assess.unvalidatedShort') }}</span>
             </NuxtLink>
           </div>
         </template>

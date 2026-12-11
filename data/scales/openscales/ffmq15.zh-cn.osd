@@ -1,0 +1,324 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "五因素正念问卷简表（15 项）",
+      "code": "FFMQ15",
+      "abbreviation": "FFMQ-15",
+      "citation": "Gu, J., Strauss, C., Crane, C., Barnhofer, T., Karl, A., Cavanagh, K., & Kuyken, W. (2016). Examining the factor structure of the 39-item and 15-item versions of the Five Facet Mindfulness Questionnaire before and after mindfulness-based cognitive therapy for people with recurrent depression. Psychological Assessment, 28(7), 791–802. https://doi.org/10.1037/pas0000263. Original FFMQ-39: Baer, R. A., Smith, G. T., Hopkins, J., Krietemeyer, J., & Toney, L. (2006). Using self-report assessment methods to explore facets of mindfulness. Assessment, 13(1), 27–45.",
+      "license": "CC BY 3.0",
+      "license_explanation": "Items and scoring information distributed under CC BY 3.0 via ResearchGate.",
+      "license_url": "https://www.researchgate.net/publication/303709635_FFMQ-15_items_and_scoring_information",
+      "version": "1.0",
+      "url": "https://www.researchgate.net/publication/303709635_FFMQ-15_items_and_scoring_information",
+      "domain": "Self & Coping"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 5,
+      "min": 1,
+      "max": 5,
+      "labels": [
+        "ffmq15_opt_1",
+        "ffmq15_opt_2",
+        "ffmq15_opt_3",
+        "ffmq15_opt_4",
+        "ffmq15_opt_5"
+      ],
+      "question_head": "ffmq15_question_head"
+    },
+    "dimensions": [
+      {
+        "id": "observe",
+        "name": "Observing",
+        "abbreviation": "OBS",
+        "description": "Noticing or attending to internal and external experiences such as sensations, thoughts, emotions, sights, sounds, and smells."
+      },
+      {
+        "id": "describe",
+        "name": "Describing",
+        "abbreviation": "DESC",
+        "description": "Labelling internal experiences with words; ability to express observations in verbal terms."
+      },
+      {
+        "id": "act_aware",
+        "name": "Acting with Awareness",
+        "abbreviation": "AA",
+        "description": "Attending to one's current activities rather than behaving on autopilot or while distracted."
+      },
+      {
+        "id": "nonjudge",
+        "name": "Non-Judging of Inner Experience",
+        "abbreviation": "NJ",
+        "description": "Taking a non-evaluative stance toward thoughts and feelings; not judging them as good or bad."
+      },
+      {
+        "id": "nonreact",
+        "name": "Non-Reactivity to Inner Experience",
+        "abbreviation": "NR",
+        "description": "Allowing thoughts and feelings to arise and pass without being swept away by them."
+      }
+    ],
+    "items": [
+      {
+        "id": "ffmq15_1",
+        "text_key": "ffmq15_1",
+        "type": "likert",
+        "dimension": "observe"
+      },
+      {
+        "id": "ffmq15_2",
+        "text_key": "ffmq15_2",
+        "type": "likert",
+        "dimension": "describe"
+      },
+      {
+        "id": "ffmq15_3",
+        "text_key": "ffmq15_3",
+        "type": "likert",
+        "dimension": "act_aware"
+      },
+      {
+        "id": "ffmq15_4",
+        "text_key": "ffmq15_4",
+        "type": "likert",
+        "dimension": "nonjudge"
+      },
+      {
+        "id": "ffmq15_5",
+        "text_key": "ffmq15_5",
+        "type": "likert",
+        "dimension": "nonreact"
+      },
+      {
+        "id": "ffmq15_6",
+        "text_key": "ffmq15_6",
+        "type": "likert",
+        "dimension": "observe"
+      },
+      {
+        "id": "ffmq15_7",
+        "text_key": "ffmq15_7",
+        "type": "likert",
+        "dimension": "describe"
+      },
+      {
+        "id": "ffmq15_8",
+        "text_key": "ffmq15_8",
+        "type": "likert",
+        "dimension": "act_aware"
+      },
+      {
+        "id": "ffmq15_9",
+        "text_key": "ffmq15_9",
+        "type": "likert",
+        "dimension": "nonjudge"
+      },
+      {
+        "id": "ffmq15_10",
+        "text_key": "ffmq15_10",
+        "type": "likert",
+        "dimension": "nonreact"
+      },
+      {
+        "id": "ffmq15_11",
+        "text_key": "ffmq15_11",
+        "type": "likert",
+        "dimension": "observe"
+      },
+      {
+        "id": "ffmq15_12",
+        "text_key": "ffmq15_12",
+        "type": "likert",
+        "dimension": "describe"
+      },
+      {
+        "id": "ffmq15_13",
+        "text_key": "ffmq15_13",
+        "type": "likert",
+        "dimension": "act_aware"
+      },
+      {
+        "id": "ffmq15_14",
+        "text_key": "ffmq15_14",
+        "type": "likert",
+        "dimension": "nonjudge"
+      },
+      {
+        "id": "ffmq15_15",
+        "text_key": "ffmq15_15",
+        "type": "likert",
+        "dimension": "nonreact"
+      }
+    ],
+    "scoring": {
+      "observe": {
+        "method": "mean_coded",
+        "items": [
+          "ffmq15_1",
+          "ffmq15_6",
+          "ffmq15_11"
+        ]
+      },
+      "describe": {
+        "method": "mean_coded",
+        "items": {
+          "ffmq15_2": 1,
+          "ffmq15_7": -1,
+          "ffmq15_12": 1
+        }
+      },
+      "act_aware": {
+        "method": "mean_coded",
+        "items": {
+          "ffmq15_3": -1,
+          "ffmq15_8": -1,
+          "ffmq15_13": -1
+        }
+      },
+      "nonjudge": {
+        "method": "mean_coded",
+        "items": {
+          "ffmq15_4": -1,
+          "ffmq15_9": -1,
+          "ffmq15_14": -1
+        }
+      },
+      "nonreact": {
+        "method": "mean_coded",
+        "items": [
+          "ffmq15_5",
+          "ffmq15_10",
+          "ffmq15_15"
+        ]
+      },
+      "total": {
+        "method": "mean_coded",
+        "items": {
+          "ffmq15_1": 1,
+          "ffmq15_2": 1,
+          "ffmq15_3": -1,
+          "ffmq15_4": -1,
+          "ffmq15_5": 1,
+          "ffmq15_6": 1,
+          "ffmq15_7": -1,
+          "ffmq15_8": -1,
+          "ffmq15_9": -1,
+          "ffmq15_10": 1,
+          "ffmq15_11": 1,
+          "ffmq15_12": 1,
+          "ffmq15_13": -1,
+          "ffmq15_14": -1,
+          "ffmq15_15": 1
+        }
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "ffmq15_1": "淋浴或泡澡时，我会留意水接触身体的感觉。",
+      "ffmq15_2": "我擅长找到合适的词来描述自己的感受。",
+      "ffmq15_3": "我因为做白日梦、担忧或其他原因分心，没有留意自己正在做的事。",
+      "ffmq15_4": "我觉得自己有些想法不正常或不好，不应该这样想。",
+      "ffmq15_5": "出现令人困扰的想法或画面时，我会「退一步」，觉察到它们而不被它们控制。",
+      "ffmq15_6": "我注意到食物和饮料怎样影响我的想法、身体感觉和情绪。",
+      "ffmq15_7": "我很难想到合适的词来表达自己对一些事情的感受。",
+      "ffmq15_8": "我下意识地做着工作或任务，却没有觉察自己正在做什么。",
+      "ffmq15_9": "我觉得自己有些情绪不好或不恰当，不应该有这些感觉。",
+      "ffmq15_10": "出现令人困扰的想法或画面时，我能只是留意到它们，而不作出反应。",
+      "ffmq15_11": "我会留意诸如风吹过头发或阳光照在脸上的感觉。",
+      "ffmq15_12": "即使心里特别难受，我也能设法用语言表达出来。",
+      "ffmq15_13": "我发现自己做事时没在留意。",
+      "ffmq15_14": "我告诉自己不应该有现在这种感受。",
+      "ffmq15_15": "出现令人困扰的想法或画面时，我只是留意到它们，然后让它们过去。",
+      "ffmq15_question_head": "请按 1 到 5 分评价以下每条陈述。",
+      "ffmq15_opt_1": "从不或极少符合",
+      "ffmq15_opt_2": "很少符合",
+      "ffmq15_opt_3": "有时符合",
+      "ffmq15_opt_4": "经常符合",
+      "ffmq15_opt_5": "非常经常或总是符合"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "ffmq15",
+    "versionId": "ffmq15-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=FFMQ15&repo=open"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://www.researchgate.net/publication/303709635_FFMQ-15_items_and_scoring_information"
+      }
+    ],
+    "outcome": {
+      "dimension": "observe",
+      "label": "观察",
+      "maximum": 5,
+      "method": "依原量表规则计算 3 项的平均分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 1
+    },
+    "additionalOutcomes": [
+      {
+        "dimension": "describe",
+        "label": "描述",
+        "maximum": 5,
+        "method": "依原量表规则计算 3 项的平均分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 1
+      },
+      {
+        "dimension": "act_aware",
+        "label": "觉察地行动",
+        "maximum": 5,
+        "method": "依原量表规则计算 3 项的平均分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 1
+      },
+      {
+        "dimension": "nonjudge",
+        "label": "不评判内在体验",
+        "maximum": 5,
+        "method": "依原量表规则计算 3 项的平均分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 1
+      },
+      {
+        "dimension": "nonreact",
+        "label": "不对内在体验作出反应",
+        "maximum": 5,
+        "method": "依原量表规则计算 3 项的平均分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 1
+      },
+      {
+        "dimension": "total",
+        "label": "总分",
+        "maximum": 5,
+        "method": "依原量表规则计算 15 项的平均分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 1
+      }
+    ],
+    "translationStatus": "unvalidated"
+  }
+}

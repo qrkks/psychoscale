@@ -1,0 +1,269 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "_manual_notes": "The inflexibility subscale uses items 1,4,6,7,8,9,13,15,16,20,21 (scored as-is). The flexibility subscale uses items 2,3,5,10,11,12,14,17,18,19 (reverse-scored). Subscales can be analyzed separately or combined. Higher total scores indicate greater psychological flexibility overall.",
+    "dimensions": [
+      {
+        "abbreviation": "",
+        "description": "",
+        "enabled_param": null,
+        "id": "inflexibility",
+        "name": "Psychological Inflexibility with Stigmatizing Thoughts"
+      },
+      {
+        "abbreviation": "",
+        "description": "",
+        "enabled_param": null,
+        "id": "flexibility",
+        "name": "Psychological Flexibility with Stigmatizing Thoughts"
+      }
+    ],
+    "items": [
+      {
+        "id": "aaq_s_1",
+        "text_key": "aaq_s_1",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_s_2",
+        "text_key": "aaq_s_2",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_s_3",
+        "text_key": "aaq_s_3",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_s_4",
+        "text_key": "aaq_s_4",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_s_5",
+        "text_key": "aaq_s_5",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_s_6",
+        "text_key": "aaq_s_6",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_s_7",
+        "text_key": "aaq_s_7",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_s_8",
+        "text_key": "aaq_s_8",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_s_9",
+        "text_key": "aaq_s_9",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_s_10",
+        "text_key": "aaq_s_10",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_s_11",
+        "text_key": "aaq_s_11",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_s_12",
+        "text_key": "aaq_s_12",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_s_13",
+        "text_key": "aaq_s_13",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_s_14",
+        "text_key": "aaq_s_14",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_s_15",
+        "text_key": "aaq_s_15",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_s_16",
+        "text_key": "aaq_s_16",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_s_17",
+        "text_key": "aaq_s_17",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_s_18",
+        "text_key": "aaq_s_18",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_s_19",
+        "text_key": "aaq_s_19",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_s_20",
+        "text_key": "aaq_s_20",
+        "type": "likert"
+      },
+      {
+        "id": "aaq_s_21",
+        "text_key": "aaq_s_21",
+        "type": "likert"
+      }
+    ],
+    "likert_options": {
+      "labels": [
+        "lk_1",
+        "lk_2",
+        "lk_3",
+        "lk_4",
+        "lk_5",
+        "lk_6",
+        "lk_7"
+      ],
+      "max": 7,
+      "min": 1,
+      "points": 7,
+      "question_head": "question_head"
+    },
+    "scale_info": {
+      "abbreviation": "AAQ-S",
+      "citation": "Levin, M. E., Luoma, J. B., Lillis, J., Hayes, S. C., & Vilardaga, R. (2014). The Acceptance and Action Questionnaire – Stigma (AAQ-S): Developing a measure of psychological flexibility with stigmatizing thoughts. Journal of Contextual Behavioral Science, 3(1), 21–26.",
+      "code": "AAQ-S",
+      "license": "CC BY 4.0",
+      "name": "接纳与行动问卷（污名）",
+      "url": "https://www.utahact.com/measures-we-developed.html",
+      "version": "1.0",
+      "license_explanation": "CC BY 4.0 license granted by Mike Levin (personal communication).",
+      "domain": "Self & Coping",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "scoring": {
+      "flexibility": {
+        "method": "sum_coded",
+        "items": {
+          "aaq_s_10": -1,
+          "aaq_s_11": -1,
+          "aaq_s_12": -1,
+          "aaq_s_14": -1,
+          "aaq_s_17": -1,
+          "aaq_s_18": -1,
+          "aaq_s_19": -1,
+          "aaq_s_2": -1,
+          "aaq_s_3": -1,
+          "aaq_s_5": -1
+        }
+      },
+      "inflexibility": {
+        "method": "sum_coded",
+        "items": [
+          "aaq_s_1",
+          "aaq_s_13",
+          "aaq_s_15",
+          "aaq_s_16",
+          "aaq_s_20",
+          "aaq_s_21",
+          "aaq_s_4",
+          "aaq_s_6",
+          "aaq_s_7",
+          "aaq_s_8",
+          "aaq_s_9"
+        ]
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "aaq_s_1": "我的偏见和成见影响我与不同背景的人相处的方式。",
+      "aaq_s_2": "我觉得自己能意识到自身的偏见。",
+      "aaq_s_3": "我对别人的负面想法从来没有给我的生活造成问题。",
+      "aaq_s_4": "为了与人好好交往，我需要减少对别人的负面想法。",
+      "aaq_s_5": "当我对某人作出负面评价时，我能意识到这只是一种反应，而非客观事实。",
+      "aaq_s_6": "如果某件对我重要的事牵涉到我不喜欢的人，我就会停止去做。",
+      "aaq_s_7": "我很难放下对别人的评判。",
+      "aaq_s_8": "我觉得自己的偏见严重妨碍我体察文化差异。",
+      "aaq_s_9": "当我对别人有负面想法时，我很难做到不据此行动。",
+      "aaq_s_10": "当评判别人的想法掠过脑海时，我能察觉到。",
+      "aaq_s_11": "即使偶尔会对朋友有负面想法，有这样的朋友也没关系。",
+      "aaq_s_12": "我不觉得控制自己对他人的评价很费劲。",
+      "aaq_s_13": "当我对别人有负面想法时，我会疏远他人。",
+      "aaq_s_14": "和自己不喜欢的人说话时，我能察觉自己对他们的评价。",
+      "aaq_s_15": "当我对别人有评判时，这些评判往往很强烈。",
+      "aaq_s_16": "和人说话时，我觉得即使对对方有负面感受，也该照自己的感受去行动。",
+      "aaq_s_17": "我擅长察觉自己正在评判另一个人。",
+      "aaq_s_18": "我很少担心能不能控制自己对他人的评价。",
+      "aaq_s_19": "我接受自己有时会对别人产生不愉快的想法。",
+      "aaq_s_20": "我常陷入对别人哪里做得不对的评判。",
+      "aaq_s_21": "我对别人的负面看法一定是真的。",
+      "question_head": "以下是一组陈述。请评价每条陈述在多大程度上符合您的情况。",
+      "lk_1": "从不符合",
+      "lk_2": "极少符合",
+      "lk_3": "很少符合",
+      "lk_4": "有时符合",
+      "lk_5": "经常符合",
+      "lk_6": "几乎总是符合",
+      "lk_7": "总是符合"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "aaq-s",
+    "versionId": "aaq-s-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=AAQ-S&repo=open"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "outcome": {
+      "dimension": "flexibility",
+      "label": "面对污名化想法时的心理灵活性",
+      "maximum": 70,
+      "method": "依原量表规则计算 10 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 10
+    },
+    "additionalOutcomes": [
+      {
+        "dimension": "inflexibility",
+        "label": "面对污名化想法时的心理僵化",
+        "maximum": 77,
+        "method": "依原量表规则计算 11 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 11
+      }
+    ],
+    "translationStatus": "unvalidated"
+  }
+}

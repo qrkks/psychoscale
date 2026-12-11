@@ -1,0 +1,267 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "Green 偏执观念量表修订版",
+      "code": "RGPTS",
+      "abbreviation": "R-GPTS",
+      "citation": "Freeman, D., Loe, B. S., Kingdon, D., Startup, H., Molodynski, A., Rosebrock, L., Brown, P., Sheaves, B., Waite, F., Bird, J. C., Carr, L., & Clark, D. M. (2021). The revised Green et al., Paranoid Thoughts Scale (R-GPTS): psychometric properties, severity ranges, and clinical cut-offs. Psychological Medicine, 51(2), 244–253. https://doi.org/10.1017/S0033291719003155",
+      "license": "CC BY",
+      "version": "1.0",
+      "url": "https://doi.org/10.1017/S0033291719003155",
+      "domain": "Mental Health"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. PsychoScale Chinese translation. This translation has not been psychometrically validated."
+    },
+    "likert_options": {
+      "points": 5,
+      "min": 0,
+      "max": 4,
+      "labels": [
+        "likert_0",
+        "likert_1",
+        "likert_2",
+        "likert_3",
+        "likert_4"
+      ],
+      "question_head": "question_head"
+    },
+    "dimensions": [
+      {
+        "id": "reference",
+        "name": "Ideas of Reference"
+      },
+      {
+        "id": "persecution",
+        "name": "Ideas of Persecution"
+      },
+      {
+        "id": "total",
+        "name": "Total Paranoid Thinking"
+      }
+    ],
+    "items": [
+      {
+        "id": "rgpts1",
+        "text_key": "rgpts1",
+        "type": "likert"
+      },
+      {
+        "id": "rgpts2",
+        "text_key": "rgpts2",
+        "type": "likert"
+      },
+      {
+        "id": "rgpts3",
+        "text_key": "rgpts3",
+        "type": "likert"
+      },
+      {
+        "id": "rgpts4",
+        "text_key": "rgpts4",
+        "type": "likert"
+      },
+      {
+        "id": "rgpts5",
+        "text_key": "rgpts5",
+        "type": "likert"
+      },
+      {
+        "id": "rgpts6",
+        "text_key": "rgpts6",
+        "type": "likert"
+      },
+      {
+        "id": "rgpts7",
+        "text_key": "rgpts7",
+        "type": "likert"
+      },
+      {
+        "id": "rgpts8",
+        "text_key": "rgpts8",
+        "type": "likert"
+      },
+      {
+        "id": "rgpts9",
+        "text_key": "rgpts9",
+        "type": "likert"
+      },
+      {
+        "id": "rgpts10",
+        "text_key": "rgpts10",
+        "type": "likert"
+      },
+      {
+        "id": "rgpts11",
+        "text_key": "rgpts11",
+        "type": "likert"
+      },
+      {
+        "id": "rgpts12",
+        "text_key": "rgpts12",
+        "type": "likert"
+      },
+      {
+        "id": "rgpts13",
+        "text_key": "rgpts13",
+        "type": "likert"
+      },
+      {
+        "id": "rgpts14",
+        "text_key": "rgpts14",
+        "type": "likert"
+      },
+      {
+        "id": "rgpts15",
+        "text_key": "rgpts15",
+        "type": "likert"
+      },
+      {
+        "id": "rgpts16",
+        "text_key": "rgpts16",
+        "type": "likert"
+      },
+      {
+        "id": "rgpts17",
+        "text_key": "rgpts17",
+        "type": "likert"
+      },
+      {
+        "id": "rgpts18",
+        "text_key": "rgpts18",
+        "type": "likert"
+      }
+    ],
+    "scoring": {
+      "reference": {
+        "method": "sum_coded",
+        "items": [
+          "rgpts1",
+          "rgpts2",
+          "rgpts3",
+          "rgpts4",
+          "rgpts5",
+          "rgpts6",
+          "rgpts7",
+          "rgpts8"
+        ]
+      },
+      "persecution": {
+        "method": "sum_coded",
+        "items": [
+          "rgpts9",
+          "rgpts10",
+          "rgpts11",
+          "rgpts12",
+          "rgpts13",
+          "rgpts14",
+          "rgpts15",
+          "rgpts16",
+          "rgpts17",
+          "rgpts18"
+        ]
+      },
+      "total": {
+        "method": "sum_coded",
+        "items": [
+          "rgpts1",
+          "rgpts2",
+          "rgpts3",
+          "rgpts4",
+          "rgpts5",
+          "rgpts6",
+          "rgpts7",
+          "rgpts8",
+          "rgpts9",
+          "rgpts10",
+          "rgpts11",
+          "rgpts12",
+          "rgpts13",
+          "rgpts14",
+          "rgpts15",
+          "rgpts16",
+          "rgpts17",
+          "rgpts18"
+        ]
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "rgpts1": "我花了些时间琢磨朋友们在议论我。",
+      "rgpts2": "我经常听到有人提起我。",
+      "rgpts3": "朋友或同事挑剔地评价我，这让我难过。",
+      "rgpts4": "人们肯定在背后嘲笑我。",
+      "rgpts5": "我经常在想有人在躲着我。",
+      "rgpts6": "人们一直在向我暗示什么。",
+      "rgpts7": "我觉得某些人并不如他们表现出来的那样。",
+      "rgpts8": "别人背后议论我让我难过。",
+      "rgpts9": "有些人一直存心针对我。",
+      "rgpts10": "人们盯着我看，是想让我感到受威胁。",
+      "rgpts11": "我确信别人做某些事是为了惹我烦。",
+      "rgpts12": "我确信有人密谋对付我。",
+      "rgpts13": "我确信有人想伤害我。",
+      "rgpts14": "我无法停止去想有人想弄糊涂我。",
+      "rgpts15": "我因受到迫害而感到痛苦。",
+      "rgpts16": "我很难不去想有人想让我难受。",
+      "rgpts17": "有人故意对我怀有敌意。",
+      "rgpts18": "有人想伤害我，这令我愤怒。",
+      "question_head": "请回想过去一个月，选择您有这些感受的程度。",
+      "likert_0": "完全没有",
+      "likert_1": "很少",
+      "likert_2": "有一些",
+      "likert_3": "经常",
+      "likert_4": "完全如此"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "rgpts",
+    "versionId": "rgpts-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=RGPTS&repo=open"
+      }
+    ],
+    "outcome": {
+      "dimension": "reference",
+      "label": "关系观念",
+      "maximum": 32,
+      "method": "依原量表规则计算 8 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 0
+    },
+    "additionalOutcomes": [
+      {
+        "dimension": "persecution",
+        "label": "被害观念",
+        "maximum": 40,
+        "method": "依原量表规则计算 10 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      },
+      {
+        "dimension": "total",
+        "label": "偏执观念总分",
+        "maximum": 72,
+        "method": "依原量表规则计算 18 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 0
+      }
+    ],
+    "translationStatus": "unvalidated"
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "name": "情绪调节问卷",
+      "code": "ERQ",
+      "abbreviation": "ERQ",
+      "citation": "Gross, J. J., & John, O. P. (2003). Individual differences in two emotion regulation processes: Implications for affect, relationships, and well-being. Journal of Personality and Social Psychology, 85(2), 348–362. https://doi.org/10.1037/0022-3514.85.2.348 | ERQ-S: Preece, D. A., Petrova, K., Mehta, A., & Gross, J. J. (2023). The Emotion Regulation Questionnaire—Short Form (ERQ-S). Journal of Affective Disorders, 340, 855–861. https://doi.org/10.1016/j.jad.2023.08.076",
+      "license": "CC BY 4.0",
+      "license_explanation": "All 10 ERQ items and the ERQ-S mapping are published in the CC BY 4.0 licensed ERQ-S paper (Preece et al., 2023, J Affect Disord). Original ERQ also freely available from Stanford Psychophysiology Lab.",
+      "license_url": "https://doi.org/10.1016/j.jad.2023.08.076",
+      "version": "1.0",
+      "url": "https://spl.stanford.edu/resources",
+      "domain": "Self & Coping"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-04-01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. Uses the Stanford Psychophysiology Lab’s published Chinese item and anchor wording (Chu, Wang, Liu & Mauss); instructions are formatted for online use."
+    },
+    "likert_options": {
+      "points": 7,
+      "min": 1,
+      "max": 7,
+      "labels": [
+        "erq_r1",
+        "erq_r2",
+        "erq_r3",
+        "erq_r4",
+        "erq_r5",
+        "erq_r6",
+        "erq_r7"
+      ]
+    },
+    "dimensions": [
+      {
+        "id": "reappraisal",
+        "name": "Cognitive Reappraisal",
+        "description": "Changing how one thinks about a situation to alter its emotional impact. Full ERQ: items 1,3,5,7,8,10. ERQ-S: items 7,8,10."
+      },
+      {
+        "id": "suppression",
+        "name": "Expressive Suppression",
+        "description": "Inhibiting ongoing emotion-expressive behavior. Full ERQ: items 2,4,6,9. ERQ-S: items 2,6,9."
+      }
+    ],
+    "items": [
+      {
+        "id": "erq_inst",
+        "text_key": "erq_inst",
+        "type": "inst"
+      },
+      {
+        "id": "erq1",
+        "text_key": "erq1",
+        "type": "likert",
+        "dimension": "reappraisal"
+      },
+      {
+        "id": "erq2",
+        "text_key": "erq2",
+        "type": "likert",
+        "dimension": "suppression"
+      },
+      {
+        "id": "erq3",
+        "text_key": "erq3",
+        "type": "likert",
+        "dimension": "reappraisal"
+      },
+      {
+        "id": "erq4",
+        "text_key": "erq4",
+        "type": "likert",
+        "dimension": "suppression"
+      },
+      {
+        "id": "erq5",
+        "text_key": "erq5",
+        "type": "likert",
+        "dimension": "reappraisal"
+      },
+      {
+        "id": "erq6",
+        "text_key": "erq6",
+        "type": "likert",
+        "dimension": "suppression"
+      },
+      {
+        "id": "erq7",
+        "text_key": "erq7",
+        "type": "likert",
+        "dimension": "reappraisal"
+      },
+      {
+        "id": "erq8",
+        "text_key": "erq8",
+        "type": "likert",
+        "dimension": "reappraisal"
+      },
+      {
+        "id": "erq9",
+        "text_key": "erq9",
+        "type": "likert",
+        "dimension": "suppression"
+      },
+      {
+        "id": "erq10",
+        "text_key": "erq10",
+        "type": "likert",
+        "dimension": "reappraisal"
+      }
+    ],
+    "scoring": {
+      "reappraisal": {
+        "method": "mean_coded",
+        "items": [
+          "erq1",
+          "erq3",
+          "erq5",
+          "erq7",
+          "erq8",
+          "erq10"
+        ]
+      },
+      "suppression": {
+        "method": "mean_coded",
+        "items": [
+          "erq2",
+          "erq4",
+          "erq6",
+          "erq9"
+        ]
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "erq_inst": "以下问题涉及您的情绪生活，尤其是您如何控制（调节和管理）自己的情绪。问题分为两方面：一方面是情绪体验，也就是内心的感受；另一方面是情绪表达，也就是通过言语、姿势或行为表达情绪。部分问题看上去相似，却各有侧重。请从 1 到 7 中选择您同意每条陈述的程度。",
+      "erq1": "当我想感受一些积极的情绪（如快乐或高兴）时，我会改变自己思考问题的角度",
+      "erq2": "我不会表露自己的情绪",
+      "erq3": "当我想少感受一些消极的情绪（如悲伤或愤怒）时，我会改变自己思考问题的角度",
+      "erq4": "当感受到积极情绪时，我会很小心的不让它们表露出来",
+      "erq5": "在面对压力情境时，我会使自己以一种有助于保持平静的方式来考虑它",
+      "erq6": "我控制自己情绪的方式是不表达它们",
+      "erq7": "当我想多感受一些积极的情绪时，我会改变自己对情境的考虑方式",
+      "erq8": "我会通过改变对情境的考虑方式来控制自己的情绪",
+      "erq9": "当感受到消极的情绪时，我确定不会表露它们",
+      "erq10": "当我想少感受一些消极的情绪时，我会改变自己对情境的考虑方式",
+      "erq_r1": "完全不同意",
+      "erq_r2": "很不同意",
+      "erq_r3": "有点不同意",
+      "erq_r4": "中性",
+      "erq_r5": "有点同意",
+      "erq_r6": "很同意",
+      "erq_r7": "完全同意"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "erq",
+    "versionId": "erq-stanford-zh-cn",
+    "locale": "zh-cn",
+    "edition": "斯坦福心理生理实验室刊载的简体版",
+    "rights": "采用斯坦福心理生理实验室刊载的 Chu、王力、刘启刚和 Mauss 简体译本，保留原量表及译本署名。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "斯坦福实验室刊载的 ERQ 简体题本",
+        "url": "https://spl.stanford.edu/sites/g/files/sbiybj19321/files/media/file/chinese.pdf"
+      },
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=ERQ&repo=open"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://doi.org/10.1016/j.jad.2023.08.076"
+      }
+    ],
+    "outcome": {
+      "dimension": "reappraisal",
+      "label": "认知重评",
+      "maximum": 7,
+      "method": "依原量表规则计算 6 项的平均分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": 1
+    },
+    "additionalOutcomes": [
+      {
+        "dimension": "suppression",
+        "label": "表达抑制",
+        "maximum": 7,
+        "method": "依原量表规则计算 4 项的平均分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 1
+      }
+    ]
+  }
+}

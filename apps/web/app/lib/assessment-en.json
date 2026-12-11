@@ -1,4 +1,6 @@
 {
+  "ipip-50": { "edition": "Traditional Chinese translation by Sih-Ci Jhu and original English form" },
+  "ipip-neo-120": { "edition": "Mandarin Chinese translation listed by IPIP and original English form" },
   "who-5": {
     "edition": "Simplified Chinese translation listed by WHO (2007)",
     "direction": "Higher scores indicate better well-being over the past two weeks. WHO suggests considering further assessment for scores below 50.",

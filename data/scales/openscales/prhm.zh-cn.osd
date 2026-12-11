@@ -1,0 +1,465 @@
+{
+  "osd_version": "1.0",
+  "definition": {
+    "scale_info": {
+      "code": "PRHM",
+      "name": "高血压管理中的药师角色问卷",
+      "abbreviation": "PRHM",
+      "citation": "Soubra, L., & Elba, G. (2023). Pharmacist role in hypertension management in the community setting: Questionnaire development, validation, and application. Patient Preference and Adherence, 17, 351–367. https://doi.org/10.2147/PPA.S394855",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_explanation": "Article published by Dove Medical Press under a Creative Commons Attribution (CC BY 4.0) License. The questionnaire is author-developed (drafted from the pharmaceutical care practice model, USP medication counselling behavior guidelines, and similar published items) with no third-party copyright, permission gate, or 'all rights reserved' notice; full items appear verbatim in the article. CC BY covers reuse with attribution.",
+      "url": "https://doi.org/10.2147/PPA.S394855",
+      "version": "1.0",
+      "domain": "Health"
+    },
+    "implementation": {
+      "author": "Shane T. Mueller",
+      "organization": "OpenScales Project",
+      "date": "2026-07-11",
+      "notes": "Items and anchors taken verbatim from the article (PMC9922562), Patient Preference and Adherence 2023;17:401-411. The manuscript states 23 items were drafted, but the validated Table 2 factor structure retains 22 items (Medication Management 8, Disease-State Education 6, Disease-State Management 5, Care Plan Monitoring 3); the dropped 23rd item's text is not reproduced in the accessible tables, so only the 22 validated items are included here. Role items use a 5-point frequency scale scored: At Each Encounter = 2, Sometimes = 1, Cannot Remember = 0, Only When I Ask = -1, Rarely/Never = -2. In this file the likert scale has min=-2, so label array position 1 (lowest value -2) = 'Rarely/Never' and position 5 (highest value +2) = 'At Each Encounter'. Domain scores = sum of that domain's coded items; total = sum of all 22 role items (range -44 to +44). The 6 Patient Satisfaction items use a separate 1 (strongly disagree) to 5 (strongly agree) agreement scale and are summed. License: CC BY 4.0. Found via the Dove Press cross-journal sweep. ANCHOR AUDIT (2026-07-11): the satisfaction sub-scale middle labels (Disagree/Neutral/Agree) were invented (source gave only endpoints 1=strongly disagree,5=strongly agree) -> blanked to null. The role-frequency scale labels are verbatim from the source table and kept. PsychoScale publishes the fixed default form, selects one supplied translation, and renders basic formatting as text. Mapped the standard sum of directly coded item values to OSD sum_coded. PsychoScale Chinese translation. This translation has not been psychometrically validated.",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "likert_options": {
+      "points": 5,
+      "min": -2,
+      "question_head": "prhm_head",
+      "labels": [
+        "prhm_r1",
+        "prhm_r2",
+        "prhm_r3",
+        "prhm_r4",
+        "prhm_r5"
+      ]
+    },
+    "response_scales": {
+      "satisfaction": {
+        "points": 5,
+        "min": 1,
+        "labels": [
+          "prhm_s1",
+          null,
+          null,
+          null,
+          "prhm_s5"
+        ]
+      }
+    },
+    "dimensions": [
+      {
+        "id": "medmgmt",
+        "name": "Medication Management",
+        "description": "Sum of items 1-8."
+      },
+      {
+        "id": "education",
+        "name": "Disease-State Education",
+        "description": "Sum of items 9-14."
+      },
+      {
+        "id": "diseasemgmt",
+        "name": "Disease-State Management",
+        "description": "Sum of items 15-19."
+      },
+      {
+        "id": "monitoring",
+        "name": "Care Plan Monitoring",
+        "description": "Sum of items 20-22."
+      },
+      {
+        "id": "total",
+        "name": "PRHM Role Total",
+        "description": "Sum of all 22 validated role items. Range -44 to +44; higher = more roles practiced."
+      },
+      {
+        "id": "satisfaction",
+        "name": "Patient Satisfaction",
+        "description": "Sum of the 6 satisfaction items (each 1-5). Range 6-30; higher = more satisfied."
+      }
+    ],
+    "items": [
+      {
+        "id": "prhm1",
+        "type": "likert",
+        "text_key": "prhm1",
+        "dimension": "medmgmt"
+      },
+      {
+        "id": "prhm2",
+        "type": "likert",
+        "text_key": "prhm2",
+        "dimension": "medmgmt"
+      },
+      {
+        "id": "prhm3",
+        "type": "likert",
+        "text_key": "prhm3",
+        "dimension": "medmgmt"
+      },
+      {
+        "id": "prhm4",
+        "type": "likert",
+        "text_key": "prhm4",
+        "dimension": "medmgmt"
+      },
+      {
+        "id": "prhm5",
+        "type": "likert",
+        "text_key": "prhm5",
+        "dimension": "medmgmt"
+      },
+      {
+        "id": "prhm6",
+        "type": "likert",
+        "text_key": "prhm6",
+        "dimension": "medmgmt"
+      },
+      {
+        "id": "prhm7",
+        "type": "likert",
+        "text_key": "prhm7",
+        "dimension": "medmgmt"
+      },
+      {
+        "id": "prhm8",
+        "type": "likert",
+        "text_key": "prhm8",
+        "dimension": "medmgmt"
+      },
+      {
+        "id": "prhm9",
+        "type": "likert",
+        "text_key": "prhm9",
+        "dimension": "education"
+      },
+      {
+        "id": "prhm10",
+        "type": "likert",
+        "text_key": "prhm10",
+        "dimension": "education"
+      },
+      {
+        "id": "prhm11",
+        "type": "likert",
+        "text_key": "prhm11",
+        "dimension": "education"
+      },
+      {
+        "id": "prhm12",
+        "type": "likert",
+        "text_key": "prhm12",
+        "dimension": "education"
+      },
+      {
+        "id": "prhm13",
+        "type": "likert",
+        "text_key": "prhm13",
+        "dimension": "education"
+      },
+      {
+        "id": "prhm14",
+        "type": "likert",
+        "text_key": "prhm14",
+        "dimension": "education"
+      },
+      {
+        "id": "prhm15",
+        "type": "likert",
+        "text_key": "prhm15",
+        "dimension": "diseasemgmt"
+      },
+      {
+        "id": "prhm16",
+        "type": "likert",
+        "text_key": "prhm16",
+        "dimension": "diseasemgmt"
+      },
+      {
+        "id": "prhm17",
+        "type": "likert",
+        "text_key": "prhm17",
+        "dimension": "diseasemgmt"
+      },
+      {
+        "id": "prhm18",
+        "type": "likert",
+        "text_key": "prhm18",
+        "dimension": "diseasemgmt"
+      },
+      {
+        "id": "prhm19",
+        "type": "likert",
+        "text_key": "prhm19",
+        "dimension": "diseasemgmt"
+      },
+      {
+        "id": "prhm20",
+        "type": "likert",
+        "text_key": "prhm20",
+        "dimension": "monitoring"
+      },
+      {
+        "id": "prhm21",
+        "type": "likert",
+        "text_key": "prhm21",
+        "dimension": "monitoring"
+      },
+      {
+        "id": "prhm22",
+        "type": "likert",
+        "text_key": "prhm22",
+        "dimension": "monitoring"
+      },
+      {
+        "id": "satisfaction_instructions",
+        "type": "inst",
+        "text_key": "sat_inst"
+      },
+      {
+        "id": "sat1",
+        "type": "likert",
+        "text_key": "sat1",
+        "dimension": "satisfaction",
+        "response_scale": "satisfaction"
+      },
+      {
+        "id": "sat2",
+        "type": "likert",
+        "text_key": "sat2",
+        "dimension": "satisfaction",
+        "response_scale": "satisfaction"
+      },
+      {
+        "id": "sat3",
+        "type": "likert",
+        "text_key": "sat3",
+        "dimension": "satisfaction",
+        "response_scale": "satisfaction"
+      },
+      {
+        "id": "sat4",
+        "type": "likert",
+        "text_key": "sat4",
+        "dimension": "satisfaction",
+        "response_scale": "satisfaction"
+      },
+      {
+        "id": "sat5",
+        "type": "likert",
+        "text_key": "sat5",
+        "dimension": "satisfaction",
+        "response_scale": "satisfaction"
+      },
+      {
+        "id": "sat6",
+        "type": "likert",
+        "text_key": "sat6",
+        "dimension": "satisfaction",
+        "response_scale": "satisfaction"
+      }
+    ],
+    "scoring": {
+      "medmgmt": {
+        "method": "sum_coded",
+        "items": {
+          "prhm1": 1,
+          "prhm2": 1,
+          "prhm3": 1,
+          "prhm4": 1,
+          "prhm5": 1,
+          "prhm6": 1,
+          "prhm7": 1,
+          "prhm8": 1
+        }
+      },
+      "education": {
+        "method": "sum_coded",
+        "items": {
+          "prhm9": 1,
+          "prhm10": 1,
+          "prhm11": 1,
+          "prhm12": 1,
+          "prhm13": 1,
+          "prhm14": 1
+        }
+      },
+      "diseasemgmt": {
+        "method": "sum_coded",
+        "items": {
+          "prhm15": 1,
+          "prhm16": 1,
+          "prhm17": 1,
+          "prhm18": 1,
+          "prhm19": 1
+        }
+      },
+      "monitoring": {
+        "method": "sum_coded",
+        "items": {
+          "prhm20": 1,
+          "prhm21": 1,
+          "prhm22": 1
+        }
+      },
+      "total": {
+        "method": "sum_coded",
+        "items": {
+          "prhm1": 1,
+          "prhm2": 1,
+          "prhm3": 1,
+          "prhm4": 1,
+          "prhm5": 1,
+          "prhm6": 1,
+          "prhm7": 1,
+          "prhm8": 1,
+          "prhm9": 1,
+          "prhm10": 1,
+          "prhm11": 1,
+          "prhm12": 1,
+          "prhm13": 1,
+          "prhm14": 1,
+          "prhm15": 1,
+          "prhm16": 1,
+          "prhm17": 1,
+          "prhm18": 1,
+          "prhm19": 1,
+          "prhm20": 1,
+          "prhm21": 1,
+          "prhm22": 1
+        }
+      },
+      "satisfaction": {
+        "method": "sum_coded",
+        "items": {
+          "sat1": 1,
+          "sat2": 1,
+          "sat3": 1,
+          "sat4": 1,
+          "sat5": 1,
+          "sat6": 1
+        }
+      }
+    }
+  },
+  "translations": {
+    "zh-cn": {
+      "prhm1": "我的药师清楚地告诉我怎样服用降压药。",
+      "prhm2": "我的药师解释了降压药的作用、我可以期待的药效以及副作用。",
+      "prhm3": "我的药师告诉我漏服降压药时该怎么办。",
+      "prhm4": "我的药师确认我明白降压药怎么服用，还可能请我复述一遍。",
+      "prhm5": "我的药师帮我处理降压药相关的问题，如副作用、漏服、费用、药品短缺或医保报销。",
+      "prhm6": "当降压药出现费用、报销、短缺或副作用等问题时，我的药师会联系负责给我看病的医务人员，请其调整用药。",
+      "prhm7": "我的药师会了解我是否按要求服用降压药。",
+      "prhm8": "我的药师提供方法或工具（如分药盒、用药卡、提醒表或手机应用），帮助我按要求服药。",
+      "prhm9": "我的药师向我介绍高血压的病因和症状。",
+      "prhm10": "我的药师清楚地向我解释高血压可能引起的并发症。",
+      "prhm11": "我的药师解释调整生活方式和用药在高血压管理中的作用。",
+      "prhm12": "我的药师向我解释身体活动对于管理高血压的重要性。",
+      "prhm13": "我的药师向我解释低盐、低脂饮食对于管理高血压的重要性。",
+      "prhm14": "我的药师向我提供有关高血压的折页或手册，帮助我了解病情。",
+      "prhm15": "我的药师为我测量血压。",
+      "prhm16": "我的药师告诉我应该达到的目标血压值。",
+      "prhm17": "即使我的血压读数已在目标范围内，药师也会强调要继续按要求服药和保持生活方式的调整。",
+      "prhm18": "当我的血压读数超出目标范围时，药师会建议我找负责给我看病的医务人员。",
+      "prhm19": "我的药师帮助我找到解决高血压相关困扰或问题的办法。",
+      "prhm20": "我的药师提醒我在家测血压，并重申什么时候测、怎么测。",
+      "prhm21": "我的药师提供材料或工具供我记录血压，以了解降压药是否有效。",
+      "prhm22": "我的药师提供材料或工具，帮助我监测降压药的服药依从性和副作用。",
+      "sat_inst": "以下陈述涉及您对药师提供的服务的满意程度。请逐项选择同意程度。",
+      "sat1": "遇到有关高血压或用药的问题时，我很容易联系到药师。",
+      "sat2": "我的药师给了我足够的时间来了解高血压和用药。",
+      "sat3": "我的药师用我能理解的方式介绍高血压和用药。",
+      "sat4": "我的药师提供适当的支持，帮助我解决高血压相关问题。",
+      "sat5": "我的药师为我的利益着想。",
+      "sat6": "总体而言，我对药师提供的干预或服务感到满意。",
+      "prhm_head": "请选择您的药师多常做每条陈述所说的事。",
+      "prhm_r1": "很少或从不",
+      "prhm_r2": "仅当我提出时",
+      "prhm_r3": "记不起来",
+      "prhm_r4": "有时",
+      "prhm_r5": "每次见面都如此",
+      "prhm_s1": "非常不同意",
+      "prhm_s5": "非常同意"
+    }
+  },
+  "x-psychoscale": {
+    "scaleId": "prhm",
+    "versionId": "prhm-psychoscale-zh-cn-v1",
+    "locale": "zh-cn",
+    "edition": "PsychoScale 中文译本 · 未经信效度验证",
+    "rights": "采用来源所列许可。本站中文翻译保留原量表及计分出处。",
+    "allowRedistribution": true,
+    "sources": [
+      {
+        "label": "OpenScales 量表原页",
+        "url": "https://openscales.net/scale.php?code=PRHM&repo=open"
+      },
+      {
+        "label": "原始论文与问卷计分",
+        "url": "https://doi.org/10.2147/PPA.S394855"
+      },
+      {
+        "label": "量表许可出处",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "outcome": {
+      "dimension": "medmgmt",
+      "label": "用药管理",
+      "maximum": 16,
+      "method": "依原量表规则计算 8 项的合计分。",
+      "showBands": false,
+      "interpretations": {},
+      "minimum": -16
+    },
+    "additionalOutcomes": [
+      {
+        "dimension": "education",
+        "label": "疾病知识教育",
+        "maximum": 12,
+        "method": "依原量表规则计算 6 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": -12
+      },
+      {
+        "dimension": "diseasemgmt",
+        "label": "疾病管理",
+        "maximum": 10,
+        "method": "依原量表规则计算 5 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": -10
+      },
+      {
+        "dimension": "monitoring",
+        "label": "照护计划监测",
+        "maximum": 6,
+        "method": "依原量表规则计算 3 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": -6
+      },
+      {
+        "dimension": "total",
+        "label": "药师角色总分",
+        "maximum": 44,
+        "method": "依原量表规则计算 22 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": -44
+      },
+      {
+        "dimension": "satisfaction",
+        "label": "患者满意度",
+        "maximum": 30,
+        "method": "依原量表规则计算 6 项的合计分。",
+        "showBands": false,
+        "interpretations": {},
+        "minimum": 6
+      }
+    ],
+    "translationStatus": "unvalidated"
+  }
+}

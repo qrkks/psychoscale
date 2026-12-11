@@ -3,6 +3,7 @@ import imported from '../../../../data/scales/openscales.json'
 import importedAssessments from '../../../../data/scales/openscales-assessments.json'
 import extraVersions from '../../../../data/scales/assessment-versions.json'
 import english from '../../../../data/scales/catalog.en.json'
+import chineseNames from '../../../../data/scales/openscales.zh.json'
 
 export interface Source {
   label: string
@@ -22,6 +23,7 @@ export interface ScaleRecord {
   population?: string
   recall?: string
   itemCount: number
+  assessmentQuestionCount?: number
   status: 'available' | 'reference'
   edition?: string
   access?: { label: string; description: string }
@@ -31,7 +33,12 @@ export interface ScaleRecord {
   evidence?: { title: string; citation: string; description: string; url: string }[]
 }
 
-export type AssessmentVersion = { assessmentLocale: string; versionId: string; assessmentFile: string }
+export type AssessmentVersion = {
+  assessmentLocale: string
+  versionId: string
+  assessmentFile: string
+  translationStatus?: 'unvalidated'
+}
 
 const additionalVersions = extraVersions as Record<string, AssessmentVersion[]>
 
@@ -46,14 +53,22 @@ export function assessmentPath(scale: ScaleRecord, version?: AssessmentVersion) 
 }
 
 export function preferredAssessmentPath(scale: ScaleRecord, locale: string) {
-  const preference = assessmentVersions(scale).find(version => version.assessmentLocale.split('-')[0] === locale)
-  return assessmentPath(scale, preference)
+  return assessmentPath(scale, orderedAssessmentVersions(scale, locale)[0])
+}
+
+export function orderedAssessmentVersions(scale: ScaleRecord, locale: string) {
+  const preference = ({ assessmentLocale }: AssessmentVersion) => {
+    if (locale === 'zh' && /^zh-(cn|hans)(-|$)/.test(assessmentLocale)) return 2
+    return Number(assessmentLocale.split('-')[0] === locale)
+  }
+  return assessmentVersions(scale).sort((first, second) => preference(second) - preference(first))
 }
 
 type EnglishEntry = Partial<Pick<ScaleRecord, 'name' | 'topic' | 'instrumentTitle' | 'description' | 'edition' | 'access' | 'aliases'>> & {
   evidence?: Omit<NonNullable<ScaleRecord['evidence']>[number], 'url'>[]
 }
 const englishEntries = english as Record<string, EnglishEntry>
+const chineseTitles = chineseNames as Record<string, string>
 const englishLabels: Record<string, string> = {
   心理健康: 'Mental health', 身体健康: 'Physical health', 幸福感: 'Well-being', 自我与应对: 'Self and coping', 临床心理: 'Clinical psychology',
   社会心理: 'Social psychology', 物质使用: 'Substance use', 情绪: 'Emotion', 人际关系: 'Relationships',
@@ -64,7 +79,10 @@ const englishLabels: Record<string, string> = {
 }
 
 export function localizeScale(scale: ScaleRecord, locale: string): ScaleRecord {
-  if (locale !== 'en') return scale
+  if (locale !== 'en') {
+    const name = chineseTitles[scale.id]
+    return name ? { ...scale, name } : scale
+  }
   const entry = englishEntries[scale.id]
   return {
     ...scale, ...entry,
@@ -78,7 +96,8 @@ export function localizeScale(scale: ScaleRecord, locale: string): ScaleRecord {
 const curated = records as ScaleRecord[]
 const curatedIds = new Set(curated.map(scale => scale.id))
 const curatedCodes = new Set(curated.map(scale => normalize(scale.code)))
-type ImportedAssessment = Pick<ScaleRecord, 'versionId' | 'assessmentFile' | 'assessmentLocale' | 'instrumentTitle' | 'population' | 'recall'> & { itemCount?: number }
+type ImportedAssessment = Pick<ScaleRecord, 'versionId' | 'assessmentFile' | 'assessmentLocale' | 'instrumentTitle' |
+  'population' | 'recall' | 'assessmentQuestionCount'> & { itemCount?: number }
 const assessments = importedAssessments as Record<string, ImportedAssessment>
 const upstream = (imported as ScaleRecord[]).filter(scale =>
   !curatedIds.has(scale.id) && !curatedCodes.has(normalize(scale.code))
@@ -101,7 +120,7 @@ export function searchScales(query: string) {
 
   return scaleCatalog.map(scale => {
     const localized = localizeScale(scale, 'en')
-    const titles = [scale.id, scale.code, scale.name, localized.name].map(normalize)
+    const titles = [scale.id, scale.code, scale.name, localized.name, chineseTitles[scale.id] ?? ''].map(normalize)
     const aliases = [...scale.aliases, ...localized.aliases].map(normalize)
     const detail = normalize([scale.topic, scale.description, scale.population, localized.topic, localized.description, localized.population].filter(Boolean).join(' '))
     const scores = terms.map(term => {
