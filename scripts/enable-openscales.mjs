@@ -8,7 +8,9 @@ const dataDir = new URL('../data/scales/', import.meta.url)
 const outputDir = new URL('openscales/', dataDir)
 const recordsPath = new URL('openscales-assessments.json', dataDir)
 const phqManual = 'https://www.hss.gov.nt.ca/professionals/sites/professionals/files/resources/instruction-manual-phq-scoring.pdf'
+const assessmentHolds = JSON.parse(readFileSync(new URL('assessment-holds.json', dataDir), 'utf8'))
 const held = new Map([
+  ...Object.entries(assessmentHolds).map(([id, hold]) => [id, hold.reason]),
   ...['dass21', 'dass42', 'dassy'].map(id => [id, 'DASS 官方 FAQ 第 9、21 条限制公众网站施测及提供分数']),
   ['swls', '现行作者页面的许可限非商业研究用途，需核对公开自评与再分发'],
   ['wemwbs', 'Warwick 要求按使用场景获得许可'],
@@ -80,7 +82,6 @@ function fixDefaultForm(id, definition) {
 }
 
 function prepare(record, source) {
-  if (held.has(record.id)) throw new Error(held.get(record.id))
   const { definition } = source
   const reviewed = reviewedEditions[record.id]
   const info = definition.scale_info
@@ -243,6 +244,7 @@ const skipped = []
 const staged = []
 for (const record of selected) {
   try {
+    if (held.has(record.id)) throw new Error(held.get(record.id))
     const path = join(values.from, `${record.id}.json`)
     const input = existsSync(path) ? path : join(values.from, `${record.id}.osd`)
     const { bundle, registration } = prepare(record, JSON.parse(readFileSync(input, 'utf8')))

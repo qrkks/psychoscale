@@ -1,4 +1,10 @@
 {
+  "adak22": {
+    "access": {
+      "label": "Read the source study",
+      "description": "The source study counted correct answers across 23 items. The imported 22-item form averages agreement instead. This entry is reference-only until the full questionnaire and scoring key are verified."
+    }
+  },
   "who-5": { "name": "WHO-5 Well-Being Index", "instrumentTitle": "WHO-5 Well-Being Self-Assessment", "topic": "Mental well-being", "description": "Looks at recent well-being, including mood, energy, rest, and interest in everyday life.", "aliases": ["wellbeing", "well-being", "mood", "low energy"] },
   "gad-7": { "name": "Generalized Anxiety Disorder Scale", "instrumentTitle": "GAD-7 Anxiety Self-Assessment", "topic": "Anxiety", "description": "Looks at the frequency of anxiety symptoms such as worry, tension, and difficulty relaxing.", "aliases": ["worry", "anxiety screening", "trouble relaxing"] },
   "phq-2": { "name": "Two-item Patient Health Questionnaire", "instrumentTitle": "PHQ-2 Depression Self-Assessment", "topic": "Low mood", "description": "Two questions about how often you have felt low or lost interest in activities over the past two weeks.", "aliases": ["depression", "low mood", "loss of interest"], "evidence": [{ "title": "Validity of Chinese PHQ-2 and PHQ-9 versions", "citation": "Yin et al. · Health Equity · 2022", "description": "This systematic review compared screening thresholds and diagnostic reference standards across studies of Chinese versions." }] },

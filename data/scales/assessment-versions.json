@@ -31,7 +31,6 @@
   "fowars": [{"assessmentLocale": "zh-cn", "versionId": "fowars-psychoscale-zh-cn-v1", "assessmentFile": "openscales/fowars.zh-cn.osd", "translationStatus": "unvalidated"}],
   "vsq9": [{"assessmentLocale": "zh-cn", "versionId": "vsq9-psychoscale-zh-cn-v1", "assessmentFile": "openscales/vsq9.zh-cn.osd", "translationStatus": "unvalidated"}],
   "mos-mopa": [{"assessmentLocale": "zh-cn", "versionId": "mos-mopa-psychoscale-zh-cn-v1", "assessmentFile": "openscales/mos-mopa.zh-cn.osd", "translationStatus": "unvalidated"}],
-  "adai10": [{"assessmentLocale": "zh-cn", "versionId": "adai10-psychoscale-zh-cn-v1", "assessmentFile": "openscales/adai10.zh-cn.osd", "translationStatus": "unvalidated"}],
   "dai10": [{"assessmentLocale": "zh-cn", "versionId": "dai10-psychoscale-zh-cn-v1", "assessmentFile": "openscales/dai10.zh-cn.osd", "translationStatus": "unvalidated"}],
   "hasmid-10": [{"assessmentLocale": "zh-cn", "versionId": "hasmid-10-psychoscale-zh-cn-v1", "assessmentFile": "openscales/hasmid-10.zh-cn.osd", "translationStatus": "unvalidated"}],
   "ppts": [{"assessmentLocale": "zh-cn", "versionId": "ppts-psychoscale-zh-cn-v1", "assessmentFile": "openscales/ppts.zh-cn.osd", "translationStatus": "unvalidated"}],
