@@ -3,6 +3,7 @@ import imported from '../../../../data/scales/openscales.json'
 import importedAssessments from '../../../../data/scales/openscales-assessments.json'
 import extraVersions from '../../../../data/scales/assessment-versions.json'
 import english from '../../../../data/scales/catalog.en.json'
+import assessmentHolds from '../../../../data/scales/assessment-holds.json'
 import chineseNames from '../../../../data/scales/openscales.zh.json'
 
 export interface Source {
@@ -99,9 +100,19 @@ const curatedCodes = new Set(curated.map(scale => normalize(scale.code)))
 type ImportedAssessment = Pick<ScaleRecord, 'versionId' | 'assessmentFile' | 'assessmentLocale' | 'instrumentTitle' |
   'population' | 'recall' | 'assessmentQuestionCount'> & { itemCount?: number }
 const assessments = importedAssessments as Record<string, ImportedAssessment>
+const holds: Record<string, { canonicalId?: string; reason: string; source?: Source }> = assessmentHolds
+const aliasesById = Object.entries(holds).reduce<Record<string, string[]>>((aliases, [legacy, hold]) => {
+  if (hold.canonicalId) (aliases[hold.canonicalId] ??= []).push(legacy, chineseTitles[legacy] ?? legacy)
+  return aliases
+}, {})
 const upstream = (imported as ScaleRecord[]).filter(scale =>
-  !curatedIds.has(scale.id) && !curatedCodes.has(normalize(scale.code))
+  !curatedIds.has(scale.id) && !curatedCodes.has(normalize(scale.code)) && !holds[scale.id]?.canonicalId
 ).map((scale): ScaleRecord => {
+  if (aliasesById[scale.id]) scale = { ...scale, aliases: [...scale.aliases, ...aliasesById[scale.id]!] }
+  const hold = holds[scale.id]
+  if (hold) return { ...scale, status: 'reference', access: {
+    label: '查看原研究', description: hold.reason
+  }, sources: hold.source ? [hold.source, ...scale.sources] : scale.sources }
   const assessment = assessments[scale.id]
   return assessment ? { ...scale, ...assessment, status: 'available' } : scale
 })

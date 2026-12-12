@@ -196,16 +196,6 @@
     "assessmentFile": "openscales/sibord.osd",
     "assessmentLocale": "en"
   },
-  "adai10": {
-    "versionId": "openscales-adai10-1.0-en",
-    "assessmentFile": "openscales/adai10.osd",
-    "assessmentLocale": "en"
-  },
-  "adak22": {
-    "versionId": "openscales-adak22-1.0-en",
-    "assessmentFile": "openscales/adak22.osd",
-    "assessmentLocale": "en"
-  },
   "bmcq": {
     "versionId": "openscales-bmcq-1.0-en",
     "assessmentFile": "openscales/bmcq.osd",

@@ -1,3 +1,4 @@
+import assessmentHolds from '../../data/scales/assessment-holds.json'
 import { fileURLToPath } from 'node:url'
 import { assessmentPath, assessmentVersions, scaleCatalog } from './app/lib/catalog'
 
@@ -6,7 +7,22 @@ const routes = ['/', '/search/', ...scaleCatalog.flatMap(scale => [
   '/scales/' + scale.id + '/', ...assessmentVersions(scale).map(version => assessmentPath(scale, version))
 ])]
 
+// Keep previously shared URLs working on the static site without serving retired forms.
+const retiredRoutes: Record<string, { redirect: string }> = {}
+for (const [id, hold] of Object.entries(assessmentHolds)) {
+  const canonical = 'canonicalId' in hold ? hold.canonicalId : undefined
+  for (const locale of ['', '/en']) {
+    if (canonical) retiredRoutes[`${locale}/scales/${id}/`] = { redirect: `${locale}/scales/${canonical}/` }
+    for (const version of ['', 'zh-cn/']) {
+      retiredRoutes[`${locale}/assess/${id}/${version}`] = {
+        redirect: canonical ? `${locale}/assess/${canonical}/${version}` : `${locale}/scales/${id}/`
+      }
+    }
+  }
+}
+
 export default defineNuxtConfig({
+  routeRules: retiredRoutes,
   compatibilityDate: '2026-11-01',
   devtools: { enabled: false },
   telemetry: false,
@@ -40,7 +56,7 @@ export default defineNuxtConfig({
   nitro: {
     prerender: {
       failOnError: true,
-      routes: [...routes, ...routes.map(path => '/en' + path)]
+      routes: [...routes, ...routes.map(path => '/en' + path), ...Object.keys(retiredRoutes)]
     }
   }
 })

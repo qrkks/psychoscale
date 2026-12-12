@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { test } from 'node:test'
-import { getAssessmentResults, getOptions, getPresentation, parseOsd, type Answers } from '../app/lib/osd.ts'
+import { getAssessmentResults, getOptions, getPresentation, parseOsd, translate, type Answers } from '../app/lib/osd.ts'
 
 const directory = new URL('../../../data/scales/', import.meta.url)
 const catalog = JSON.parse(readFileSync(new URL('openscales.json', directory), 'utf8')) as { id: string; itemCount: number }[]
@@ -209,4 +209,48 @@ test('ERQ shows all seven response values and uses different items for the two m
   assert.equal(options[1]?.label, '2')
   const answers = answersFor('erq', [7, 1, 7, 1, 7, 1, 7, 7, 1, 7])
   assert.deepEqual(getAssessmentResults(bundle, answers)?.map(row => row.score.value), [7, 1])
+})
+
+test('canonical DAI-10 preserves the source score without publishing the duplicate', () => {
+  assert.equal(registrations.adai10, undefined)
+  assert.equal(additionalVersions.adai10, undefined)
+  const chineseVersion = additionalVersions.dai10?.find(version => version.assessmentLocale === 'zh-cn')
+  assert.ok(chineseVersion)
+  const canonical = parseOsd(readFileSync(new URL(chineseVersion.assessmentFile, directory), 'utf8'))
+  const legacy = parseOsd(readFileSync(new URL('archive/adai10.zh-cn.osd', directory), 'utf8'))
+  const canonicalQuestions = getPresentation(canonical, {}).questions
+  const legacyQuestions = getPresentation(legacy, {}).questions
+  assert.equal(canonicalQuestions.length, 10)
+  assert.equal(legacyQuestions.length, 10)
+  const metadata = canonical['x-psychoscale']
+  assert.equal(metadata.translationStatus, 'unvalidated')
+  assert.equal(metadata.outcome.showBands, false)
+  assert.deepEqual(metadata.outcome.interpretations, {})
+  assert.equal(metadata.outcome.minimum, -10)
+  assert.equal(metadata.outcome.maximum, 10)
+  assert.deepEqual(
+    canonicalQuestions.map(item => translate(canonical, item.text_key)),
+    legacyQuestions.map(item => translate(legacy, item.text_key)),
+  )
+  const scoresByResponse = new Set<number>()
+  for (let bits = 0; bits < 2 ** 10; bits++) {
+    const form = (bundle: typeof canonical, questions: typeof canonicalQuestions): Answers => Object.fromEntries(
+      questions.map((item, i) => [item.id, getOptions(bundle, item).find(option => option.label === ((bits >> i) & 1 ? '是' : '否'))!.value]),
+    )
+    const score = getAssessmentResults(canonical, form(canonical, canonicalQuestions))?.[0]?.score.value
+    const oldScore = getAssessmentResults(legacy, form(legacy, legacyQuestions))?.[0]?.score.value
+    assert.notEqual(score, undefined)
+    assert.notEqual(oldScore, undefined)
+    assert.equal(score, 2 * oldScore! - 10)
+    if (bits === 0) assert.equal(score, -2)
+    if (bits === 1023) assert.equal(score, 2)
+    scoresByResponse.add(score!)
+  }
+  assert.deepEqual([...scoresByResponse].sort((a, b) => a - b), [-10, -8, -6, -4, -2, 0, 2, 4, 6, 8, 10])
+})
+
+test('ADAK-22 is reference-only until the source form and key are verified', () => {
+  assert.equal(registrations.adak22, undefined)
+  assert.equal(additionalVersions.adak22, undefined)
+  assert.ok(catalog.some(record => record.id === 'adak22'))
 })

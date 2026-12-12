@@ -1,12 +1,14 @@
 # 量表施测进度
 
-截至 2026-12-11，PsychoScale 目录有 112 项，均有中文名称。公开构建可施测 69 项，其中 68 项有简体中文题本。内部构建另提供 FACIT-COST 简体中文 11 项版。其余 42 项目前提供资料页。
+PsychoScale 目录有 111 个独立条目，均有中文名称。公开构建可施测 67 项，均有简体中文题本；其余 44 项在公开站仅提供资料页。内部构建另提供 FACIT-COST 简体中文 11 项版。
 
-此次新增 63 份中文题本，包括 4 份已发布中文题本和 59 份标注未验证的本站译本。各题本记录所用版本和来源。未验证译本展示计分数值及计分依据。
+2026-12-11 批次新增 63 份中文题本，包括 4 份已发布中文题本和 59 份标注未验证的本站译本。各题本记录所用版本和来源。未验证译本展示计分数值及计分依据。
 
 中文 AUDIT 采用所引简体纸本的 10 项流程。MAIA 收录来源繁体版及标注未验证的本站简体版。ERQ 和 GDS-15 收录来源简体版。[AUDIT 简体版](https://auditscreen.org/cmsb/uploads/audit-simplified-chinese.pdf) · [UCSF MAIA 繁体版](https://osher.ucsf.edu/sites/osher.ucsf.edu/files/inline-files/MAIA_Chinese.pdf) · [斯坦福 ERQ 简体版](https://spl.stanford.edu/sites/g/files/sbiybj19321/files/media/file/chinese.pdf) · [NARI GDS-15 简体版](https://web.stanford.edu/~yesavage/Australian%20Chinese.pdf)
 
-ADAK-22 的现有英文导入题本采用 22 项同意程度均分。原研究报告 23 项，并按答对题数计分。中文版待核对完整题本和作者计分键。[ADAK 原始研究](https://doi.org/10.1186/s12888-023-05037-8)
+ADAI-10 简中版与抗抑郁药改编 DAI-10 简中版题目相同。完整作答时，两个旧计分尺度满足 DAI-10 = 2 × ADAI-10 − 10。本站保留原研究的 −10 至 +10 计分版，旧链接指向同语言版本。本站简体译本仍标注未经信效度验证，不提供阈值。
+
+ADAK-22 的英文导入本采用 22 项同意程度均分。原研究报告 23 项，并按答对题数计分。核实完整题本和作者计分键前，本站仅提供资料页。[ADAK 原始研究](https://doi.org/10.1186/s12888-023-05037-8)
 
 ## 待确认施测条件
 
